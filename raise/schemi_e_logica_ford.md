@@ -88,3 +88,5 @@ Due strade possibili; per la Kuga Mk1 2010 non si sa quale valga.
 Verso la radio, in entrambi i casi, la scatoletta manda il pacchetto Raise `2E 20 02 tasto stato chk`: tasto 1 VOL+, 2 VOL-, 3 successivo, 4 precedente, 5 TEL, 6 MUTE, 7 SRC, 8 MIC; stato 0 rilasciato, 1 premuto, 2 pressione continua.
 Da fare per capire la Kuga: catturare il bus premendo ogni tasto, e misurare i pin 9 e 11 con il tester mentre li si preme (se i tasti sono collegati ai fili della radio originale).
 Nota: il firmware fd10_radio.c oggi non gestisce i tasti ne' invia pacchetti alla radio.
+
+**Correzione (utente, 2026-12-20):** sulla sua installazione i tasti del volante vanno direttamente alla radio, che ha un suo decoder (ingressi KEY1/KEY2 della radio). La scatoletta CAN non deve gestirli: serve per le altre informazioni (ACC, luci, freno a mano, retromarcia, porte, ecc.). Le due strade sopra restano solo come riferimento.
