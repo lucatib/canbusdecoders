@@ -62,3 +62,13 @@ Letti il 2026-12-20: nessuno schema Ford, nessun KiCad di terzi trovato oltre a 
 - Consiglio per il cavo: confrontare pin per pin il connettore ISO della radio con quello del cavo del decoder; di solito vanno riordinati.
 - Pagina con cablaggio di un altro decoder (KJD-SS-GM-05): https://dan.berladyn.online/gm/canbus-decoder-kjd-ss-gm-05-2018-08-16/
 - Codice radio-scatoletta Android: https://github.com/runmousefly/Work/tree/master/mcuserial, https://github.com/cxsichen/helllo-world (canreader), https://github.com/morcibacsi/JunsunPSARemote
+
+## Altri progetti GitHub simili (ricerca 2026-12-20)
+Nessuno e' per Ford. Clonati in `riferimenti/` (ignorata) i primi cinque.
+- [smartgauges/canbox](https://github.com/smartgauges/canbox): base di tutti; 45 fork controllati, profili nuovi solo Peugeot 407 (fazerxlo), Toyota Camry 40 (ax-iv), Mercedes W203 2005 (gus8313), Subaru SJ.
+- [Dem0nis/canbox_subaru_sj](https://github.com/Dem0nis/canbox_subaru_sj): Subaru Forester SJ.
+- [aerodomigue/esp32-canbox-nissan](https://github.com/aerodomigue/esp32-canbox-nissan): ESP32-C3, Nissan Juke, traduce i frame in protocollo RAV4 (esempio di scatoletta nuova con ESP32).
+- [Futyka/Smart451-Waveshare-CANBOX](https://github.com/Futyka/Smart451-Waveshare-CANBOX): ESP32-S3, Smart 451.
+- [pyaremenko/pajero-box](https://github.com/pyaremenko/pajero-box): Mitsubishi Pajero con Teyes CC3 (Hiworld patchato).
+- [latonita/hiworld-custom-canbox](https://github.com/latonita/hiworld-custom-canbox): Hiworld, Jeep.
+- [gus8313/canbox](https://github.com/gus8313/canbox): Mercedes W203 2005 (utile per la scatoletta Mercedes).
