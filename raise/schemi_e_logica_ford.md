@@ -1,0 +1,29 @@
+# Schemi e logica Ford: cosa esiste online
+
+Ricerca del 2026-12-20. Auto: Ford Kuga Mk1 2010 (stessa base di Focus Mk2 e C-Max), bus a media velocità 125 kbit/s.
+
+## Schemi
+- Di Raise RZ-FD10 (o altre Raise Ford) non esiste uno schema pubblico: restano il nostro rilievo e le due schede simili in `schemi_simili/` (VW-NC03, Volvo OD2).
+- "Simplo": nessun risultato. Se è un nome sentito male, serve il nome esatto o una foto della scheda.
+- Solo manuali di cablaggio dei venditori ([RZ-FD10/FD60](https://manuals.plus/ae/1005008844367882), [Gamnew](https://manuals.plus/ae/1005008859760320)): nessuno schema.
+
+## Logica di decodifica (repository in `../riferimenti/`, ignorati da git)
+- [fazerxlo/canbox-core](https://github.com/fazerxlo/canbox-core): scatoletta aperta per NUC131 (la nostra MCU), protocolli Raise (0x2E, 38400), Hiworld, Bagoo. Profili PSA e VAG, nessuno Ford. Dà la struttura da seguire per i pacchetti verso la radio.
+- [icarome/VwRaiseCanbox](https://github.com/icarome/VwRaiseCanbox): protocollo Raise verso la radio; dice di poter usare una Ford facendo la decodifica CAN da sé.
+- [roncapat/Ford-Fiesta-MK5-MS-CAN-bus](https://github.com/roncapat/Ford-Fiesta-MK5-MS-CAN-bus): unica fonte Ford MS-CAN trovata, 125 kbit/s.
+
+| ID | Byte | Significato (Fiesta Mk5) |
+| --- | --- | --- |
+| 0x433 | 0 | porte: 0x80 anteriore sx, 0x40 anteriore dx, 0x08 bagagliaio |
+| 0x433 | 3 | retromarcia 0x02 |
+| 0x433 | 5 | chiusura centralizzata (valori nel README del repo) |
+| 0x286 | 0 | 0x10 freno a mano, 0x80 anabbaglianti/posizione, 0x40 abbaglianti |
+| 0x285 | 0 | chiave: `(b & 0x30) >> 4` = posizione 1, 2 o 3 |
+
+Non verificato sulla Kuga Mk1: la Fiesta Mk5 è un'altra piattaforma. ACC resta senza mappatura finché non si cattura il bus. Gli ID Mustang (HS-CAN) in `parse_can_logs` non servono: bus diverso.
+
+## Passo successivo sicuro
+Catturare il bus MS-CAN della Kuga con la radio spenta e accesa, chiave in 3 posizioni, luci, retro, freno a mano, e confrontare con la tabella.
+
+## Cavo
+Il RZ-FD10 usa un cablaggio Ford a 16 poli sul lato auto. Il lato radio ATOTO S8 Lite (connettore a 8 poli del decoder) va identificato prima di comprare: non ho trovato un cavo con quel nome.

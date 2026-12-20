@@ -24,9 +24,15 @@ struct signal {
 /* Zero mask and pin disable decoding and drive independently.
  * Candidate PA pins 8,9,12,13 require physical confirmation. */
 static const struct signal profile[COUNT] = {
-    /* Focus Mk2 candidates only. engine_on (0x04) is not ignition. */
-    [ILL]  = {0x433, 3, 0x80, 0x80, 100, 0, 0},
-    [PARK] = {0x433, 3, 0x01, 0x01, 100, 0, 0},
+    /* Candidates from the Fiesta Mk5 MS-CAN (125 kbit/s) reverse engineering
+     * in riferimenti/Ford-Fiesta-MK5-MS-CAN-bus. NOT verified on a Kuga Mk1.
+     * ILL: 0x286 b0 0x80 (parking lights / low beams, one shared LED).
+     * PARK: 0x286 b0 0x10 (handbrake).
+     * REV: 0x433 b3 0x02 (reverse gear).
+     * ACC: not mapped; 0x285 b0 bits 5-4 hold the key position, whose
+     * meaning is unknown. */
+    [ILL]  = {0x286, 0, 0x80, 0x80, 100, 0, 0},
+    [PARK] = {0x286, 0, 0x10, 0x10, 100, 0, 0},
     [REV]  = {0x433, 3, 0x02, 0x02, 100, 0, 0}
 };
 static volatile uint8_t focus_status;
