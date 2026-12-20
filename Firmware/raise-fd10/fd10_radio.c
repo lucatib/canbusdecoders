@@ -28,18 +28,15 @@ struct signal {
 /* Zero mask and pin disable decoding and drive independently.
  * Candidate PA pins 8,9,12,13 require physical confirmation. */
 static const struct signal profile[COUNT] = {
-    /* Candidates from the Fiesta Mk5 MS-CAN (125 kbit/s) reverse engineering
-     * in riferimenti/Ford-Fiesta-MK5-MS-CAN-bus. NOT verified on a Kuga Mk1.
-     * ILL: 0x286 b0 0x80 (parking lights / low beams, one shared LED).
-     * PARK: 0x286 b0 0x10 (handbrake).
-     * REV: 0x433 b3 0x02 (reverse gear).
-     * ACC: 0x285 b0 bits 5-4 hold the key position (Fiesta Mk5 doc lists
-     * positions 1-3). Assumed: any non-zero position = ACC on. Unverified;
-     * confirm by capture on the Kuga. */
-    [ACC]  = {0x285, 0, 0x30, 0, 300, 0, 0},
-    [ILL]  = {0x286, 0, 0x80, 0x80, 100, 0, 0},
-    [PARK] = {0x286, 0, 0x10, 0x10, 100, 0, 0},
-    [REV]  = {0x433, 3, 0x02, 0x02, 100, 0, 0}
+    /* Focus Mk2 / Kuga Mk1 / Mondeo family candidates (0x433, byte 3).
+     * engine_on (0x04) is not ignition. Unverified on the Kuga Mk1.
+     * ILL 0x80, PARK 0x01, REV 0x02. REV also matches the Fiesta Mk5 doc. */
+    [ILL]  = {0x433, 3, 0x80, 0x80, 100, 0, 0},
+    [PARK] = {0x433, 3, 0x01, 0x01, 100, 0, 0},
+    [REV]  = {0x433, 3, 0x02, 0x02, 100, 0, 0},
+    /* ACC: placeholder from the Fiesta Mk5 doc only (0x285 b0 bits 5-4 = key
+     * position; any non-zero = on). No Focus/Mondeo source yet: replace it. */
+    [ACC]  = {0x285, 0, 0x30, 0, 300, 0, 0}
 };
 static volatile uint8_t focus_status;
 static volatile uint32_t ticks;
