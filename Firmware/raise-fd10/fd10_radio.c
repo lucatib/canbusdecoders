@@ -5,7 +5,11 @@
 #ifndef FD10_SILENT
 #define FD10_SILENT 0
 #endif
-static const uint32_t acc_hold_ticks = 0;
+/* ACC hold after key-off, seconds. Build with -DFD10_ACC_HOLD_S=<n>; 0 disables. */
+#ifndef FD10_ACC_HOLD_S
+#define FD10_ACC_HOLD_S 30u
+#endif
+static volatile uint32_t acc_hold_ticks = FD10_ACC_HOLD_S * 100u;
 #define BUS_IDLE_TICKS (30u * 60u * 100u)
 #define BUS_RATE 125000u
 
@@ -29,8 +33,10 @@ static const struct signal profile[COUNT] = {
      * ILL: 0x286 b0 0x80 (parking lights / low beams, one shared LED).
      * PARK: 0x286 b0 0x10 (handbrake).
      * REV: 0x433 b3 0x02 (reverse gear).
-     * ACC: not mapped; 0x285 b0 bits 5-4 hold the key position, whose
-     * meaning is unknown. */
+     * ACC: 0x285 b0 bits 5-4 hold the key position (Fiesta Mk5 doc lists
+     * positions 1-3). Assumed: any non-zero position = ACC on. Unverified;
+     * confirm by capture on the Kuga. */
+    [ACC]  = {0x285, 0, 0x30, 0, 300, 0, 0},
     [ILL]  = {0x286, 0, 0x80, 0x80, 100, 0, 0},
     [PARK] = {0x286, 0, 0x10, 0x10, 100, 0, 0},
     [REV]  = {0x433, 3, 0x02, 0x02, 100, 0, 0}
@@ -58,7 +64,9 @@ static void decode(uint32_t id, const uint8_t *data, unsigned length)
         const struct signal *s = &profile[i];
         if (!s->mask || !s->timeout || id != s->id || s->byte >= length)
             continue;
-        uint8_t on = (data[s->byte] & s->mask) == s->active;
+        /* active == 0 means "any bit of mask set". */
+        uint8_t v = data[s->byte] & s->mask;
+        uint8_t on = s->active ? v == s->active : v != 0;
         if (i == ACC && !on && asserted[i] && ticks - received[i] < s->timeout) {
             off_time = ticks;
             holding = acc_hold_ticks != 0;
