@@ -1,5 +1,5 @@
 (sym_lib_table
 	(version 7)
 	(lib (name "vw_nc03") (type "Legacy") (uri "${KIPRJMOD}/vw_nc03.lib") (options "") (descr ""))
-	(lib (name "vw_nc03-cache") (type "Legacy") (uri "C:/Workspace/canbusford/raise/schemi_simili/vw_nc03/vw_nc03-cache.lib") (options "") (descr "Legacy project cache library"))
+	(lib (name "vw_nc03-cache") (type "Legacy") (uri "C:/Workspace/canbusdecoders/raise/schemi_simili/vw_nc03/vw_nc03-cache.lib") (options "") (descr "Legacy project cache library"))
 )

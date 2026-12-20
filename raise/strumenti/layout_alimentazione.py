@@ -1,5 +1,5 @@
 from pathlib import Path
-p=Path('C:/Workspace/canbusford/raise')
+p=Path('C:/Workspace/canbusdecoders/raise')
 d=p/'kicad/raise_fd10'
 import re
 f=d/'raise_fd10.kicad_sch'

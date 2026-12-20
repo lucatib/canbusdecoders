@@ -1,4 +1,4 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "volvo_od2-cache") (type "Legacy") (uri "C:/Workspace/canbusford/raise/schemi_simili/volvo_od2/volvo_od2-cache.lib") (options "") (descr "Legacy project cache library"))
+	(lib (name "volvo_od2-cache") (type "Legacy") (uri "C:/Workspace/canbusdecoders/raise/schemi_simili/volvo_od2/volvo_od2-cache.lib") (options "") (descr "Legacy project cache library"))
 )
