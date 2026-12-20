@@ -7,7 +7,7 @@
 #endif
 /* ACC hold after key-off, seconds. Build with -DFD10_ACC_HOLD_S=<n>; 0 disables. */
 #ifndef FD10_ACC_HOLD_S
-#define FD10_ACC_HOLD_S (30u * 60u)
+#define FD10_ACC_HOLD_S (10u * 60u)
 #endif
 static volatile uint32_t acc_hold_ticks = FD10_ACC_HOLD_S * 100u;
 #define BUS_IDLE_TICKS (30u * 60u * 100u)
