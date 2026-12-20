@@ -72,3 +72,11 @@ Nessuno e' per Ford. Clonati in `riferimenti/` (ignorata) i primi cinque.
 - [pyaremenko/pajero-box](https://github.com/pyaremenko/pajero-box): Mitsubishi Pajero con Teyes CC3 (Hiworld patchato).
 - [latonita/hiworld-custom-canbox](https://github.com/latonita/hiworld-custom-canbox): Hiworld, Jeep.
 - [gus8313/canbox](https://github.com/gus8313/canbox): Mercedes W203 2005 (utile per la scatoletta Mercedes).
+
+## Documento ufficiale del protocollo Raise (VW 1.4), trovato nel repo Nissan
+In [aerodomigue/esp32-canbox-nissan](https://github.com/aerodomigue/esp32-canbox-nissan), `docs/protocols/raise-vw-polo/` (versione inglese .md, copia in `riferimenti/raise_protocollo/`). Chiude il dubbio sui baud.
+- UART 5 V TTL, 8N1, **38400 baud fisso**. Trama `2E tipo lunghezza dati... chk`, `chk = (tipo + lunghezza + dati) XOR 0xFF`.
+- ACK `0xFF`, NACK `0xF0` (un solo byte), entro 10 ms; ritrasmissione dopo 100 ms, stop dopo 3 tentativi.
+- Decoder -> radio: 0x14 retroilluminazione, 0x16 velocita' (`(d1*256+d0)/16`), 0x20 tasti volante (d0 tasto, d1 stato), 0x21 clima, 0x22/0x23 radar, 0x24 info base (porte ecc., inviata a ogni cambio), 0x25 assistenza parcheggio, 0x26 angolo sterzo, 0x27 amplificatore, 0x30 versione, 0x41 carrozzeria.
+- Radio -> decoder: 0x81 inizio/fine, 0x90 richiesta dati, 0xA0 amplificatore, 0xC0-0xC6 sorgente, tuner, media, volume, radar.
+- Nello stesso repo: schema hardware ESP32 (`docs/images/hardware/schematic/SCHEMATIC.png`), PCB, guida `RADIO_SEND.md`. Il firmware fd10_radio.c oggi gestisce solo uscite ACC/ILL/PARK/REV, non queste trame verso la radio: e' il passo successivo se la radio ATOTO le richiede.
