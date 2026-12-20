@@ -35,7 +35,8 @@ static const struct signal profile[COUNT] = {
     [PARK] = {0x433, 3, 0x01, 0x01, 100, 0, 0},
     [REV]  = {0x433, 3, 0x02, 0x02, 100, 0, 0},
     /* ACC: placeholder from the Fiesta Mk5 doc only (0x285 b0 bits 5-4 = key
-     * position; any non-zero = on). No Focus/Mondeo source yet: replace it. */
+     * position). The Kuga has a start button, not a key, so this is probably
+     * wrong: ACC must come from the push-button ignition state. Capture it. */
     [ACC]  = {0x285, 0, 0x30, 0, 300, 0, 0}
 };
 static volatile uint8_t focus_status;
