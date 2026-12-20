@@ -18,3 +18,8 @@ fd10-*.bin
 .kicad-snapshots/
 .verifica_raise/
 /riferimenti/
+# Binari di terzi: restano sul disco, non in git
+/Firmware/*/qemu.bin
+/Firmware/*/volvo_od2.bin
+/Firmware/*/vw_nc03.bin
+/Firmware/*/qt/win32/qcanbox.exe
