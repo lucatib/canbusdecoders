@@ -90,3 +90,5 @@ Da fare per capire la Kuga: catturare il bus premendo ogni tasto, e misurare i p
 Nota: il firmware fd10_radio.c oggi non gestisce i tasti ne' invia pacchetti alla radio.
 
 **Correzione (utente, 2026-12-20):** sulla sua installazione i tasti del volante vanno direttamente alla radio, che ha un suo decoder (ingressi KEY1/KEY2 della radio). La scatoletta CAN non deve gestirli: serve per le altre informazioni (ACC, luci, freno a mano, retromarcia, porte, ecc.). Le due strade sopra restano solo come riferimento.
+
+**Correzione (utente, 2026-12-20):** i messaggi da usare sono quelli di Focus e Mondeo, non della Fiesta. Kuga Mk1, Focus Mk2 e Mondeo (Mk4 per l'epoca 2007-14, la Mk3 e' precedente: da verificare) condividono i protocolli. Il profilo del firmware e' tornato ai valori Focus Mk2 su `0x433` byte 3 (ILL 0x80, PARK 0x01, REV 0x02); la tabella Fiesta sopra resta solo riferimento. ACC e' un segnaposto da sostituire con una fonte Focus/Mondeo (per esempio la mappatura RealDash della Focus Mk2.5).
