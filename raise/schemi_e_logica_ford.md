@@ -35,3 +35,9 @@ Ricerca del 2026-12-20. Nessun firmware .bin trovato per RZ-FD10/FD60/FD69 né p
 - [Kuga 2009-2012 con decoder CAN](https://www.ebay.com/itm/267118792135)
 - Consiglio dei venditori: per aggiornamenti il firmware lo fornisce il venditore su richiesta dal numero di modello.
 - Da fare: ritrovare nello storico ordini AliExpress dell'utente il venditore e il modello comprato.
+
+### Dettagli dell'annuncio FDF2.20 (letto il 2026-12-20)
+- Venditore: Upindo Official Store. Modello FDF2.20, CAN to UART, con PCB, 12 V, 75x45x18 mm, 39 g, connettori 20 poli + 16 poli, 25,49 EUR. Elenco Ford: Focus, Edge, Fiesta, Kuga, Everest, Mondeo, EcoSport, Tourneo, Transit, Taurus, Escape.
+- Il link "Manuale utente" dell'annuncio e' morto (404): nessun pin-out ottenuto. Il manuale generico FDF2 sta su manuals.plus (pagina ASIN B0DXF6N221), protetta da controllo anti-bot.
+- Annunci correlati: cablaggio 16 poli con decoder per Focus, Ecosport, Fiesta, C-Max, Escape (sigla FD-SS-05A); decoder Ford Transit/Kuga/Focus a 21 EUR.
+- La FDF2 ha due connettori (20+16) come la nostra RZ-FD10: stessa famiglia probabile, ma non provato.
