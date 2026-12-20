@@ -41,3 +41,8 @@ Ricerca del 2026-12-20. Nessun firmware .bin trovato per RZ-FD10/FD60/FD69 né p
 - Il link "Manuale utente" dell'annuncio e' morto (404): nessun pin-out ottenuto. Il manuale generico FDF2 sta su manuals.plus (pagina ASIN B0DXF6N221), protetta da controllo anti-bot.
 - Annunci correlati: cablaggio 16 poli con decoder per Focus, Ecosport, Fiesta, C-Max, Escape (sigla FD-SS-05A); decoder Ford Transit/Kuga/Focus a 21 EUR.
 - La FDF2 ha due connettori (20+16) come la nostra RZ-FD10: stessa famiglia probabile, ma non provato.
+
+### Solo cavo (letto il 2026-12-20)
+Cavi 16 poli per radio Android con alimentazione, senza scatoletta o con la scatoletta CAN. Non verificato quale serva alla Kuga Mk1 2010 con ATOTO S8 Lite.
+- [Cavo 16 poli FD-SS-05A, 15,39 EUR, Shop1105900352](https://it.aliexpress.com/item/1005013498409365.html): per Focus, EcoSport, Fiesta, C-Max, Escape (Kuga non elencata).
+- Correlati sulla stessa pagina: G-RZ-FD60 per Focus Mk3, 17,65 EUR; G-RZ-FD59, 19,99 EUR; cablaggio con decoder per Focus/Explorer/Edge/Kuga/Fiesta, 16,69 EUR.
