@@ -80,3 +80,11 @@ In [aerodomigue/esp32-canbox-nissan](https://github.com/aerodomigue/esp32-canbox
 - Decoder -> radio: 0x14 retroilluminazione, 0x16 velocita' (`(d1*256+d0)/16`), 0x20 tasti volante (d0 tasto, d1 stato), 0x21 clima, 0x22/0x23 radar, 0x24 info base (porte ecc., inviata a ogni cambio), 0x25 assistenza parcheggio, 0x26 angolo sterzo, 0x27 amplificatore, 0x30 versione, 0x41 carrozzeria.
 - Radio -> decoder: 0x81 inizio/fine, 0x90 richiesta dati, 0xA0 amplificatore, 0xC0-0xC6 sorgente, tuner, media, volume, radar.
 - Nello stesso repo: schema hardware ESP32 (`docs/images/hardware/schematic/SCHEMATIC.png`), PCB, guida `RADIO_SEND.md`. Il firmware fd10_radio.c oggi gestisce solo uscite ACC/ILL/PARK/REV, non queste trame verso la radio: e' il passo successivo se la radio ATOTO le richiede.
+
+## Tasti del volante: come vengono gestiti
+Due strade possibili; per la Kuga Mk1 2010 non si sa quale valga.
+1. **Via CAN (comandi al volante sul bus).** Nella Fiesta Mk5 solo mode e seek mandano messaggi sull'MS-CAN, il volume no: ID `0x2D5`, byte 1, mode 0x10, seek su 0x40, seek giu' 0x80 ([repo Fiesta](https://github.com/roncapat/Ford-Fiesta-MK5-MS-CAN-bus)). Non verificato sulla Kuga.
+2. **Via fili analogici KEY1/KEY2 (SWC1/SWC2).** Nella tabella della RZ-FD69 sono i pin 9 e 11 del 20 poli (ipotesi per la FD10); sulla Subaru OD-SBL-01 sono KEY1/KEY2 letti dall'MCU. Sono ingressi a scala di resistenze.
+Verso la radio, in entrambi i casi, la scatoletta manda il pacchetto Raise `2E 20 02 tasto stato chk`: tasto 1 VOL+, 2 VOL-, 3 successivo, 4 precedente, 5 TEL, 6 MUTE, 7 SRC, 8 MIC; stato 0 rilasciato, 1 premuto, 2 pressione continua.
+Da fare per capire la Kuga: catturare il bus premendo ogni tasto, e misurare i pin 9 e 11 con il tester mentre li si preme (se i tasti sono collegati ai fili della radio originale).
+Nota: il firmware fd10_radio.c oggi non gestisce i tasti ne' invia pacchetti alla radio.
