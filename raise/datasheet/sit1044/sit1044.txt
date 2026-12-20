@@ -1,0 +1,816 @@
+                                                                                         SIT1044
+
+                              5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+FEATURES                                                        PRODUCT APPEARENCE
+
+ Fully compatible with the ISO 11898 standard                   Provide Green and Environmentally
+ Thermally protected                                            Friendly Lead-free package
+ ±40V BUS Protection                                            *Provide HVSON8 / DFN3*3-8,
+ Transmit Data (TXD) dominant time-out function                 Small Outline, Leadless Package
+ Low-power standby mode with wake-up function
+ SIT1044T/3 and SIT1044TK/3 can be interfaced directly
+
+      to microcontrollers with supply voltages from 3.3V to 5V
+ Under-voltage protection
+ Timing guaranteed for data rates up to 5 Mbps in the
+
+      (CAN FD) fast phase
+ Very low ElectroMagnetic Emission (EME)
+ Transceiver in unpowered state disengages from the bus
+
+      zero load
+ The typical loop delay from TXD to RXD is less than
+
+      100ns
+ Provide DFN3*3-8/HVSON8 package
+
+DESCRIPTION
+
+SIT1044 is an interface chip used between the CAN protocol controller and the physical bus. It can be
+used in trucks, buses, cars, industrial control and other fields. It supports 5Mbps (CAN FD) flexible data
+rate, and has a connection between the bus and the CAN protocol controller. The ability to perform
+differential signal transmission between.
+
+PARAMETER                     SYMBOL  CONDITION                 MIN. MAX. UNIT
+
+Supply voltage                VCC                               4.75 5.25           V
+
+VIO voltage                   VIO                               2.95 5.25           V
+
+Maximum transmission rate     1/tbit  Non-return to zero code   5          Mbaud
+
+CANH/CANL                     Vcan                              -40 +40             V
+
+input or output voltage
+
+Bus differential voltage      Vdiff                             1.5 3.0             V
+
+Virtual junction temperature  Tj                                -40 150             
+
+REC V1.5 2022.01                      1 / 21                       www.sitcores.com
+                                                                                   SIT1044
+
+                        5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+                                                             PIN CONFIGURATION
+
+TXD     SIT1044T  STB   TXD                       STB   TXD               STB
+GND               CANH  GND                             GND               CANH
+VCC               CANL  VCC                       CANH  VCC  SIT1044TK/3  CANL
+RXD               N.C.  RXD     SIT1044T/3              RXD               VIO
+
+                                                  CANL
+
+                                                  VIO
+
+LIMITING VALUES
+
+    PARAMETER                  SYMBOL        VALUE           UNIT
+                                  VCC        -0.3~+7           V
+    Supply voltage                           -0.3~+7           V
+                        TXD, RXD, STB, VIO   -40~+40           V
+    MCU side port           CANL, CANH       -27~27            V
+                              VCANH-CANL     -55~150           
+Bus side input voltage                       -40~150           
+    Bus differential              SOP8
+                                               300             
+ breakdown voltage
+Storage temperature                            400            mW
+
+   Virtual junction
+      temperature
+
+Welding temperature
+          range
+
+  Continuous power
+     consumption
+
+The maximum limit parameters means that exceeding these values may cause irreversible damage to the device.
+Under these conditions, it is not conducive to the normal operation of the device. The continuous operation of
+the device at the maximum allowable rating may affect the reliability of the device. The reference point for all
+voltages is ground.
+
+                                                             PINNING
+
+     PIN          SYMBOL DESCRIPTION
+
+     1            TXD   transmit data input
+
+     2            GND   ground
+
+REC V1.5 2022.01                2 / 21                  www.sitcores.com
+                                                                                   SIT1044
+
+3                 VCC   5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+                        supply voltage
+4                 RXD   receive data output; reads out data from the bus lines
+                        transceiver I/O level conversion power supply voltage (SIT1044T/3 )
+5                 VIO   not connected (SIT1044T)
+                        LOW-level CAN bus line
+5                 N.C.  HIGH-level CAN bus line
+                        standby mode control input
+6                 CANL
+
+7                 CANH
+
+8                 STB
+
+Note: The metal pad on the back of the SIT1044TK/3 package is recommended to be grounded
+
+REC V1.5 2022.01        3 / 21  www.sitcores.com
+                                                                                    SIT1044
+
+                         5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+FUNCTIONAL BLOCK DIAGRAM
+
+                         N.C.OR VIO(1) VCC
+
+                                     5  3
+
+                                                       VCC
+
+                Over temperature        Slope control       7 CANH
+                    protection           and Driver         6 CANL
+
+       VIO(1)
+
+TXD 1             Dominant timeout
+
+       VIO(1)
+
+STB 8                                   Undervoltage
+                                         protection
+
+                  Mode control
+
+RXD 4                                   SIT1044
+
+                     Multiplexer        Wake filter
+                  and Output driver
+
+(1) VIO=VCC in SIT1044T                      2
+                                          GND
+
+                         SIT1044 functional module diagram
+
+REC V1.5 2022.01                        4 / 21              www.sitcores.com
+                                                                                               SIT1044
+
+                                    5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+DRIVER ELECTRICAL CHARACTERISTICS
+
+PARAMETER SYMBOL CONDITION                             MIN.    TYP.    MAX. UNIT
+                                                        2.75    3.5
+CANH dominant          VOH(D)        TXD=0V,             0.5           4.5    V
+ output voltage        VOL(D)        STB=0V,
+                                     RL=60,               2    1.5     2.25   V
+CANL dominant                       Fig.1, Fig.2         1.5
+ output voltage                                        -0.012
+                                                        -0.5
+ Bus recessive output     VO(R)         TXD=VIO,        -400   2.5     3      V
+         voltage         VOD(D)     STB=0V, RL=60,    0.9VCC
+                         VOD(R)                           2            3      V
+     Bus dominant      Vdom(TX)sym      Fig.1, Fig.2    -100
+  differential output    VTXsym         TXD=0V                         0.012  V
+                           VOC          STB=0V           -1
+         voltage                        RL=60                          0.05   V
+                           IOS          Fig.1, Fig.2     -5
+     Bus recessive                      TXD=VIO,                       400    mV
+  differential output      IO(R)
+                                         STB=0V,                       1.1VCC V
+         voltage                        Fig.1, Fig.2
+                                        TXD=VIO,               0.5VCC  3      V
+Transmitter dominant                     STB=0V,
+  voltage symmetry                      NO LOAD                -70            mA
+ Transmitter voltage                Vdom(TX)sym=VCC-
+       symmetry                       VCANH - VCANL            0.36    1      mA
+                                     VTXsym= VCANH +
+Common-mode output                                             0.5            mA
+         voltage                           VCANL
+                                                               70      100    mA
+ Short-circuit output                 STB=0V, Fig.7
+         current                                                       5      mA
+                                       CANH=-12V,
+   Recessive output                    CANL=open,
+         current
+                                           Fig.10
+                                       CANH=12V,
+                                       CANL=open,
+
+                                           Fig.10
+                                       CANL=-12V,
+                                       CANH=open,
+
+                                           Fig.10
+                                       CANL=12V,
+                                       CANH=open,
+
+                                           Fig.10
+                                       TXD=VIO, -
+                                    27V<CANH<32V
+
+REC V1.5 2022.01                    5 / 21                           www.sitcores.com
+                                                                                             SIT1044
+
+                                  5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+VCC=5V±5% and Temp=TMIN~TMAX unless specified otherwise; typical in VCC=+5V, VIO=+5V and Temp
+25
+
+                                         DRIVER SWITCHING CHARACTERISTICS
+
+PARAMETER SYMBOL CONDITION                            MIN.  TYP.  MAX. UNIT
+
+Propagation delay
+
+time,low-to-high-level  tPLH      STB=0V, Fig.4             90         ns
+
+output
+
+Propagation delay
+
+time,low-to-high-level  tPHL                                65         ns
+
+output
+
+Differential output     tr                                  45         ns
+
+signal rise time
+
+Differential output     tf                                  45         ns
+
+signal fall time
+
+Enable time from
+
+standby mode to         tstb_nom                            10    45   s
+    dominant
+
+TXD dominant time-      tdom_TXD  Fig 9               0.8   3     6.5  ms
+          out
+
+Bus dominant time-out   tfilter_WAKE standby, Fig 12  0.5         3    µs
+
+time
+
+Bus wake-up filter      tdom_WAKE standby, Fig 12     0.8   3     6.5  ms
+
+time
+
+VCC=5V±5% and Temp=TMIN~TMAX unless specified otherwise; typical in VCC=+5V, VIO=+5V and Temp
+25
+
+RECEIVER ELECTRICAL CHARACTERISTICS
+
+PARAMETER SYMBOL                  CONDITION           MIN.  TYP.  MAX. UNIT
+
+Positive-going input    VIT+      Normal mode                     900  mV
+  threshold voltage     VIT-           Fig 5
+                        VHYS                          500              mV
+Negative-going input              Normal mode
+  threshold voltage                    Fig 5                120        mV
+
+ Hysteresis voltage               Normal mode
+     (VIT+ ­ VIT­)                     Fig 5
+
+REC V1.5 2022.01                  6 / 21                          www.sitcores.com
+                                                                                            SIT1044
+
+                                 5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+Positive-going input
+
+threshold voltage     VIT+(STB)  standby mode             1150  mV
+ (standby mode)
+
+Negative-going input
+
+threshold voltage     VIT-(STB)  standby mode   400             mV
+
+(standby mode)
+
+Power-off bus input              CANH=CANL=5V,
+       current
+                      I(OFF)     GND=VCC=VIO=0  -5        5     A
+
+                                 V
+
+Input capacitance to
+
+ground, (CANH or      CI                                  24    pF
+
+CANL)
+
+Differential input    CID                                 12    pF
+
+capacitance
+
+Input resistance,     RIN                       9     15  28    k
+
+(CANH or CANL)                   TXD=VIO,
+                                  STB=0V
+Differential input
+                      RID                       19    30  52    k
+resistance
+
+Input resistance      RImatch    CANH=CANL      -2        2     %
+
+matching
+
+The range of
+
+commen-mode           VCOM                      -12       12    V
+
+voltage
+
+VCC=5V±5% and Temp=TMIN~TMAX unless specified otherwise; typical in VCC=+5V, VIO=+5V and Temp
+25
+
+                                 RECEIVER SWITCHING CHARACTERISTICS
+
+PARAMETER SYMBOL CONDITION                      MIN.  TYP. MAX. UNIT
+
+  Propagation delay              STB=0V, Fig.6        65        ns
+time,low-to-high-level tPLH
+                                                      60        ns
+         output
+  Propagation delay
+time,low-to-high-level tPHL
+
+         output
+
+REC V1.5 2022.01                 7 / 21                   www.sitcores.com
+                                                                                            SIT1044
+
+                                 5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+RXD signal rise time  tr                                10         ns
+
+RXD signal fall time  tf                                10         ns
+
+VCC=5V±5% and Temp=TMIN~TMAX unless specified otherwise; typical in VCC=+5V, VIO=+5V and Temp
+25
+
+DEVICE SWITCHING CHARACTERISTICS
+
+PARAMETER SYMBOL CONDITION                        MIN.  TYP.  MAX. UNIT
+
+Loop delay1, driver
+
+input to receiver     tloop1     STB=0VFig.8            80    220  ns
+
+output, Recessive
+
+to Dominant
+
+ Loop delay 2,        tloop2     STB=0VFig.8            90    220  ns
+driver input to
+receiver output,
+ Dominant to
+
+   Recessive
+
+Bit time of BUS                  tbit(TXD)=500ns  435         530  ns
+
+output pin            tbit(BUS)
+
+                                 tbit(TXD)=200ns  155         210  ns
+
+Bit time of RXD                  tbit(TXD)=500ns  400         550  ns
+
+output pin            tbit(RXD)
+
+                                 tbit(TXD)=200ns  120         220  ns
+
+VCC=5V±5% and Temp=TMIN~TMAX unless specified otherwise; typical in VCC=+5V, VIO=+5V and Temp
+25
+
+REC V1.5 2022.01                 8 / 21                       www.sitcores.com
+                                                                                         SIT1044
+
+                              5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+                                                 OVER TEMPERATURE PROTECTION
+
+PARAMETER SYMBOL CONDITION                 MIN.    TYP. MAX. UNIT
+
+Shutdown junction   Tj(sd)                         190            
+    temperature
+
+VCC=5V±5% and Temp=TMIN~TMAX unless specified otherwise; typical in VCC=+5V, VIO=+5V and Temp
+25
+
+UNDER-VOLATAGE PROTECTION
+
+PARAMETER SYMBOL CONDITION                 MIN.    TYP. MAX. UNIT
+
+VCC under-voltage   Vuvd_VCC               3.5     3.9   4.3      V
+     protection
+
+VIO under-voltage   Vuvd_VIO               2.1     2.5   2.7      V
+     protection
+
+VCC=5V±5% and Temp=TMIN~TMAX unless specified otherwise; typical in VCC=+5V, VIO=+5V and Temp
+25
+
+                                                TXD PIN CHARACTERISTICS
+
+PARAMETER SYMBOL CONDITION                 MIN.    TYP. MAX. UNIT
+
+ HIGH-level input   IIH(TXD)  TXD=VIO         -5         5        A
+       current                               -260
+                    IIL(TXD)       TXD=0V     -1   -150  -30      A
+ LOW-level input     IO(off)               0.7VIO
+       current                VCC=VIO=0V     -0.3        1        A
+                                  TXD=VIO
+When VCC=0V
+current on TXD pin  VIH                                  VIO+0.3  V
+ HIGH-level input
+                    VIL                                  0.3VIO   V
+       voltage
+ LOW-level input
+
+       voltage
+
+REC V1.5 2022.01              9 / 21                     www.sitcores.com
+                                                                                          SIT1044
+
+                               5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+Open voltage on TXD  TXDO                            H              logic
+           pin
+
+VCC=5V±5% and Temp=TMIN~TMAX unless specified otherwise; typical in VCC=+5V VIO=5V and Temp
+25
+
+STB PIN CHARACTERISTICS
+
+PARAMETER SYMBOL CONDITION                   MIN.    TYP.  MAX. UNIT
+
+HIGH-level input     IIH(STB)  STB=VIO       -2            2        A
+
+current
+
+LOW-level input      IIL(STB)  STB=0V        -15           -1       A
+
+current
+
+When VCC=0V          IO(off)   VCC=VIO=0V    -1            1        A
+
+current on STB pin             STB=VIO
+
+HIGH-level input     VIH                     0.7VIO        VIO+0.3                           V
+
+voltage
+
+LOW-level input      VIL                     -0.3          0.3VIO                            V
+
+voltage
+
+Open voltage on STB  STBO                            H              logic
+           pin
+
+ SIT1044T model VIO=VCC
+VCC=5V±5% and Temp=TMIN~TMAX unless specified otherwise; typical in VCC=+5V, VIO=5V and Temp
+25
+
+                                             RXD PIN CHARACTERISTICS
+
+PARAMETER SYMBOL CONDITION                   MIN.    TYP.  MAX. UNIT
+
+HIGH-level input               VIO=VCC,                    -1       mA
+                     IOH(RXD) RXD=VIO-0.4V   -8      -3
+current
+
+LOW-level input      IOL(RXD)  RXD=0.4V,     1             12       mA
+
+current                        bus dominant
+
+When VCC=0V          IO(off)   VCC=VIO=0V,   -1            1        A
+
+current on STB pin             RXD=VIO
+
+VCC=5V±5% and Temp=TMIN~TMAX unless specified otherwise; typical in VCC=+5V, VIO=5V and Temp
+25
+
+REC V1.5 2022.01               10 / 21                     www.sitcores.com
+                                                                                           SIT1044
+
+                                5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+                                                          SUPPLY CURRENT
+
+PARAMETER SYMBOL CONDITION                      MIN.  TYP.  MAX. UNIT
+
+                                STB=VCC,
+
+                                TXD=VIO,                    5    µA
+
+    VCC current                 SIT1044T/3
+
+(standby mode)                  STB=VCC,
+
+                                TXD=VCC,              15    30   µA
+
+                      ICC       SIT1044T
+
+    VCC current                 TXD=VIO,
+    (Dominant)
+                                STB=0V,               45    70   mA
+
+                                LOAD=60
+
+    VCC current                 TXD=VIO,              5     10   mA
+    (Recessive)                  STB=0V,
+                                NO LOAD
+
+  VIO current                   STB=TXD=VIO           14    28   µA
+(standby mode)
+
+    VIO current       IIO       TXD=0V,               180   500  µA
+    (Dominant)
+                                STB=0V
+
+    VIO current                 TXD=VIO,              30    200  µA
+    (Recessive)                  STB=0V
+
+VCC=5V±5% and Temp=TMIN~TMAX unless specified otherwise; typical in VCC=+5V, VIO=5V and Temp
+
+25
+
+                                                      ESD PERFORMANCE
+
+PARAMETER             SYMBOL    CONDITION       MIN.  TYP. MAX. UNIT
+                                                  -4
+CAN bus pin contact   VESD_IEC  IEC 61000-4-2:    -8        +4   kV
+   discharge model    VESD_HBM      Contact
+       IEC                         discharge
+
+CAN bus pin human                                           +8   kV
+body discharge model
+
+      HBM
+
+REC V1.5 2022.01                11 / 21                     www.sitcores.com
+                                                                                                      SIT1044
+
+                                           5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+FUNCTION TABLE
+
+                              Table1. CAN TRANSCEIVER TRUTH TABLE
+
+TXD(1)                        STB(1)        CANH(1)          CANL(1)        BUS         RXD(1)
+                                                                           STATE
+                                                                                           L
+L                             L             H                L             Dominate        H
+                                                                                           H
+H or Open                     L             0.5VCC           0.5VCC        Recessive
+
+X                             H or Open     GND              GND           Recessive
+
+1H=high level; L=low level; X=irrelevant
+
+                                 Table 2. RECEIVER FUNCTION TABLE
+
+VID=CANH-CANL                                  RXD(1)                      Bus State(1)
+      VID0.9V                                     L                         Dominate
+                                                  ?
+   0.5< VID<0.9V                                  H                              ?
+      VID0.5V                                     H                         Recessive
+        Open                                                                Recessive
+
+1H=high-level; L=low-level; ?=uncertain
+
+                                        Table 3. Under-voltage protection status table
+
+VCC                           VIO(1)        BUS STATE           BUS OUT(2)              RXD(2)
+
+VCC>Vuvd_VCC                  VIO>Vuvd_VIO       normal      According to STB           Follow the bus
+                                                                  and TXD
+
+VCC<Vuvd_VCC                  VIO>Vuvd_VIO  Protected state           GND                H
+
+VCC>Vuvd_VCC                  VIO<Vuvd_VIO  Protected state           Z                  H
+
+VCC<Vuvd_VCC                  VIO<Vuvd_VIO  Protected state           Z                  H
+
+(1) Only SIT1044T/3 version;
+
+(2) H=high level; Z=high impedance state;
+
+REC V1.5 2022.01                               12 / 21                                  www.sitcores.com
+                                                                             SIT1044
+
+TEST CIRCUIT      5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+                  Fig.1 Driver Voltage, Current, and Test Definition
+                        Fig.2 Bus Logic State Voltage Definition
+
+                  Fig.3 Driver VOD Test Circuit
+
+REC V1.5 2022.01  13 / 21                                             www.sitcores.com
+                                                                             SIT1044
+
+                  5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+                  Fig.4 Driver Test Circuit and Waveform
+
+                  Fig.5 Receiver Voltage and Current Definition
+
+A. The input pulse is supplied by a generator having the following characteristics: PRR  125 kHz, 50% duty cycle, tr  6 ns, tf 
+6ns, ZO = 50 .
+B. CL includes instrumentation and fixture capacitance within ±20%.
+
+                                     Fig.6 Receiver Test Circuit and Waveform
+
+Note: VI from 0~VCCThe input pulse is supplied by a generator having the following characteristics: PRR  125 kHz, 50% duty
+cycle, tr  6 ns, tf  6ns, ZO = 50 .
+
+                             Fig.7 Common mode output voltage test and waveform
+
+REC V1.5 2022.01  14 / 21                                        www.sitcores.com
+                                                                             SIT1044
+
+                  5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+                            Fig.8 tloop test circuit and waveform
+                  Fig.9 Dominant overtime test circuit and waveform
+
+                  Fig.10 Driver short circuit current test circuit and waveform
+
+REC V1.5 2022.01  15 / 21                                            www.sitcores.com
+                                                                             SIT1044
+
+                  5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+                  Fig.11 tbit test circuit and waveform
+
+REC V1.5 2022.01  16 / 21                                www.sitcores.com
+                                                                                     SIT1044
+
+                          5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+TYPICAL APPLICATION TEST
+       INFORMATION
+
+                          SIT1044                                           5V
+
+                                                                            MCU
+
+1SIT1044T/3 can be applied to 3V or 5V MCU
+
+                                 SIT1044 typical application diagram
+
+                               SIT1044
+
+1VIO is limited to SIT1044T/3, VIO=VCC in SIT1044T
+
+                                SIT1044 typical high-speed mode test chart
+
+REC V1.5 2022.01          17 / 21                                               www.sitcores.com
+                                                                                                          SIT1044
+
+                                               5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+ADDITIONAL DESCRIPTION
+
+1 Sketch
+
+SIT1044 is an interface chip applied between the CAN protocol controller and the physical bus. It can be
+used in trucks, buses, cars, industrial control and other fields. It supports 5Mbps (CAN FD) flexible data rate,
+and has a connection between the bus and the CAN protocol controller. The ability to perform differential
+signal transmission between them is fully compatible with the "ISO 11898-2: 2016" standard.
+
+2 Over temperature protection
+
+SIT1044 has an over-temperature protection function. After the over-temperature protection is triggered, the
+drive tube will be turned off, because the drive tube is the main energy-consuming component. Turning off
+the drive tube can reduce power consumption and thus reduce the chip temperature. At the same time, other
+parts of the chip are still working normally.
+
+3 Under-voltage protection
+
+The SIT1044 power supply pin has an under-voltage detection function, which can put the device in a
+protected mode. This protects the bus when VCC is lower than Vuvd_VCC or VIO is lower than Vuvd_VIO (if
+applicable).
+
+4 Operating modes
+
+      The control pin STB allows two working modes to be selected: high-speed mode and standby mode.
+      The high-speed mode is a normal operating mode and is selected by grounding the pin STB. Both the
+CAN driver and the receiver can operate normally and CAN communication is carried out in both directions.
+      Set the pin STB to high level, and the standby module will detect the signal on the bus. When complete
+dominant-recessive-dominant pattern within tdom_WAKE to be recognized as a valid wake up patternsee
+Figure12.Otherwise, the internel wake up is reset.The complete wake up pattern will then need to be re-
+transmitted to trigger a wake-up event.Pin RXD remains HIGH until the wake up event has been triggered.
+
+CANH  Vo(dif)
+CANL
+
+               tfilter _WA KE  tfilter _WA KE  tfilter _WA KE  tfilter _WA KE  tfilter _WA KE  t<tfilter _WAKE  tfilter _WA KE  t<tfilter _WAKE
+                                tdom _WA KE
+RXD
+
+                                                  Fig 12 Wake-up timing
+
+5 Explicit timeout function
+
+In high-speed mode, if the low-level duration on pin TXD exceeds the internal timer value (tdom_BUS), the
+transmitter will be disabled and drive the bus into a recessive state. It can prevent the pin TXD from being
+forced to a permanent low level due to a hardware or software application failure, causing the bus line to be
+
+REC V1.5 2022.01                                               18 / 21                                          www.sitcores.com
+                                                                             SIT1044
+
+                  5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+driven to a permanent dominant state (blocking all network communications). A rising edge signal on pin
+TXD can be reset.
+
+REC V1.5 2022.01  19 / 21  www.sitcores.com
+                                                                                   SIT1044
+
+                        5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+SOP8 DIMENSIONS
+
+SYMBOL      PACKAGE SIZE         MAX./mm
+                                     1.80
+     A  MIN./mm TYP./mm              0.25
+    A1                               1.50
+    A2            1.40  -            0.51
+     b                               5.00
+     D            0.10  -            4.00
+     E                               6.20
+    E1            1.30  1.40
+     e                               0.80
+     L            0.38  -            0.25
+     c                                8°
+                  4.80  4.90
+
+                  3.80  3.90
+
+                  5.80  6.00
+
+                        1.27BSC
+
+                  0.40  0.60
+
+                  0.20  -
+
+                  0°    -
+
+REC V1.5 2022.01                 20 / 21   www.sitcores.com
+                                                                                   SIT1044
+
+                        5V power supply, 5Mbps (CAN FD) transceiver with Standby mode
+
+DFN3*3-8 /HVSON8 DIMENSIONS
+
+SYMBOL          PACKAGE SIZE
+
+     A  MIN./mm TYP./mm MAX./mm
+    A1
+    A3            0.70             0.80
+     D
+     E            0.00  0.02       0.05
+    D1
+    E1                  0.203 REF
+     b
+     e            2.90  3.00       3.10
+     L
+                  2.90  3.00       3.10
+
+                  2.35  2.3        2.55
+
+                  1.55  1.65       1.75
+
+                  0.2   0.25       0.33
+
+                        0.65 TYP
+
+                  0.35             0.45
+
+                                                ORDERING INFORMATION
+
+TYPE NUMBER                        TEMPERATURE                                    PACKAGE
+
+        SIT1044T                   -40~150                                        SOP8
+
+SIT1044T/3                         -40~150                                        SOP8
+
+SIT1044TK/3                        -40~150      HVSON8 / DFN3*3-8
+                                                Small Outline, Leadless
+
+SOP8 package is 2500 pieces/disc. HVSON8 / DFN3*3-8 package is 5000 pieces/disc.
+
+Important statement
+      SIT reserves the right to change the above-mentioned information without prior notice.
+
+REC V1.5 2022.01                   21 / 21      www.sitcores.com
+

@@ -1,0 +1,14 @@
+include Makefile_vw_nc03
+
+fd10-passive.vwo: fd10_radio.c
+	$(CC) $(NUC131_CFLAGS) -DFD10_SILENT=1 -c $< -o $@
+
+fd10-radio.bin: fd10_radio.vwo
+fd10-passive.bin: fd10-passive.vwo
+fd10-radio.bin fd10-passive.bin: vw_nc03/fw/hw_clock.vwo $(NUC131_BSP_OBJS)
+	$(CC) $^ -T$(NUC131_BSP_DIR)/Library/Device/Nuvoton/NUC131/Source/GCC/gcc_arm.ld $(NUC131_LDFLAGS) -Wl,-Map=$(@:.bin=.map) -o $(@:.bin=.elf)
+	$(OBJCOPY) -O binary $(@:.bin=.elf) $@
+
+fd10-bench.bin: fd10_bench.vwo $(NUC131_BSP_OBJS)
+	$(CC) $^ -T$(NUC131_BSP_DIR)/Library/Device/Nuvoton/NUC131/Source/GCC/gcc_arm.ld $(NUC131_LDFLAGS) -Wl,-Map=fd10-bench.map -o fd10-bench.elf
+	$(OBJCOPY) -O binary fd10-bench.elf $@

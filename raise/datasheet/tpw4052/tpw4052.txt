@@ -1,0 +1,778 @@
+                                                                                    TPW4052
+
+                                                   12-V General Purpose Analog Switch
+
+Features                                                   Description
+
+· Analog Switch Voltage: 3.3 V, 5 V, 10 V, ±5 V            The TPW4052 is a dual SP4T analog switch suitable
+· Low ON-State Resistance:                                 for use in analog or digital multiplexer/demultiplexer
+                                                           applications. The switch features three digital select inputs
+   ­ Typical 50  at VS = ±4.5 V or 9 V                     (S0, S1), eight independent inputs/outputs (An, Bn), two
+   ­ Typical 60  at VS = 4.5 V                             common input/output (A, B), and a digital enable input (/E).
+   ­ Typical 300  at VS = 3 V                              When /E is HIGH, the switches are turned off.
+· Bandwidth: 200 MHz
+· Fast switching times: tON = 60 ns, tOFF = 50 ns          The device is designed on an enhanced process that
+· Break-Before-Make Switching                              provides lower power dissipation yet gives high switching
+· Operation Temperature Range: -40°C to 125°C              speeds. The device can operate equally well as either
+                                                           multiplexers or de-multiplexers and has an input range that
+Applications                                               extends to the supplies. All channels exhibit break-before-
+                                                           make switching action, preventing momentary shorting
+· Industry Control Systems                                 when switching channels.
+· Battery-Powered Systems
+· Audio Signal Routing
+· Instrumentation
+
+                              Switch Selection Guide
+
+      Product       Switch    Supply Voltage       Ron (OHM)  Bandwidth             Package
+               Configuration          (V)                        (MHz)
+TPW4051                                                  50              SOP16, TSSOP16,
+               8:1            12                                   200   QFN16
+TPW4052                                                  50              SOP16, TSSOP16
+TPW4053        (4:1) × 2      12                         50        200   SOP16, TSSOP16
+TPW3111                                                   1        200   SC70-5
+TPW3115        (2:1) × 3      12                          5        100   SC70-5, SOT23-5
+TPW4157                                                   1        250   SC70-6
+TPW3157A       1:1            5.5                         2        100   SC70-6
+TPW3221                                                   1        100   MSOP10
+TPW3223        1:1            5.5                         1        100   QFN10, 1.4 × 1.8mm
+                                                                   100
+               2:1            5.5
+
+               2:1            5.5
+
+               (2:1) × 2      5.5
+
+               (2:1) × 2      5.5
+
+www.3peak.com                                      1 / 24                CA20241206A4
+                                                                               TPW4052
+
+                                                     12-V General Purpose Analog Switch
+
+                                        Table of Contents
+
+Features................................................................................................................................................................ 1
+Applications......................................................................................................................................................... 1
+Description........................................................................................................................................................... 1
+Switch Selection Guide....................................................................................................................................... 1
+Revision History...................................................................................................................................................3
+Pin Configuration and Functions....................................................................................................................... 4
+Specifications.......................................................................................................................................................6
+
+      Absolute Maximum Ratings (1)........................................................................................................................6
+      ESD, Electrostatic Discharge Protection........................................................................................................ 6
+      Thermal Information........................................................................................................................................6
+      Recommended Operating Conditions (1)........................................................................................................ 6
+      Electrical Characteristics................................................................................................................................ 8
+      Electrical Characteristics.............................................................................................................................. 10
+      Electrical Characteristics.............................................................................................................................. 12
+      Electrical Characteristics.............................................................................................................................. 14
+      Typical Performance Characteristics............................................................................................................ 16
+      Test Circuit and Waveforms..........................................................................................................................17
+Application and Implementation...................................................................................................................... 18
+      Application Information ................................................................................................................................ 18
+Tape and Reel Information................................................................................................................................ 19
+Package Outline Dimensions........................................................................................................................... 20
+      SOP16.......................................................................................................................................................... 20
+      TSSOP16......................................................................................................................................................21
+Order Information.............................................................................................................................................. 22
+IMPORTANT NOTICE AND DISCLAIMER......................................................................................................... 23
+
+www.3peak.com  2 / 24  CA20241206A4
+                                                           TPW4052
+
+                          12-V General Purpose Analog Switch
+
+Revision History
+
+    Date       Revision                                                       Notes
+2018-08-08     Rev.Pre.0
+2019-03-04      Rev.A.0   Pre-released version.
+2019-10-02      Rev.A.1
+                          Initial version.
+2019-12-25     Rev.A.2
+                          HBM: 2 kV  1 kV.
+2020-01-14     Rev.A.3
+2024-12-04     Rev.A.4    Corrected the test conditions of RON and the switch leakage to follow the product
+                          test (the product test is not changed):
+                          Corrected all "0 V" to "VEE";
+                          Removed On Resistance Match between Channels at 3 to 3.6 V VCC;
+                          Corrected On Resistance Match between Channels at 9 to 11 V VCC: VIS = 3.5 V 
+                          VIS = 1 V;
+                          Corrected On Resistance Match between Channels at 4.5 to 5.5 V VCC, VEE = -4.5 V
+                          to 5.5 V: VIS = 3.5 V  VIS = -3.5 V.
+
+                          Corrected the "P0" information of TR in Tape and Reel Information.
+
+                          The following updates are all about the new datasheet formats or typos, and the
+                          actual product remains unchanged.
+                          Updated to a new datasheet format.
+                          Updated the Tape and Reel Information.
+                          Updated the Package Outline Dimensions.
+
+www.3peak.com             3 / 24  CA20241206A4
+                                                                      TPW4052
+
+                                     12-V General Purpose Analog Switch
+
+Pin Configuration and Functions
+
+                                    TPW4052
+                               SOP16/TSSOP16
+
+                                     Top View
+
+                          B0   1                        16  VCC
+
+                          B2   2                        15  A2
+
+                          B    3                        14  A1
+
+                          B3   4                        13  A
+
+                          B1   5                        12  A0
+
+                          /E   6                        11  A3
+
+                          VEE  7                        10  S0
+
+                          GND  8                        9   S1
+
+                               Table 1. Pin Functions
+
+Pin No.  Name   I/O                                         Description
+    1      B0   I/O
+    2      B2   I/O       Channel B0 input or output.
+    3       B   I/O       Channel B2 input or output.
+    4      B3   I/O       B common input or output.
+    5      B1   I/O       Channel B3 input or output.
+    6      /E  Input      Channel B1 input or output.
+    7     VEE             Enable switches, active low.
+    8    GND   Input      Negative power input.
+    9      S1  Input      Ground.
+   10      S0   I/O       Control input.
+   11      A3   I/O       Control input.
+   12      A0   I/O       Channel A3 input or output.
+   13       A   I/O       Channel A0 input or output.
+   14      A1   I/O       A common input or output.
+   15      A2             Channel A1 input or output.
+   16     VCC             Channel A2 input or output.
+                          Positive power Input.
+
+                               Table 2. Functional Table
+
+/E, Enable            S2          S1                             S0      ON Channel
+      L                                                                      A0, B0
+                      NA          L                              L
+                                                                            CA20241206A4
+www.3peak.com                     4 / 24
+                                                                             TPW4052
+
+                                            12-V General Purpose Analog Switch
+
+L              NA                        L       H  A1, B1
+
+L              NA                        H       L  A2, B2
+
+L              NA                        H       H  A3, B3
+
+H              NA                        X       X  None
+
+(1) X = Don't care, NA = Not Available.
+
+www.3peak.com                            5 / 24     CA20241206A4
+                                                                                 TPW4052
+
+                                                12-V General Purpose Analog Switch
+
+Specifications
+
+Absolute Maximum Ratings (1)
+
+                                Parameter                                            Min      Max        Unit
+
+         Supply Voltage, VCC - VEE                                                   -0.5         13            V
+         Supply Voltage, VCC - GND
+                                                                                     -0.5         13            V
+
+         Supply Voltage, VEE - GND                                                   -6.5     0.5               V
+
+         Analog Switch Voltage                                                     VEE -      VCC + 0.5         V
+                                                                                     0.5
+
+         Analog Switch Current                                                       -25      +25        mA
+
+         Analog Switch Diode Current                                                 -20      +20        mA
+
+         Digital Input Voltage, /E, S2, S1, S0                                     GND VCC + 0.5                V
+
+         Digital Input Diode Current                                                 -20      +20        mA
+
+TJ       Maximum Junction Temperature                                                         150               °C
+TSTG     Storage Temperature Range
+                                                                                     -65      150               °C
+
+TL       Lead Temperature (Soldering, 10 sec)                                                 260               °C
+
+(1) Stresses beyond those listed under Absolute Maximum Ratings may cause permanent damage to the device. Exposure
+    to any Absolute Maximum Rating condition for extended periods may affect device reliability and lifetime.
+
+ESD, Electrostatic Discharge Protection
+
+ Symbol                   Parameter                               Condition        Minimum Level         Unit
+HBM      Human Body Model ESD                   ANSI/ESDA/JEDEC JS-001 (1)
+CDM      Charged Device Model ESD               ANSI/ESDA/JEDEC JS-002 (2)                 1             kV
+
+                                                                                           1             kV
+
+(1) JEDEC document JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD control process.
+(2) JEDEC document JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD control process.
+
+Thermal Information
+
+       Package Type                   JA                JC                                         Unit
+
+SOP16                                 100               50                                        °C/W
+
+TSSOP16                               150               60                                        °C/W
+
+Recommended Operating Conditions (1)
+
+All test conditions: Over operating temperature range, unless otherwise noted.
+
+                                Parameter                                       Min           Max        Unit
+
+Supply Voltage, VCC - VEE                                                       3             12         V
+Supply Voltage, VCC - GND (2)
+                                                                                3             12         V
+
+www.3peak.com                                   6 / 24                                                CA20241206A4
+                                                TPW4052
+
+               12-V General Purpose Analog Switch
+
+                                                 Parameter        Min  Max  Unit
+ Supply Voltage, VEE - GND (2)
+ Select Input Voltage                                             -6   0    V
+ Input Transition Rise and Fall Rate
+ Switch I/O Port Voltage                                          0    VCC  V
+ Operating Temperature Range
+                                                                       100  ns/V
+(1) Select input must be held HIGH or LOW and it must not float.
+(2) The voltage of VCC, VEE need be in the range of VCC - VEE.    VEE  VCC  V
+
+                                                                  -40  125  °C
+
+www.3peak.com  7 / 24                                                       CA20241206A4
+                                                                                              TPW4052
+
+                                                             12-V General Purpose Analog Switch
+
+Electrical Characteristics
+
+All test conditions: single supply, VCC = 4.5 V to 5.5 V, VEE = 0 V, GND = 0 V, unless otherwise noted.
+
+               Parameter                  Conditions                    VCC  25°C  -40°C                 -40°C  Limit  Unit
+                                                                        (V)          to                    to
+                                                                                                                        A
+                                                                                   85°C                  125°C           V
+                                                                                                                         V
+Power Supply                                                                                                            A
+
+ICC        Quiescent Supply Current       VIN = 0 V or VCC              5.5  4     6                     8      Max     
+                                                                                                                        
+Digital Input                                                                                                           
+                                                                                                                        
+VIH        Input Voltage High                                                            2.0             2.0 Min        A
+                                                                                         0.8             0.8 Max        A
+VIL        Input Voltage Low                                                 ±0.4 ±1                     ±1 Max         A
+
+IIN        Control Input Leakage          VIN = 0 V or VCC              5.5                                             ns
+                                                                                                                        ns
+Analog Switch                                                                                                           ns
+                                                                                                                        dB
+RON                                       IOUT = 1 mA, VIS = VEE or     4.5  60                                 Typ     dB
+                                          VCC
+                                                                                                                       mV
+RON                                       IOUT = 1 mA, VIS = VEE or     4.5  100 130 150 Max
+                                          VCC                                                                          MHz
+                                                                                                                        %
+RON        On Resistance Match Between    IOUT = 1 mA, VIS = 2.5 V      4.5  20    30                    35 Max
+           Channels
+
+RFLAT On Resistance Flatness              IOUT = 1 mA                   4.5  60    80                    80 Max
+
+(ON)
+
+ICH (OFF)  Switch OFF Leakage Current on  VIS = VEE, VOS = VCC; or VIS  5.5  ±0.4 ±1                     ±1 Max
+           Channel                        = VCC, VOS = VEE
+
+ICOM       Switch OFF Leakage Current on VIS = VEE, VOS = VCC; or VIS   5.5  ±0.4 ±2                     ±2 Max
+                                                                             ±0.4 ±2                     ±2 Max
+(OFF)      Common                         = VCC, VOS = VEE,
+
+I(ON)      Switch ON Leakage Current      VIS = VEE or VCC              5.5
+
+Dynamic Characteristics
+
+tPHL,      Switch IN to OUT time          CL = 50 pF                    4.5  5                                  Typ
+tPLH
+
+tON        Switch Turn-on Time            CL = 50 pF                    4.5  60                                 Max
+
+tOFF       Switch Turn-off Time           CL = 50 pF                    4.5  50                                 Max
+
+           OFF-Isolation                  f = 1 MHz, RL = 50 , CL =     5    -70                                Typ
+                                          10 pF
+
+           Crosstalk in Channel           f = 1 MHz, RL = 50 , CL =     5    -70                                Typ
+                                          10 pF
+
+                                          Between control and any
+
+           Crosstalk in Control           switch; RL = 600 ; f = 1      5    110                                Typ
+                                          MHz; E or Sn square wave
+
+                                          between VCC and GND
+
+BW         Bandwidth                      RL = 50                       5    200                                Typ
+
+THD Total Harmonic Distortion             RL = 10 k, f = 1 kHz          5    0.05                               Typ
+
+www.3peak.com                                          8 / 24                                                   CA20241206A4
+                                                                     TPW4052
+
+                                    12-V General Purpose Analog Switch
+
+                                                VCC      -40°C -40°C
+                                                (V)
+             Parameter              Conditions       25°C to  to Limit Unit
+
+                                                         85°C 125°C
+
+Capacitance
+
+CIN  Switch Input Capacitance                   5    5                Typ pF
+                                                                      Typ pF
+CCOM Common Output Capacitance                  5    12               Typ pF
+
+CPD  Power Dissipation Capacitance              5    50
+
+www.3peak.com                       9 / 24                            CA20241206A4
+                                                                                              TPW4052
+
+                                                             12-V General Purpose Analog Switch
+
+Electrical Characteristics
+
+All test conditions: single supply, VCC = 3 V to 3.6 V, VEE = 0 V, GND = 0 V, unless otherwise noted.
+
+               Parameter                  Conditions                    VCC  25°C  -40°C               -40°C  Limit   Unit
+                                                                        (V)          to                  to
+                                                                                                                       A
+                                                                                   85°C                125°C            V
+                                                                                                                        V
+Power Supply                                                                                                           A
+
+ICC        Quiescent Supply Current       VIN = 0 V or VCC              3.6  4     6                   8      Max      
+                                                                                                                       
+Digital Input                                                                                                          A
+                                                                                                                       A
+VIH        Input Voltage High                                                      2.0 2.0 Min                         A
+
+VIL        Input Voltage Low                                                       0.8 0.8 Max                         ns
+                                                                                                                       ns
+IIN        Control Input Leakage          VIN = 0 V or VCC              3.6        ±1                  ±1 Max          ns
+                                                                                                                       dB
+Analog Switch                                                                                                          dB
+
+RON                                       IOUT = 1 mA, VIS = VEE or     3    300                                 Typ  mV
+                                          VCC                                100                                 Max
+                                                                             ±0.4 ±1                   ±1 Max         MHz
+RFLAT On Resistance Flatness              IOUT = 1 mA                   3    ±0.4 ±2                   ±2 Max          %
+                                                                             ±0.4 ±2                   ±2 Max          pF
+(ON)                                                                                                                   pF
+
+ICH (OFF)  Switch OFF Leakage Current on  VIS = VEE, VOS = VCC; or VIS  3.6
+           Channel                        = VCC, VOS = VEE
+
+ICOM       Switch OFF Leakage Current on VIS = VEE, VOS = VCC; or VIS   3.6
+
+(OFF)      Common                         = VCC, VOS = VEE,
+
+I(ON)      Switch ON Leakage Current      VIS = VEE or VCC              3.6
+
+Dynamic Characteristics
+
+tPHL,      Switch IN to OUT time          CL = 50 pF                    3    5                                Typ
+tPLH
+
+tON        Switch Turn-on Time            CL = 50 pF                    3    70                               Max
+
+tOFF       Switch Turn-off Time           CL = 50 pF                    3    60                               Max
+
+           OFF-Isolation                  f = 1 MHz, RL = 50 , CL =     3.3  -70                              Typ
+                                          10 pF
+
+           Crosstalk in Channel           f = 1 MHz, RL = 50 , CL =     3.3  -70                              Typ
+                                          10 pF
+
+                                          Between control and any
+
+           Crosstalk in Control           switch; RL = 600 ; f = 1      3.3  110                              Typ
+                                          MHz; E or Sn square wave
+
+                                          between VCC and GND
+
+BW         Bandwidth                      RL = 50                       3.3  200                              Typ
+
+THD Total Harmonic Distortion             RL = 10 k, f = 1 kHz          3.3  0.2                              Typ
+
+Capacitance
+
+CIN        Switch Input Capacitance                                     3.3  5                                Typ
+
+CCOM Common Output Capacitance                                          3.3  12                               Typ
+
+www.3peak.com                                          10 / 24                                                CA20241206A4
+                                                                     TPW4052
+
+                                    12-V General Purpose Analog Switch
+
+                                                VCC      -40°C -40°C
+                                                (V)
+     Parameter                      Conditions       25°C to  to Limit Unit
+
+                                                         85°C 125°C
+
+CPD  Power Dissipation Capacitance              3.3  50               Typ pF
+
+www.3peak.com                       11 / 24                           CA20241206A4
+                                                                                              TPW4052
+
+                                                             12-V General Purpose Analog Switch
+
+Electrical Characteristics
+
+All test conditions: single supply, VCC = 9 V to 11 V, VEE = 0 V, GND = 0 V, unless otherwise noted.
+
+               Parameter                  Conditions                    VCC  25°C  -40°C              -40°C  Limit  Unit
+                                                                        (V)          to                 to
+                                                                                                                     A
+                                                                                   85°C               125°C           V
+                                                                                                                      V
+Power Supply                                                                                                         A
+
+ICC        Quiescent Supply Current       VIN = 0 V or VCC              9    8     12                 16 Max         
+                                                                                                                     
+Digital Input                                                                                                        
+                                                                                                                     
+VIH        Input Voltage High                                                            2.4          2.4 Min        A
+                                                                                         0.8          0.8 Max        A
+VIL        Input Voltage Low                                                 ±0.4 ±1                  ±1 Max         A
+
+IIN        Control Input Leakage          VIN = 0 V or VCC              11                                           ns
+                                                                                                                     ns
+Analog Switch                                                                                                        ns
+                                                                                                                     dB
+RON                                       IOUT = 1 mA, VIS = VEE or     9    50                              Typ     dB
+                                          VCC
+                                                                                                                    mV
+RON                                       IOUT = 1 mA, VIS = VEE or     9    80    95 105 Max
+                                          VCC                                                                       MHz
+                                                                                                                     %
+RON        On Resistance Match Between    IOUT = 1 mA, VIS = 1 V        9    15    25                 30 Max
+           Channels
+
+RFLAT On Resistance Flatness              IOUT = 1 mA                   9    30    40                 40 Max
+
+(ON)
+
+ICH (OFF)  Switch OFF Leakage Current on  VIS = VEE, VOS = VCC; or VIS  11   ±0.4 ±1                  ±1 Max
+           Channel                        = VCC, VOS = VEE
+
+ICOM       Switch OFF Leakage Current on VIS = VEE, VOS = VCC; or VIS   11   ±0.4 ±2                  ±2 Max
+                                                                             ±0.4 ±2                  ±2 Max
+(OFF)      Common                         = VCC, VOS = VEE,
+
+I(ON)      Switch ON Leakage Current      VIS = VEE or VCC              11
+
+Dynamic Characteristics
+
+tPHL,      Switch IN to OUT time          CL = 50 pF                    9    5                               Typ
+tPLH
+
+tON        Switch Turn-on Time            CL = 50 pF                    9    60                              Max
+
+tOFF       Switch Turn-off Time           CL = 50 pF                    9    50                              Max
+
+           OFF-Isolation                  f = 1 MHz, RL = 50 , CL =     10   -70                             Typ
+                                          10 pF
+
+           Crosstalk in Channel           f = 1 MHz, RL = 50 , CL =     10   -70                             Typ
+                                          10 pF
+
+                                          Between control and any
+
+           Crosstalk in Control           switch; RL = 600 ; f = 1      10   220                             Typ
+                                          MHz; E or Sn square wave
+
+                                          between VCC and GND
+
+BW         Bandwidth                      RL = 50                       10   200                             Typ
+
+THD Total Harmonic Distortion             RL = 10 k, f = 1 kHz          10   0.03                            Typ
+
+www.3peak.com                                          12 / 24                                               CA20241206A4
+                                                                     TPW4052
+
+                                    12-V General Purpose Analog Switch
+
+                                                VCC      -40°C -40°C
+                                                (V)
+             Parameter              Conditions       25°C to  to Limit Unit
+
+                                                         85°C 125°C
+
+Capacitance
+
+CIN  Switch Input Capacitance                   10   5                Typ pF
+                                                                      Typ pF
+CCOM Common Output Capacitance                  10   12               Typ pF
+
+CPD  Power Dissipation Capacitance              10   50
+
+www.3peak.com                       13 / 24                           CA20241206A4
+                                                                                              TPW4052
+
+                                                             12-V General Purpose Analog Switch
+
+Electrical Characteristics
+
+All test conditions: dual supply, VCC = 4.5 V to 5.5 V, VEE = -4.5 V to 5.5 V, GND = 0 V, unless otherwise noted.
+
+               Parameter                            Conditions          VCC/V   25°C  -40°C  -40°C  Limit               Unit
+                                          VIN = 0 V or VCC              EE (V)          to     to
+                                                                                  8                                      A
+                                                                        5.5/-         85°C   125°C
+                                                                         5.5    ±0.4                                     V
+Power Supply                                                                     50                                      V
+                                                                                 80                                      A
+ICC        Quiescent Supply Current                                              15   12     16 Max
+                                                                                 30                                      
+Digital Input                                                                   ±0.4                                     
+                                                                                ±0.4                                     
+VIH        Input Voltage High                                                   ±0.4  70% × 70% ×   Min                  
+                                                                                  5                 Max                  A
+                                                                                 60   VCC    VCC                         A
+                                                                                 50                                      A
+VIL        Input Voltage Low                                                    -70   30% × 30% ×
+                                                                                -70                                      ns
+                                                                                      VCC    VCC                         ns
+                                                                                                                         ns
+IIN        Control Input Leakage          VIN = 0 V or VCC              5.5/-         ±1     ±1 Max                      dB
+                                                                         5.5                                             dB
+
+Analog Switch
+
+RON                                       IOUT = 1 mA, VIS = VEE or     4.5/-                                      Typ
+                                          VCC                            4.5
+
+RON                                       IOUT = 1 mA, VIS = VEE or     4.5/-         95 105 Max
+                                          VCC                            4.5
+
+RON        On Resistance Match Between    IOUT = 1 mA, VIS = -3.5 V     4.5/-         25     30 Max
+           Channels                                                      4.5
+
+RFLAT      On Resistance Flatness         IOUT = 1 mA                   4.5/-         40     40 Max
+                                                                         4.5
+(ON)
+
+ICH (OFF)  Switch OFF Leakage Current on  VIS = VEE, VOS = VCC; or VIS  5.5/-         ±1     ±1 Max
+           Channel                        = VCC, VOS = VEE               5.5
+
+ICOM       Switch OFF Leakage Current on VIS = VEE, VOS = VCC; or VIS 5.5/-           ±2     ±2 Max
+
+(OFF)      Common                         = VCC, VOS = VEE,             5.5
+
+I(ON)      Switch ON Leakage Current      VIS = VEE or VCC              5.5/-         ±2     ±2 Max
+                                                                         5.5
+
+Dynamic Characteristics
+
+tPHL,      Switch IN to OUT time          CL = 50 pF                    4.5/-                       Typ
+tPLH                                                                     4.5                        Max
+                                                                                                    Max
+tON        Switch Turn-on Time            CL = 50 pF                    4.5/-                       Typ
+                                                                         4.5                        Typ
+
+tOFF       Switch Turn-off Time           CL = 50 pF                    4.5/-
+                                                                         4.5
+
+           OFF-Isolation                  f = 1 MHz, RL = 50 , CL =     5/-5
+                                          10 pF
+
+           Crosstalk in Channel           f = 1 MHz, RL = 50 , CL =     5/-5
+                                          10 pF
+
+www.3peak.com                                          14 / 24                                      CA20241206A4
+                                                                               TPW4052
+
+                                              12-V General Purpose Analog Switch
+
+             Parameter              Conditions                VCC/V   25°C  -40°C  -40°C  Limit  Unit
+                                                              EE (V)          to     to
+                                                                                                 mV
+                                                                            85°C   125°C
+                                                                                                 MHz
+                                    Between control and any                                       %
+
+     Crosstalk in Control           switch; RL = 600 ; f = 1  5/-5    220                 Typ     pF
+                                    MHz; E or Sn square wave                                      pF
+                                                                                                  pF
+                                    between VCC and GND
+
+BW   Bandwidth                      RL = 50                   5/-5 100                    Typ
+                                                                                          Typ
+THD Total Harmonic Distortion       RL = 10 k, f = 1 kHz      5/-5 0.03
+                                                                                          Typ
+Capacitance                                                                               Typ
+                                                                                          Typ
+CIN  Switch Input Capacitance                                 5/-5    5
+
+CCOM Common Output Capacitance                                5/-5 12
+
+CPD  Power Dissipation Capacitance                            5/-5 50
+
+www.3peak.com                                 15 / 24                                     CA20241206A4
+                                                                            TPW4052
+
+                                           12-V General Purpose Analog Switch
+
+Typical Performance Characteristics
+
+250                      Vcc=9v                                                                                  1.0
+200                      Vcc=4.5V                                                                                0.0
+150                      Vcc=3.0v                                                                               -1.0
+100RON(OHM)                                                                                                     -2.0
+                                                                                                                -3.0      Vcc=9V
+ 50                                                                                                   Gain(dB)  -4.0      Vcc=4.5V
+   0                                                                                                            -5.0
+     0.0       2.0  4.0     6.0       8.0                                                                       -6.0      10M       100M
+                                                                                                                -7.0
+                    Vis(V)                                                                                                Frenquency(Hz)
+                                                                                                                      1M
+
+               Figure 1. RON vs. VIS                                                                                      Figure 2. Bandwidth
+
+www.3peak.com                              16 / 24                                                                                             CA20241206A4
+                                                                         TPW4052
+
+                                        12-V General Purpose Analog Switch
+
+Test Circuit and Waveforms
+
+               Figure 3. AC Test Circuit and Test Waveforms
+
+               Figure 4. Off Isolation           Figure 5. Crosstalk
+
+www.3peak.com                           17 / 24                       CA20241206A4
+                                                                                 TPW4052
+
+                                                      12-V General Purpose Analog Switch
+
+Application and Implementation
+
+                                                                                Note
+   Information in the following application sections is not part of the 3PEAK's component specification and 3PEAK does not
+   warrant its accuracy or completeness. 3PEAK's customers are responsible for determining suitability of components for
+   their purposes. Customers should validate and test their design implementation to confirm system functionality.
+
+Application Information
+
+A 0.1-F bypass capacitor on VCC and GND is recommended to prevent power disturbance. Another 0.1-F bypass capacitor
+on VEE and GND is also recommended if the VEE is not connected to GND.
+
+www.3peak.com  18 / 24  CA20241206A4
+                                                                        TPW4052
+
+                                       12-V General Purpose Analog Switch
+
+Tape and Reel Information
+
+Order Number   Package      D1   W1    A0       B0                                    K0    P0    W0      Pin1
+                           (mm)                                                            (mm)  (mm)  Quadrant
+                                 (mm) (mm) (1) (mm) (1) (mm) (1)
+                                                                                             8     16      Q1
+TPW4052-SR     SOP16       330   21.6  6.6      10.4                                  2.1    8     12      Q1
+
+TPW4052-TR     TSSOP16     330   17.6  6.8      5.5                                   1.5
+
+(1) The value is for reference only. Contact the 3PEAK factory for more information.
+
+www.3peak.com                          19 / 24                                                   CA20241206A4
+                                                             TPW4052
+
+                            12-V General Purpose Analog Switch
+
+Package Outline Dimensions
+
+SOP16
+
+www.3peak.com               20 / 24  CA20241206A4
+                                                TPW4052
+
+               12-V General Purpose Analog Switch
+
+TSSOP16
+
+www.3peak.com  21 / 24  CA20241206A4
+                                                                                                                                            TPW4052
+
+                                                                                                           12-V General Purpose Analog Switch
+
+Order Information
+
+Order Number       Operating Temperature  Package                                     Marking Information  MSL  Transport Media, Quantity  Eco Plan
+                               Range
+                                                                                                             3      Tape and Reel, 2500      Green
+TPW4052-SR         -40 to 125°C           SOP16                                       W4052                  3      Tape and Reel, 3000      Green
+
+TPW4052-TR         -40 to 125°C           TSSOP16                                     W4052
+
+Green: 3PEAK defines "Green" to mean RoHS compatible and free of halogen substances.
+
+www.3peak.com                                      22 / 24                                                                                 CA20241206A4
+                                                                                 TPW4052
+
+                                                      12-V General Purpose Analog Switch
+
+                         IMPORTANT NOTICE AND DISCLAIMER
+
+Copyright© 3PEAK 2012-2024. All rights reserved.
+Trademarks. Any of the  or 3PEAK trade names, trademarks, graphic marks, and domain names contained in
+this document /material are the property of 3PEAK. You may NOT reproduce, modify, publish, transmit or distribute any
+Trademark without the prior written consent of 3PEAK.
+Performance Information. Performance tests or performance range contained in this document/material are either results
+of design simulation or actual tests conducted under designated testing environment. Any variation in testing environment or
+simulation environment, including but not limited to testing method, testing process or testing temperature, may affect actual
+performance of the product.
+Disclaimer. 3PEAK provides technical and reliability data (including data sheets), design resources (including reference
+designs), application or other design recommendations, networking tools, security information and other resources "As Is".
+3PEAK makes no warranty as to the absence of defects, and makes no warranties of any kind, express or implied, including
+without limitation, implied warranties as to merchantability, fitness for a particular purpose or non-infringement of any third-
+party's intellectual property rights. Unless otherwise specified in writing, products supplied by 3PEAK are not designed to
+be used in any life-threatening scenarios, including critical medical applications, automotive safety-critical systems, aviation,
+aerospace, or any situations where failure could result in bodily harm, loss of life, or significant property damage. 3PEAK
+disclaims all liability for any such unauthorized use.
+
+www.3peak.com  23 / 24  CA20241206A4
+                                                                TPW4052
+
+                                  12-V General Purpose Analog Switch
+
+               This page intentionally left blank
+
+www.3peak.com  24 / 24  CA20241206A4
+

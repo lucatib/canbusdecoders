@@ -1,0 +1,243 @@
+1.Description                                                     UMW JRC4558D
+
+UMW JRC4558 is a low noise dual operational                                                                 Double operational amplifier
+amplifier circuit, which can be used as active
+filter, compensation amplifier, audio preamplifier,            2.Features
+equalization amplifier and linear amplifier in ele-
+ctronic instruments.                                             Phase compensation circuit is included;
+                                                                 Low noise VNI=2.5µVrms;
+3.Functional Block Diagram                                       Speed high frequency bandwidth BW=3MHz;
+                                                                 Package form: DIP8 / SOP8;
+
+                               OUT1 1                               8 VCC
+
+                                    IN1- 2                          7 OUT2
+
+                                    IN1+ 3                          6 IN2-
+
+                                    VEE 4                           5 IN2+
+
+                                                     SOP-8
+
+Pin Descriptions
+
+Pin               Function               Symbol                Pin        Function         Symbol
+                                                                       In phase input 2       IN2+
+1                 Output 1                  OUT1               5                              IN2-
+                                                                         Invert input 2      OUT2
+2                 Reverse input 1           IN1-               6            Output 2          VCC
+
+3                 In-phase input 1          IN1+               7    Positive power supply
+
+4                 Negative power supply     VEE                8
+
+UTD Semiconductor Co.,Limited                        Jun.2025                              1 of 9
+www.umw-ic.com
+www.umw-ic.com                              UMW JRC4558D
+
+                                                                               Double operational amplifier
+
+4.limit Parameters
+
+Tamb=25°C unless otherwise specified.
+
+                Parameter Name              Symbol     Rating                       Units
+                                             VCC/VEE      ±18                          V
+Supply voltage                                            ±18                          V
+                                                VID       ±15                          V
+Differential mode input voltage                 VIC       500
+                                                          360                        mW
+Common mode input voltage                       PD                                   mW
+                                                      -45 to 85                       °C
+Power waste                            DIP     Tamb   -55 to 125                      °C
+                                       SOP     TSTG
+
+Working environment temperature
+Storage temperature
+
+2 of 9                                      UTD Semiconductor Co.,Limited
+                                                                          Jun.2025
+www.umw-ic.com                                              UMW JRC4558D
+
+                                                                                               Double operational amplifier
+
+5.Electrical Characteristics
+
+Unless otherwise specified, Tamb=25°C, VCC=+15V, VEE=-15V.
+
+              Parameter         Symbol            Conditions  Min. Typ. Max. Units
+Supply current
+Input offset current            ICC     RL=                        3.5 5.7 mA
+Input offset voltage
+Input bias current              IIO     VCM=0V                     5 200 nA
+Common-mode input voltage
+                                VIO RS<10K                         2    6 mV
+Maximum output voltage
+                                IIB     VCM=0V                     25 600 nA
+Output short-circuit current
+Output sink current             VIC                           ±12 ±14   V
+Open-loop voltage gain
+Common mode rejection ratio               RL=10K              ±12 ±14   V
+Supply voltage rejection ratio  VOM
+Output voltage slew rate                                      ±10 ±13   V
+Unit incremental bandwidth                RL=2K
+Equivalent input noise voltage
+                                IOS                           40        80 mA
+
+                                IOSINK VO=±10V, RL=2K         -80       -40 mA
+
+                                AVO                           86 100    dB
+
+                                CMRR RS<10K                   70 95     dB
+
+                                KSVR                          77 90     dB
+
+                                SR AV=1, RL=2K                     1    V/µS
+
+                                BW                                 3    MHz
+
+                                VNI RS=1K, f=30Hz-30KHz            2.5  µVrms
+
+                UTD Semiconductor Co.,Limited                           3 of 9
+                Jun.2025
+www.umw-ic.com                                                                                     UMW JRC4558D
+
+6.1 Typical Characterisitics                                                                                                          Double operational amplifier
+
+VOPP, Maximum Output Voltage                                           Maximum Output Voltage (V)
+    Swing (VPP)
+
+                                  Load Resistance ()                                          Load Resistance ()
+                                                                       Figure 2: Maximum Output Voltage vs. Load Resistance
+                     Figure 1: Maximum Output Voltage swing
+                                   vs. Load Resistance
+
+Equivalent input Noise Voltage                                         THD+N (%)
+    (nV/Hz)
+
+                                               Frequency (Hz)                                              Output Voltage (Vrms)
+                                Figure 3: Voltage Noise vs. Frequency                              Figure 4: THD+N vs. output Voltage
+
+Supply Current (mA)                                                    Supply Current (mA)
+
+                       Supply Voltage V+/V- (V)                                                               Ambient Temperature (°C)
+          Figure 5: Supply Current vs. supply Voltage                                               Figure 6: Supply Current vs. Temperature
+
+4 of 9                                                                                             UTD Semiconductor Co.,Limited
+                                                                                                                                 Jun.2025
+www.umw-ic.com                                                                                               UMW JRC4558D
+
+6.2 Typical Characterisitics                                                                                                                    Double operational amplifier
+
+Input Offset Voltage (mV)                                                        Input Offset Voltage (mV)
+
+                                         Ambient Temperature (°C)                                Supply Voltage V+/V- (V)
+                            Figure 7: Input Offset Voltage vs. Temperature       Figure 8: Input Offset Voltage vs. supply Voltage
+
+Input Offset Voltage (mV)                                                        Input Bias Current (nA)
+
+          Common-Mode Input Voltage (V)                                                       Ambient Temperature (°C)
+                                                                                 Figure 10: Input Bias Current vs. Temperature
+Figure 9: Input Offset Voltage vs. Common-Mode
+                        Input Voltage
+
+Maximum Output Voltage (V)                                                       Maximum Output Voltage (V)
+
+                                         Ambient Temperature (°C)                              Supply Voltage V+/V- (V)
+                            Figure 11: Maximum Output Voltage Swing vs.          Figure 12: Maximum Output Voltage Swing vs.
+
+                                                  Temperature                                         supply Voltage
+
+                                                  UTD Semiconductor Co.,Limited                                                                       5 of 9
+                                                  Jun.2025
+www.umw-ic.com                                                                                                                 UMW JRC4558D
+
+6.3 Typical Characterisitics                                                                                                                                      Double operational amplifier
+
+Large Signal Voltage Gain (dB)
+                                                                                                 VOPP, Maximum Output Voltage
+
+                                                                                                     Swing (V)
+
+                        Frequency (Hz)                                  Frequency (Hz)
+Figure 13: Large Signal Voltage Gain vs. Frequency
+                                                    Figure 14: Maximum Output Voltage Swing vs.
+                                                                           Frequency
+
+7.Representative Schematic Diagram
+
+(for single operational amplifier)                  UTD Semiconductor Co.,Limited
+6 of 9                                                                            Jun.2025
+www.umw-ic.com                                                                                  UMW JRC4558D
+
+8.SOP-8 Package Outline Dimensions                                                                                                 Double operational amplifier
+
+                                                                                          D
+
+     E1      E                                                                                          c
+                                                                                                                       L
+
+                   e
+
+                b                                                                                       
+
+                                               A1
+
+         A2                                        A
+
+DIMENSIONS (mm are the original dimensions)
+
+Symbol A A1 A2 b      c                                                                      D  E E1 e    L               
+
+Min  1.350 0.000 1.350 0.330 0.170 4.700 3.800 5.800 1.270 0.400 0°
+
+Max  1.750 0.100 1.550 0.510 0.250 5.100 4.000 6.200 BSC 1.270 8°
+
+                UTD Semiconductor Co.,Limited                                                                               7 of 9
+                Jun.2025
+www.umw-ic.com                                UMW JRC4558D
+
+9.Ordering Information                                                           Double operational amplifier
+
+                                      4558D
+                                         JRC
+
+                                 UMW yww
+
+                                              yww: Batch Code
+
+          Order Code    Package  Base QTY                      Delivery Mode
+        UMW JRC4558D      SOP-8      2500                        Tape and reel
+
+8 of 9                           UTD Semiconductor Co.,Limited
+                                                               Jun.2025
+www.umw-ic.com                                 UMW JRC4558D
+
+                                                                                  Double operational amplifier
+
+10.Disclaimer
+
+UMW reserves the right to make changes to all products, specifications. Customers should obtain the latest version
+of product documentation and verify the completeness and currency of the information before placing an order.
+
+When applying our products, please do not exceed the maximum rated values, as this may affect the reliability of the
+entire system. Under certain conditions, any semiconductor product may experience faults or failures. Buyers are
+responsible for adhering to safety standards and implementing safety measures during system design, prototyping,
+and manufacturing when using our products to prevent potential failure risks that could lead to personal injury or
+property damage.
+
+Unless explicitly stated in writing, UMW products are not intended for use in medical, life-saving, or life-sustaining
+applications, nor for any other applications where product failure could result in personal injury or death. If customers
+use or sell the product for such applications without explicit authorization, they assume all associated risks.
+
+When reselling, applying, or exporting, please comply with export control laws and regulations of China, the United
+States, the United Kingdom, the European Union, and other relevant countries, regions, and international
+organizations.
+
+This document and any actions by UMW do not grant any intellectual property rights, whether express or implied,
+by estoppel or otherwise. The product names and marks mentioned herein may be trademarks of their respective
+owners.
+
+                UTD Semiconductor Co.,Limited  9 of 9
+                Jun.2025
+
