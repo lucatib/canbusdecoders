@@ -102,3 +102,5 @@ Nota: il firmware fd10_radio.c oggi non gestisce i tasti ne' invia pacchetti all
 - [commaai/opendbc](https://github.com/commaai/opendbc), file `ford_cgea1_2_ptcan_2011.dbc`: DBC Ford, ma del PT-CAN (HS-CAN), non dell'MS-CAN a 125 kbit/s su cui lavora la scatoletta.
 - [pyrocrazy130/ford-can-bus](https://github.com/pyrocrazy130/ford-can-bus): registrazioni candump di una Ford, utili solo come esempio di cattura.
 - Se l'utente ricorda il nome del progetto sulla Mondeo, aggiungerlo qui.
+
+**Conferma dell'utente (2026-12-20):** pulsante di avviamento senza freno = accessori; con il freno premuto = accensione/avviamento. ACC della scatoletta deve restare attivo in entrambi gli stati. Cattura da fare: pulsante senza freno (accessori), con freno (accensione), spento; cercare il messaggio che distingue i tre stati.
