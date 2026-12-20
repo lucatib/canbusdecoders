@@ -52,3 +52,13 @@ Cavi 16 poli per radio Android con alimentazione, senza scatoletta o con la scat
 - **Schemi**: gli unici pubblici restano smartgauges/canbox (VW-NC03 e Volvo OD2, gia' in `schemi_simili/`) e il thread XDA ["CANBOX, CAN decoder reverse engineering"](https://xdaforums.com/t/canbox-can-decoder-reverse-engineering.4057759/) (pin-out a 20 poli e un KiCad di terzi, da leggere).
 - **Mappatura CAN Focus Mk2/Mk2.5 (stessa base della Kuga Mk1)**: ["Ford Focus MK2 HS-CAN and MS-CAN Code Mapping"](https://forum.realdash.net/t/ford-focus-mk2-hs-can-and-ms-can-code-mapping/10063) (RealDash, Alvaro_Silva, marzo 2026, Focus 2.5 brasiliana 2012). Mappa luci, porte, bagagliaio, RPM, velocita'. File XML e catalogo PID su una cartella [Google Drive](https://drive.google.com/drive/folders/1vVO3ksMkpHyznsh1anvmr8c0--udSMEL) che richiede accesso (non scaricata) e non nel repository RealDash-extras. Priorita': ottenerli, e' la fonte piu' vicina alla Kuga.
 - Altre fonti Ford: [guida Ford Owners Club](https://www.fordownersclub.com/forums/topic/31287-guide-for-focus-mk2mk25-c-maxkuga-~elm-327-cable-and-ff2-program/) per l'MS-CAN di Focus Mk2/C-Max/Kuga (ELM modificato).
+
+### Thread XDA "CANBOX, CAN decoder reverse engineering" (6 pagine) e "CanBox versions" (13 pagine)
+Letti il 2026-12-20: nessuno schema Ford, nessun KiCad di terzi trovato oltre a smartgauges. Utile:
+- Trama Raise verso la radio: `2E cmd len dati chk`, con `chk = 0xFF - (cmd + len + dati) & 0xFF`. Esempio sterzo: `2E 26 02 hi lo chk`. Il decoder manda dati solo quando cambia qualcosa sul bus; la radio invia richieste.
+- Baud: un utente dice che la Raise usa 9600 e le "SK" 38400; canbox-core dice 38400 per Raise. Da verificare con la radio ATOTO.
+- Pin-out a 16 poli di una VW Raise: 1 GND, 9 B+, 2 CANH, 10 CANL, 11 ACC, 7 RX MCU, 16 TX MCU. Su una PA-SS-05 a 20 poli i pin "vuoti" sono programmabili: 3 ILL, 4 BRAKE, 12 REVERSE, 6+14 altoparlante, 7/16 key1/key2. Variano da modello a modello.
+- Selezione protocollo sulla radio: nelle impostazioni di fabbrica si sceglie il tipo "Simple" o "Raise" e il modello auto. Simple e Raise sono protocolli diversi della stessa scatoletta lato radio.
+- Consiglio per il cavo: confrontare pin per pin il connettore ISO della radio con quello del cavo del decoder; di solito vanno riordinati.
+- Pagina con cablaggio di un altro decoder (KJD-SS-GM-05): https://dan.berladyn.online/gm/canbus-decoder-kjd-ss-gm-05-2018-08-16/
+- Codice radio-scatoletta Android: https://github.com/runmousefly/Work/tree/master/mcuserial, https://github.com/cxsichen/helllo-world (canreader), https://github.com/morcibacsi/JunsunPSARemote
