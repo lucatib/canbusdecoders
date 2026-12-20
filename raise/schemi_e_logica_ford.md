@@ -27,3 +27,11 @@ Catturare il bus MS-CAN della Kuga con la radio spenta e accesa, chiave in 3 pos
 
 ## Cavo
 Il RZ-FD10 usa un cablaggio Ford a 16 poli sul lato auto. Il lato radio ATOTO S8 Lite (connettore a 8 poli del decoder) va identificato prima di comprare: non ho trovato un cavo con quel nome.
+
+## Adattatori Ford Kuga Mk1 in vendita (AliExpress ed eBay)
+Ricerca del 2026-12-20. Nessun firmware .bin trovato per RZ-FD10/FD60/FD69 né per altri modelli: non scaricati binari da fonti non verificate.
+- [FDF2, CAN-UART nero 20+16 poli](https://www.aliexpress.com/item/1005002718903038.html), famiglia Raise probabile (manuale con logo Raise)
+- [16 pin per Focus Mk2, Mondeo, Kuga](https://www.aliexpress.us/item/3256810474193187.html)
+- [Kuga 2009-2012 con decoder CAN](https://www.ebay.com/itm/267118792135)
+- Consiglio dei venditori: per aggiornamenti il firmware lo fornisce il venditore su richiesta dal numero di modello.
+- Da fare: ritrovare nello storico ordini AliExpress dell'utente il venditore e il modello comprato.
