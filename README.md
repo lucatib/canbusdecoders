@@ -4,6 +4,8 @@ A study of the CAN bus decoders ("canbox") used with Android car radios: hardwar
 
 Repository: https://github.com/lucatib/canbusdecoders
 
+![Photo of the Raise RZ-FD10 board, then its 3D reconstruction in KiCad](raise/procedure/images/00_photo_to_3d.png)
+
 ## From photos to schematic and layout
 
 [![Photos and KiCad reconstruction of the Raise RZ-FD10](raise/procedure/images/09_comparison.jpg)](raise/procedure/README.md)
