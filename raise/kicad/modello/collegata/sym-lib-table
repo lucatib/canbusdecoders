@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "raise_fd10_foto") (type "KiCad") (uri "${KIPRJMOD}/raise_fd10_foto.kicad_sym") (options "") (descr "Symbols drawn from raise_fd10_finale.json"))
+)

@@ -1,0 +1,270 @@
+{
+  "saved": true,
+  "folder": "C:\\Workspace\\canbusdecoders\\raise\\foto\\preparate",
+  "faces": {
+    "front": {
+      "source": "C:\\Workspace\\canbusdecoders\\raise\\foto\\raise_fd10_fronte_4k.jpg",
+      "size_mm": [
+        39.4,
+        66.0
+      ],
+      "quality": {
+        "blur_mm": 0.089,
+        "glare": 0.0,
+        "tilt": 1.08,
+        "px_per_mm": 35.0
+      },
+      "corners": {
+        "how": "given",
+        "px": [
+          [
+            303.0,
+            806.0
+          ],
+          [
+            1719.0,
+            880.0
+          ],
+          [
+            1701.0,
+            3096.0
+          ],
+          [
+            368.0,
+            3205.0
+          ]
+        ]
+      },
+      "file": "C:\\Workspace\\canbusdecoders\\raise\\foto\\preparate\\front.png",
+      "mm_per_px": 0.0286,
+      "origin_px": [
+        104.9,
+        104.9
+      ]
+    },
+    "back": {
+      "source": "C:\\Workspace\\canbusdecoders\\raise\\foto\\raise_fd10_retro_4k.jpg",
+      "size_mm": [
+        39.4,
+        66.0
+      ],
+      "quality": {
+        "blur_mm": 0.083,
+        "glare": 0.001,
+        "tilt": 1.02,
+        "px_per_mm": 23.8
+      },
+      "corners": {
+        "how": "given",
+        "px": [
+          [
+            541.0,
+            1188.0
+          ],
+          [
+            1491.0,
+            1206.0
+          ],
+          [
+            1465.0,
+            2770.0
+          ],
+          [
+            537.0,
+            2767.0
+          ]
+        ]
+      },
+      "file": "C:\\Workspace\\canbusdecoders\\raise\\foto\\preparate\\back.png",
+      "mm_per_px": 0.04198,
+      "origin_px": [
+        71.5,
+        71.5
+      ]
+    }
+  },
+  "warnings": [],
+  "alignment": {
+    "by": "landmarks",
+    "flip": "left-right",
+    "landmarks": [
+      "h1",
+      "h2",
+      "h3",
+      "h4"
+    ],
+    "residual_mm": 0.34,
+    "to_front_mm": [
+      [
+        -1.0,
+        0.0,
+        39.42233
+      ],
+      [
+        0.0,
+        1.0,
+        0.12833
+      ]
+    ],
+    "back_through_front": "C:\\Workspace\\canbusdecoders\\raise\\foto\\preparate\\back-through-front.png"
+  },
+  "tiles": [
+    {
+      "file": "C:\\Workspace\\canbusdecoders\\raise\\foto\\preparate\\tiles\\front-r1c1.png",
+      "face": "front",
+      "box_mm": [
+        -3.0,
+        -3.0,
+        36.979,
+        36.979
+      ],
+      "mm_per_px": 0.0286,
+      "front_box_mm": [
+        -3.0,
+        -3.0,
+        36.979,
+        36.979
+      ]
+    },
+    {
+      "file": "C:\\Workspace\\canbusdecoders\\raise\\foto\\preparate\\tiles\\front-r1c2.png",
+      "face": "front",
+      "box_mm": [
+        2.434,
+        -3.0,
+        42.413,
+        36.979
+      ],
+      "mm_per_px": 0.0286,
+      "front_box_mm": [
+        2.434,
+        -3.0,
+        42.413,
+        36.979
+      ]
+    },
+    {
+      "file": "C:\\Workspace\\canbusdecoders\\raise\\foto\\preparate\\tiles\\front-r2c1.png",
+      "face": "front",
+      "box_mm": [
+        -3.0,
+        29.029,
+        36.979,
+        69.009
+      ],
+      "mm_per_px": 0.0286,
+      "front_box_mm": [
+        -3.0,
+        29.029,
+        36.979,
+        69.009
+      ]
+    },
+    {
+      "file": "C:\\Workspace\\canbusdecoders\\raise\\foto\\preparate\\tiles\\front-r2c2.png",
+      "face": "front",
+      "box_mm": [
+        2.434,
+        29.029,
+        42.413,
+        69.009
+      ],
+      "mm_per_px": 0.0286,
+      "front_box_mm": [
+        2.434,
+        29.029,
+        42.413,
+        69.009
+      ]
+    },
+    {
+      "file": "C:\\Workspace\\canbusdecoders\\raise\\foto\\preparate\\tiles\\back-r1c1.png",
+      "face": "back",
+      "box_mm": [
+        -3.0,
+        -3.0,
+        42.417,
+        55.682
+      ],
+      "mm_per_px": 0.04198,
+      "front_box_mm": [
+        -2.99,
+        -2.87,
+        42.42,
+        55.81
+      ]
+    },
+    {
+      "file": "C:\\Workspace\\canbusdecoders\\raise\\foto\\preparate\\tiles\\back-r2c1.png",
+      "face": "back",
+      "box_mm": [
+        -3.0,
+        10.306,
+        42.417,
+        68.988
+      ],
+      "mm_per_px": 0.04198,
+      "front_box_mm": [
+        -2.99,
+        10.43,
+        42.42,
+        69.12
+      ]
+    }
+  ],
+  "needs_reading": {
+    "how": "Read the tiles: every part's designator, package, marking exactly as printed, side and position_mm (front_box_mm says where a tile is; positions are mm from the board's top-left corner seen from the front), saved with update_board_model. Then trace_board_tracks for the face without parts; follow the other tracks on view_board_photo and pass their routes to propose_connections_from_photo, which saves those that hold. Never guess under a part.",
+    "shape": {
+      "parts": [
+        {
+          "ref": "designator, no dots, e.g. U1",
+          "package": "e.g. SOIC-8",
+          "position_mm": "[x, y] mm from the board's top-left corner seen from the front, or null",
+          "side": "front or back",
+          "rotation": "degrees",
+          "pin1_mm": "[x, y] of pin 1, optional",
+          "fitted": "false for pads left empty",
+          "marking_raw": "the marking exactly as read",
+          "candidates": [
+            {
+              "mpn": "part number",
+              "description": "text",
+              "confidence": "0 to 1"
+            }
+          ],
+          "function": "the circuit it belongs to, e.g. CAN or Power, optional",
+          "confirmed_mpn": "the part number once certain, else null"
+        }
+      ],
+      "connections": [
+        {
+          "a": "U1.7",
+          "b": "J1.1.3 (connector.row.column)",
+          "source": "photo or continuity",
+          "status": "confirmed or hypothesis (default: by source; a photo cannot confirm)",
+          "confidence": "0 to 1",
+          "evidence": {
+            "photo": "file name",
+            "box": "[x0, y0, x1, y1] pixels"
+          }
+        }
+      ]
+    },
+    "board": {
+      "board": {
+        "outline_mm": [
+          39.4,
+          66.0
+        ],
+        "scale_mm_per_px": {
+          "front.png": 0.0286,
+          "back.png": 0.04198
+        }
+      }
+    }
+  },
+  "limits": [
+    "Lens distortion is not removed: near the edges positions can be off by a few tenths of a mm.",
+    "Tall parts lean away from the picture's centre: their tops are not above their pads."
+  ]
+}

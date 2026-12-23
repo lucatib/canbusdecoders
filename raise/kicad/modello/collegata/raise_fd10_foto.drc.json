@@ -1,0 +1,2694 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-23T13:09:04",
+    "ignored_checks": [
+        {
+            "description": "Courtyards overlap",
+            "key": "courtyards_overlap"
+        },
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "key": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "key": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "key": "silk_edge_clearance"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint BZ1",
+                    "pos": {
+                        "x": 53.9,
+                        "y": 79.5
+                    },
+                    "uuid": "e0a3b567-c66b-4d99-a38d-8aeb0e26f1ef"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C1",
+                    "pos": {
+                        "x": 84.3,
+                        "y": 70.9
+                    },
+                    "uuid": "b233bbeb-3ddf-4eda-9b50-9783270a0980"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C101",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 68.1
+                    },
+                    "uuid": "ec7cadcb-52d1-4cb2-b0ab-29e408afedf2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C102",
+                    "pos": {
+                        "x": 62.4,
+                        "y": 69.3
+                    },
+                    "uuid": "33f25134-d367-4d1e-b2bd-5b27c2b62a3a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C103",
+                    "pos": {
+                        "x": 65.72,
+                        "y": 68.1
+                    },
+                    "uuid": "c280367f-fa52-4c29-94b4-3a3049db240c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C104",
+                    "pos": {
+                        "x": 80.4,
+                        "y": 61.0
+                    },
+                    "uuid": "4bb74138-ddae-4929-8f62-a946ced01504"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C105",
+                    "pos": {
+                        "x": 86.6,
+                        "y": 75.3
+                    },
+                    "uuid": "4fd189c0-3239-4f2e-be9f-64d8ef3dfcb7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C107",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 73.0
+                    },
+                    "uuid": "83ad3fb9-6932-424d-99cf-cf71bf10a3a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C108",
+                    "pos": {
+                        "x": 73.4,
+                        "y": 79.8
+                    },
+                    "uuid": "055a98cc-6c62-49b4-8d68-1a515daf2e6c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C109",
+                    "pos": {
+                        "x": 73.5,
+                        "y": 81.3
+                    },
+                    "uuid": "ab1cf88c-2514-4022-a376-78b32489105b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C110",
+                    "pos": {
+                        "x": 84.2,
+                        "y": 82.9
+                    },
+                    "uuid": "b4736f58-9b53-4cbb-9f57-69762612b3d5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C111",
+                    "pos": {
+                        "x": 53.0,
+                        "y": 96.5
+                    },
+                    "uuid": "9c0e5619-da0a-4a81-a5c1-8699dfb9a361"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C112",
+                    "pos": {
+                        "x": 62.9,
+                        "y": 92.1
+                    },
+                    "uuid": "87424a57-afea-46bc-ad8e-fe827c6a4422"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C113",
+                    "pos": {
+                        "x": 62.9,
+                        "y": 93.6
+                    },
+                    "uuid": "dd6e2ee4-4d9d-417a-b7bd-68dbb0d168b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C114",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 95.3
+                    },
+                    "uuid": "b32fe38f-bbb0-4651-ba63-08f2ad988a09"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C115",
+                    "pos": {
+                        "x": 61.6,
+                        "y": 95.5
+                    },
+                    "uuid": "6ad8acb4-f3e8-47d1-966a-a9587cb55223"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C116",
+                    "pos": {
+                        "x": 57.5,
+                        "y": 99.1
+                    },
+                    "uuid": "9e3abb65-00d7-4432-b27e-b36063cae088"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C119",
+                    "pos": {
+                        "x": 82.3,
+                        "y": 91.0
+                    },
+                    "uuid": "1da404f0-f853-4c41-87e1-8aae185fc5ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C120",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 94.9
+                    },
+                    "uuid": "131a0560-be17-4d75-bcec-603afd3635de"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C121",
+                    "pos": {
+                        "x": 79.3,
+                        "y": 98.3
+                    },
+                    "uuid": "11f92139-8854-44cd-8d77-c32c2434f96b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C122",
+                    "pos": {
+                        "x": 82.2,
+                        "y": 101.4
+                    },
+                    "uuid": "47c71eda-cd3b-4012-8089-9a437a45bb6a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C123",
+                    "pos": {
+                        "x": 83.7,
+                        "y": 101.3
+                    },
+                    "uuid": "e0093ca1-42dc-4faf-92bd-ead788a00425"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C124",
+                    "pos": {
+                        "x": 54.2,
+                        "y": 101.3
+                    },
+                    "uuid": "1401094d-a5b5-4d7d-95a0-2ed73a795c68"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C125",
+                    "pos": {
+                        "x": 54.3,
+                        "y": 103.3
+                    },
+                    "uuid": "003b802d-f315-4df8-8219-00ecd3296c39"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C126",
+                    "pos": {
+                        "x": 61.7,
+                        "y": 105.9
+                    },
+                    "uuid": "3440cc0e-726b-4005-8faf-e020bcdd888c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C127",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 108.3
+                    },
+                    "uuid": "b8ceda48-cc56-4385-9faa-edb2389ee267"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C128",
+                    "pos": {
+                        "x": 77.3,
+                        "y": 105.9
+                    },
+                    "uuid": "ecd6c4c6-a773-4256-95b1-0e7db5dfeedf"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C129",
+                    "pos": {
+                        "x": 77.9,
+                        "y": 107.6
+                    },
+                    "uuid": "864bdfb6-a793-413d-8e6f-03e6dbb71c74"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C130",
+                    "pos": {
+                        "x": 69.1,
+                        "y": 100.1
+                    },
+                    "uuid": "3e1a36e9-827a-4fc9-b533-0e425de81a39"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C131",
+                    "pos": {
+                        "x": 69.1,
+                        "y": 101.8
+                    },
+                    "uuid": "bedb422b-2802-40cd-b3fa-c0f180bee0ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint C201",
+                    "pos": {
+                        "x": 87.4,
+                        "y": 83.0
+                    },
+                    "uuid": "2d9c36a6-3970-4542-b9e8-d51dd45b8dee"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 85.2,
+                        "y": 56.7
+                    },
+                    "uuid": "98bbc188-4862-4192-ba6a-2b5ed032ebf7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 84.9,
+                        "y": 52.6
+                    },
+                    "uuid": "0470e195-ce47-4e14-82aa-c85e6d426bba"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint D3",
+                    "pos": {
+                        "x": 72.2,
+                        "y": 62.3
+                    },
+                    "uuid": "c079b8f8-b1d1-47e6-9233-0b5e8d77137f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint D5",
+                    "pos": {
+                        "x": 84.92,
+                        "y": 56.33
+                    },
+                    "uuid": "94519abe-7ec4-48bc-a096-b485b9c5dd3d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint D117",
+                    "pos": {
+                        "x": 52.3,
+                        "y": 55.1
+                    },
+                    "uuid": "aeddcb22-388b-4e8a-ada8-4522da0d1578"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint D118",
+                    "pos": {
+                        "x": 56.7,
+                        "y": 56.1
+                    },
+                    "uuid": "4208e0ea-bbbb-4a47-acd3-d68957982b32"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 78.7,
+                        "y": 57.4
+                    },
+                    "uuid": "dae4e670-e7d4-4ac1-a59b-15dd11947833"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 62.8,
+                        "y": 110.0
+                    },
+                    "uuid": "f4590693-515a-49a8-8e3c-f85f5deb4cb7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q101",
+                    "pos": {
+                        "x": 59.4,
+                        "y": 65.4
+                    },
+                    "uuid": "e7b54fd7-525e-4ae1-bbfe-1491c380f936"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q102",
+                    "pos": {
+                        "x": 59.4,
+                        "y": 73.9
+                    },
+                    "uuid": "9cead543-d95e-4275-a85a-94f1199a8305"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q103",
+                    "pos": {
+                        "x": 63.1,
+                        "y": 66.7
+                    },
+                    "uuid": "c50e1ce4-bd8c-49e4-b868-a67549131d81"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q104",
+                    "pos": {
+                        "x": 63.1,
+                        "y": 74.9
+                    },
+                    "uuid": "b1249fb0-b0ad-4170-a7ab-053bc83127df"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q105",
+                    "pos": {
+                        "x": 66.3,
+                        "y": 65.4
+                    },
+                    "uuid": "3aab2a7d-9b02-47d4-8435-c495845a62e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q106",
+                    "pos": {
+                        "x": 66.5,
+                        "y": 73.9
+                    },
+                    "uuid": "5789cad7-187c-4be3-9f00-915ac4332cf8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q107",
+                    "pos": {
+                        "x": 69.6,
+                        "y": 65.4
+                    },
+                    "uuid": "2f22d52b-4fad-40e2-b01f-e04e7960425d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q108",
+                    "pos": {
+                        "x": 72.7,
+                        "y": 67.099999
+                    },
+                    "uuid": "a58ccb68-bb16-4ef4-af85-2666e41c9162"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q109",
+                    "pos": {
+                        "x": 69.42,
+                        "y": 66.73
+                    },
+                    "uuid": "e1bfd5a0-2a60-486b-8958-a77e7b6b5aa5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q110",
+                    "pos": {
+                        "x": 72.52,
+                        "y": 71.53
+                    },
+                    "uuid": "cc5e43c3-4006-48c8-bc69-dd57af2ec7b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q111",
+                    "pos": {
+                        "x": 62.82,
+                        "y": 75.23
+                    },
+                    "uuid": "de1793c8-ca99-4fd9-ad20-239875ffbc05"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q112",
+                    "pos": {
+                        "x": 52.72,
+                        "y": 75.93
+                    },
+                    "uuid": "1e5fd82d-f1c7-4ead-8397-9f8b7c9a8bc5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q113",
+                    "pos": {
+                        "x": 73.72,
+                        "y": 89.13
+                    },
+                    "uuid": "4e1af909-8b00-482a-8d0a-f66f70fef658"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q114",
+                    "pos": {
+                        "x": 70.32,
+                        "y": 85.93
+                    },
+                    "uuid": "846b7969-75f2-4dfd-9e7c-5c87b15f3296"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q115",
+                    "pos": {
+                        "x": 57.12,
+                        "y": 97.13
+                    },
+                    "uuid": "8e90617c-8b39-4012-a7ff-fe62d975d4b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q116",
+                    "pos": {
+                        "x": 56.72,
+                        "y": 103.729999
+                    },
+                    "uuid": "617bc826-3d1f-4abe-a919-02be69914638"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q119",
+                    "pos": {
+                        "x": 56.1,
+                        "y": 58.7
+                    },
+                    "uuid": "e830d4f0-6f36-4201-82a9-63c5d33c84f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q120",
+                    "pos": {
+                        "x": 55.6,
+                        "y": 73.9
+                    },
+                    "uuid": "01373878-4b40-43c6-bc4a-d0bf73303715"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint Q121",
+                    "pos": {
+                        "x": 53.4,
+                        "y": 92.2
+                    },
+                    "uuid": "3de8dbf6-cdda-4df6-bf75-56d7dfe5b91f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 74.7,
+                        "y": 61.2
+                    },
+                    "uuid": "ae15b4f0-61f2-4df8-8be4-d2ff706eebd3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 77.8,
+                        "y": 61.2
+                    },
+                    "uuid": "e2dda302-b756-4bb5-ad86-31dc6fc922a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 89.2
+                    },
+                    "uuid": "7555f91e-2d15-4dd0-9581-b03672b4d8a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R4",
+                    "pos": {
+                        "x": 79.3,
+                        "y": 89.2
+                    },
+                    "uuid": "bcbb09e2-0a37-4be6-afc8-a274c5a5afe0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 83.4,
+                        "y": 75.3
+                    },
+                    "uuid": "70aa7188-c461-4fce-aa4e-5e584caa930c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R101",
+                    "pos": {
+                        "x": 59.3,
+                        "y": 71.1
+                    },
+                    "uuid": "75392b25-fc16-4233-b56f-c791bccf99cc"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R102",
+                    "pos": {
+                        "x": 59.3,
+                        "y": 69.7
+                    },
+                    "uuid": "59be8447-4c68-4bbd-a8b3-08cd4e141d5d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R103",
+                    "pos": {
+                        "x": 58.9,
+                        "y": 78.0
+                    },
+                    "uuid": "c8bb59e6-c79b-4bb2-85af-9f024c220d46"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R104",
+                    "pos": {
+                        "x": 58.9,
+                        "y": 76.5
+                    },
+                    "uuid": "655c88d9-ca48-4385-a292-56252deaf785"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R105",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 72.3
+                    },
+                    "uuid": "c0f1fe65-0710-483d-b996-02e82a6d5d9c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R106",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 70.8
+                    },
+                    "uuid": "3ccacef3-06ac-4047-be91-fcbca552c448"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R107",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 78.7
+                    },
+                    "uuid": "67bbe58a-7c4b-4978-9a32-c2f82569bbe7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R108",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 77.4
+                    },
+                    "uuid": "1798cc80-8898-4747-a868-28b0a063ef39"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R109",
+                    "pos": {
+                        "x": 66.3,
+                        "y": 71.1
+                    },
+                    "uuid": "3ea39982-5c04-41e1-ac62-2314a6c13d0a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R110",
+                    "pos": {
+                        "x": 66.2,
+                        "y": 69.7
+                    },
+                    "uuid": "a90f39bd-de57-4369-b485-336ed03a3b63"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R111",
+                    "pos": {
+                        "x": 66.4,
+                        "y": 77.9
+                    },
+                    "uuid": "933de749-453a-43f7-ab54-df4c13210f18"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R112",
+                    "pos": {
+                        "x": 66.4,
+                        "y": 76.5
+                    },
+                    "uuid": "c6ecab64-ba41-47ef-b0e7-2f0f1dff4052"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R113",
+                    "pos": {
+                        "x": 69.7,
+                        "y": 67.9
+                    },
+                    "uuid": "6a06eea2-8e72-418e-89e5-cecd42e87c09"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R114",
+                    "pos": {
+                        "x": 69.7,
+                        "y": 69.4
+                    },
+                    "uuid": "31d88a13-1bb9-48d3-b4bf-fd1beab36853"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R115",
+                    "pos": {
+                        "x": 69.6,
+                        "y": 70.8
+                    },
+                    "uuid": "64010bb8-88bb-46ff-81a2-294641d4adb4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R116",
+                    "pos": {
+                        "x": 72.8,
+                        "y": 69.7
+                    },
+                    "uuid": "b35d917e-7d71-4d81-a592-84381077f3d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R117",
+                    "pos": {
+                        "x": 72.8,
+                        "y": 71.3
+                    },
+                    "uuid": "0a8c1b34-d7b1-4b8e-889a-5ff37b8e885e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R118",
+                    "pos": {
+                        "x": 57.6,
+                        "y": 100.6
+                    },
+                    "uuid": "700525f3-126f-46bd-b01c-7b07ea6c73e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R119",
+                    "pos": {
+                        "x": 57.6,
+                        "y": 101.9
+                    },
+                    "uuid": "8fe81343-0b8c-424d-80c9-8c8bf561fab9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R120",
+                    "pos": {
+                        "x": 57.6,
+                        "y": 103.6
+                    },
+                    "uuid": "cfdc1299-9e38-4cd0-8a49-a195dc4d3d86"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R121",
+                    "pos": {
+                        "x": 57.7,
+                        "y": 104.9
+                    },
+                    "uuid": "341bce83-5c5e-469d-9c8b-2546a213078a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R122",
+                    "pos": {
+                        "x": 69.2,
+                        "y": 103.0
+                    },
+                    "uuid": "6681ce03-3b4e-4dc5-801d-833bebb7ce3f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R123",
+                    "pos": {
+                        "x": 71.5,
+                        "y": 100.7
+                    },
+                    "uuid": "2cf57dca-5cff-4873-8afb-6369d92674f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R124",
+                    "pos": {
+                        "x": 71.6,
+                        "y": 103.8
+                    },
+                    "uuid": "b0ec2f30-c822-410c-9eab-1689405431fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R125",
+                    "pos": {
+                        "x": 69.42,
+                        "y": 62.63
+                    },
+                    "uuid": "00c36b50-e69d-48a8-ae28-ec48fc003ec9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R126",
+                    "pos": {
+                        "x": 69.42,
+                        "y": 64.03
+                    },
+                    "uuid": "c730fb70-d062-49cf-ad8a-a199d81d864a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R127",
+                    "pos": {
+                        "x": 72.42,
+                        "y": 69.13
+                    },
+                    "uuid": "93222833-d51c-43e9-b55d-b1c305d7bbbe"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R128",
+                    "pos": {
+                        "x": 69.52,
+                        "y": 69.33
+                    },
+                    "uuid": "13cc6abe-34aa-4798-a29d-02ae6d0ae9bc"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R129",
+                    "pos": {
+                        "x": 63.12,
+                        "y": 77.83
+                    },
+                    "uuid": "01271f14-898f-460c-b08c-2b0f4b64b64d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R130",
+                    "pos": {
+                        "x": 63.12,
+                        "y": 79.23
+                    },
+                    "uuid": "64f02700-90dc-424d-9f8f-83ccd4a78169"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R131",
+                    "pos": {
+                        "x": 64.519999,
+                        "y": 72.63
+                    },
+                    "uuid": "b20fffca-670e-4a73-89a0-50f84ba76c37"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R132",
+                    "pos": {
+                        "x": 55.32,
+                        "y": 73.43
+                    },
+                    "uuid": "3daca208-6a01-4532-8f7a-f42169a01a96"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R133",
+                    "pos": {
+                        "x": 56.42,
+                        "y": 76.13
+                    },
+                    "uuid": "07c24a82-359d-465a-a0d6-b4e48035c30c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R134",
+                    "pos": {
+                        "x": 55.019999,
+                        "y": 76.13
+                    },
+                    "uuid": "48534d60-09cf-4bbf-a662-d05c46330492"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R135",
+                    "pos": {
+                        "x": 73.72,
+                        "y": 83.729999
+                    },
+                    "uuid": "55a88942-1ad2-43a7-96d6-03debb601a26"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R136",
+                    "pos": {
+                        "x": 73.72,
+                        "y": 85.33
+                    },
+                    "uuid": "9790770e-65b7-4043-984e-087a275a8411"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R137",
+                    "pos": {
+                        "x": 73.72,
+                        "y": 86.729999
+                    },
+                    "uuid": "47329536-e03c-4164-b5d6-f13b3b0bd4ed"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R138",
+                    "pos": {
+                        "x": 70.52,
+                        "y": 88.33
+                    },
+                    "uuid": "b8bc0853-4cd4-468e-81bb-b4c9d64f3c9e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R139",
+                    "pos": {
+                        "x": 70.52,
+                        "y": 89.83
+                    },
+                    "uuid": "9b5a6100-51ad-4347-a35b-57706f5bf041"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R140",
+                    "pos": {
+                        "x": 57.22,
+                        "y": 94.63
+                    },
+                    "uuid": "386c6db6-2ce8-4346-8403-aa14c9ecc625"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R141",
+                    "pos": {
+                        "x": 56.42,
+                        "y": 99.53
+                    },
+                    "uuid": "fd88d2a4-879e-45e4-bf0a-1d7229cf2b06"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R142",
+                    "pos": {
+                        "x": 56.42,
+                        "y": 101.03
+                    },
+                    "uuid": "2a56cbdf-8a87-4bb8-aceb-b81744286a58"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R143",
+                    "pos": {
+                        "x": 82.02,
+                        "y": 90.63
+                    },
+                    "uuid": "e28543e2-5911-45a6-975d-4dcbaab6f371"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R144",
+                    "pos": {
+                        "x": 77.62,
+                        "y": 90.63
+                    },
+                    "uuid": "d360dedc-9572-42f3-adb0-f9ad7bd2f2e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R145",
+                    "pos": {
+                        "x": 52.7,
+                        "y": 51.7
+                    },
+                    "uuid": "330a82a0-390c-4aa8-b6a6-1d21df55c586"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R146",
+                    "pos": {
+                        "x": 53.0,
+                        "y": 53.4
+                    },
+                    "uuid": "6311b8b4-71f2-4bac-bace-03eae3335392"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R147",
+                    "pos": {
+                        "x": 53.0,
+                        "y": 56.6
+                    },
+                    "uuid": "2e3d894f-f8aa-4012-abfe-7d36422a02c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R148",
+                    "pos": {
+                        "x": 53.48,
+                        "y": 58.5
+                    },
+                    "uuid": "6e383dff-ac06-48e1-9906-a357638a83dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R149",
+                    "pos": {
+                        "x": 55.4,
+                        "y": 51.3
+                    },
+                    "uuid": "e3f50e06-f925-444d-8d79-a49f333b7ced"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R150",
+                    "pos": {
+                        "x": 55.8,
+                        "y": 52.9
+                    },
+                    "uuid": "f59f663b-af1f-49a2-8c97-29320e6d84a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R151",
+                    "pos": {
+                        "x": 55.6,
+                        "y": 54.3
+                    },
+                    "uuid": "cfa168b7-4fb6-4943-80f1-57cf9e78f607"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R152",
+                    "pos": {
+                        "x": 59.5,
+                        "y": 59.5
+                    },
+                    "uuid": "e66ae653-0632-4d5a-8d2a-ad6a1af4b30b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R153",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 61.0
+                    },
+                    "uuid": "bab8b027-bf19-4dec-8373-f4536243dafa"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R154",
+                    "pos": {
+                        "x": 59.4,
+                        "y": 62.6
+                    },
+                    "uuid": "22eff39a-acf3-48e6-af21-d1d70e03fc38"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R155",
+                    "pos": {
+                        "x": 63.3,
+                        "y": 62.7
+                    },
+                    "uuid": "0e9fb553-b56b-42c0-a590-7bcd717145f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R156",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 64.099999
+                    },
+                    "uuid": "e93a75a4-e3eb-4e79-8f84-215f4153e9f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R157",
+                    "pos": {
+                        "x": 66.099999,
+                        "y": 62.7
+                    },
+                    "uuid": "e13fadc6-a9f8-4a6e-b0e7-194fae19a109"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R158",
+                    "pos": {
+                        "x": 69.4,
+                        "y": 60.0
+                    },
+                    "uuid": "863c9f5d-f5ad-49ca-a335-70dcb19cf71a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R159",
+                    "pos": {
+                        "x": 69.5,
+                        "y": 61.4
+                    },
+                    "uuid": "797e21ad-0ba7-4c0d-8374-5d85736bf672"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R160",
+                    "pos": {
+                        "x": 69.9,
+                        "y": 62.6
+                    },
+                    "uuid": "7ca9aef8-3dad-491c-bbc2-bf3ccbcb4d52"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R161",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 64.2
+                    },
+                    "uuid": "14de0cd7-e542-4002-b3a9-e4c48a8aa9fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R162",
+                    "pos": {
+                        "x": 73.9,
+                        "y": 75.5
+                    },
+                    "uuid": "1a1f8603-0275-4072-aac0-831d0716d092"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R163",
+                    "pos": {
+                        "x": 73.9,
+                        "y": 77.1
+                    },
+                    "uuid": "57cca3a2-0013-470e-890c-973ac3267b87"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R164",
+                    "pos": {
+                        "x": 77.2,
+                        "y": 76.7
+                    },
+                    "uuid": "cc32dc2b-b6a5-4a15-b9dd-0dca9807cfd3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R165",
+                    "pos": {
+                        "x": 55.6,
+                        "y": 68.8
+                    },
+                    "uuid": "f570aa30-026b-46e3-9b36-fb88b2ab39ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R166",
+                    "pos": {
+                        "x": 56.7,
+                        "y": 89.7
+                    },
+                    "uuid": "97977987-8903-41f4-bf28-f015ee28a386"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R167",
+                    "pos": {
+                        "x": 56.1,
+                        "y": 92.2
+                    },
+                    "uuid": "1099a1f1-a7c6-4663-a445-11a83ddc348f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R168",
+                    "pos": {
+                        "x": 57.5,
+                        "y": 92.2
+                    },
+                    "uuid": "e4708f7c-4c18-48c7-9c6b-57f8540b69fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R169",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 92.2
+                    },
+                    "uuid": "6b1a0445-a0fb-4d46-8ce5-d17077531ba4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R170",
+                    "pos": {
+                        "x": 53.0,
+                        "y": 94.8
+                    },
+                    "uuid": "1228e520-63c8-4920-89df-f403ef6d9df3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R171",
+                    "pos": {
+                        "x": 57.6,
+                        "y": 95.5
+                    },
+                    "uuid": "0657588d-3100-40a7-8992-60e2cf5f05e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R172",
+                    "pos": {
+                        "x": 60.2,
+                        "y": 95.6
+                    },
+                    "uuid": "1384849c-9f10-466d-a0a5-fefab67373c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R173",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 85.1
+                    },
+                    "uuid": "2e0ca826-c938-4341-8cd5-e5795db783cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R174",
+                    "pos": {
+                        "x": 88.3,
+                        "y": 85.1
+                    },
+                    "uuid": "0d769b00-b6f2-49a7-82b3-c2abdec88af9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R175",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 93.5
+                    },
+                    "uuid": "5b64dfc5-273b-4bf3-9680-628ecfa8d891"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R176",
+                    "pos": {
+                        "x": 82.2,
+                        "y": 98.3
+                    },
+                    "uuid": "e746fb80-feaf-4ca7-96fd-e1b84a7ee2e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R177",
+                    "pos": {
+                        "x": 83.6,
+                        "y": 98.2
+                    },
+                    "uuid": "fedf8b3e-cc4a-4eec-ab20-f0c030694838"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R178",
+                    "pos": {
+                        "x": 82.7,
+                        "y": 103.4
+                    },
+                    "uuid": "cb5c1fcd-ce63-4369-9220-34ef4dae92be"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R179",
+                    "pos": {
+                        "x": 82.6,
+                        "y": 104.7
+                    },
+                    "uuid": "38e75151-8a2d-4a88-9d6e-7c2025bf4b32"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R180",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 106.7
+                    },
+                    "uuid": "31b2e575-0bab-44a2-97e3-039dd009888c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R181",
+                    "pos": {
+                        "x": 83.5,
+                        "y": 106.7
+                    },
+                    "uuid": "3f612a86-9140-4784-8f0a-cdef61099817"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R182",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 104.4
+                    },
+                    "uuid": "05c0d879-1987-40a0-99c0-b86063bc0e92"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R183",
+                    "pos": {
+                        "x": 86.9,
+                        "y": 104.4
+                    },
+                    "uuid": "5a66df9e-3d43-45c0-97f9-885e7df4d4a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R184",
+                    "pos": {
+                        "x": 85.6,
+                        "y": 107.2
+                    },
+                    "uuid": "6dc04c3a-8e67-442f-8003-66a1515509ce"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R185",
+                    "pos": {
+                        "x": 86.9,
+                        "y": 107.2
+                    },
+                    "uuid": "67e9c4af-a314-4b81-b435-35a54654049c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R186",
+                    "pos": {
+                        "x": 51.8,
+                        "y": 101.9
+                    },
+                    "uuid": "6fe3c7f9-4ca6-4f60-8e8e-76d8c7b5c612"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R187",
+                    "pos": {
+                        "x": 52.5,
+                        "y": 105.4
+                    },
+                    "uuid": "33935c94-f21d-4377-827f-a542dcff789b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R188",
+                    "pos": {
+                        "x": 54.1,
+                        "y": 105.6
+                    },
+                    "uuid": "9afb079d-4db2-44bc-815a-c00808dc8b28"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R189",
+                    "pos": {
+                        "x": 55.4,
+                        "y": 105.5
+                    },
+                    "uuid": "ed8d8f79-528b-462e-b716-bf03d5122266"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R190",
+                    "pos": {
+                        "x": 54.7,
+                        "y": 107.8
+                    },
+                    "uuid": "faee3060-a482-4424-b6d3-031d14f11543"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R191",
+                    "pos": {
+                        "x": 57.6,
+                        "y": 107.0
+                    },
+                    "uuid": "a06e3147-d1a3-4b94-a945-6ee8b52f688f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R192",
+                    "pos": {
+                        "x": 59.2,
+                        "y": 107.5
+                    },
+                    "uuid": "a1aa1657-d516-41ab-8482-3dd86875ec36"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R193",
+                    "pos": {
+                        "x": 57.6,
+                        "y": 110.2
+                    },
+                    "uuid": "01f6eee7-57e4-4dae-bd5c-05344b43880e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R194",
+                    "pos": {
+                        "x": 59.2,
+                        "y": 110.1
+                    },
+                    "uuid": "c57c49e7-79e9-4a5f-aba9-f8516281625f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R195",
+                    "pos": {
+                        "x": 58.6,
+                        "y": 112.2
+                    },
+                    "uuid": "c75c1061-733f-4e23-91ff-19cc70bfb273"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R196",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 106.2
+                    },
+                    "uuid": "15676d39-dce1-45c5-a99d-0f3e063fd516"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R197",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 108.0
+                    },
+                    "uuid": "db306fd2-1209-46b9-87bf-6e43f270c3f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R198",
+                    "pos": {
+                        "x": 67.099999,
+                        "y": 107.1
+                    },
+                    "uuid": "f0445f1e-193c-437e-97e6-f37836dc3eb6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R199",
+                    "pos": {
+                        "x": 69.7,
+                        "y": 106.2
+                    },
+                    "uuid": "954e5976-08d5-46f7-87c8-1a814d981da3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R200",
+                    "pos": {
+                        "x": 72.6,
+                        "y": 106.1
+                    },
+                    "uuid": "0dff584a-f283-4461-9cab-f2b41c55b763"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R201",
+                    "pos": {
+                        "x": 69.7,
+                        "y": 108.0
+                    },
+                    "uuid": "8d042dac-8718-4c67-a914-70c463033c6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R202",
+                    "pos": {
+                        "x": 72.5,
+                        "y": 108.0
+                    },
+                    "uuid": "7ac32273-b259-4dea-b3bd-af674b38832b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R203",
+                    "pos": {
+                        "x": 74.7,
+                        "y": 106.9
+                    },
+                    "uuid": "c827f2fa-0541-41a2-8311-2974af553346"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint R940",
+                    "pos": {
+                        "x": 52.52,
+                        "y": 58.03
+                    },
+                    "uuid": "d731cc0d-91f2-44bd-aedc-328c7174bf93"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 68.9,
+                        "y": 87.0
+                    },
+                    "uuid": "405834d1-fb92-4798-af90-3e1a8f8886a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 92.6
+                    },
+                    "uuid": "ed1110aa-7daa-4f96-b7cc-8703753b0f00"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 77.4,
+                        "y": 67.4
+                    },
+                    "uuid": "ebb4fd01-1ddd-4b64-aa9f-2fd735f43438"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint U4",
+                    "pos": {
+                        "x": 63.2,
+                        "y": 102.1
+                    },
+                    "uuid": "fa5a83ab-41c8-455e-809d-93dd3fba1059"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 77.1,
+                        "y": 102.4
+                    },
+                    "uuid": "7e57a40c-8ab8-49dd-8943-09b7d5d71e36"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 85.75,
+                        "y": 79.1
+                    },
+                    "uuid": "4ba5e491-2b7d-49eb-a48a-d8e0e73bc4d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Missing symbol field 'Verify' in footprint",
+            "items": [
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 65.019999,
+                        "y": 103.13
+                    },
+                    "uuid": "01b76114-102d-4fab-a9c6-88b28287fade"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        }
+    ],
+    "source": "raise_fd10_foto.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [/NET_C130_2?] on F.Cu, length 0.1980 mm",
+                    "pos": {
+                        "x": 84.0463,
+                        "y": 96.4288
+                    },
+                    "uuid": "05036e88-7b84-45eb-92b6-59e4ecbb89d0"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.1100 mm; actual 0.0900 mm)",
+            "items": [
+                {
+                    "description": "Track [/NET_C130_2?] on F.Cu, length 0.0337 mm",
+                    "pos": {
+                        "x": 84.2443,
+                        "y": 96.4288
+                    },
+                    "uuid": "324380b7-9a60-4b69-a17b-cf5ce4c1e52d"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        }
+    ]
+}
