@@ -198,4 +198,15 @@
 		(uuid "71721e53-6205-485f-b018-6955a4074c2e")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/from_photos.3dshapes/J3.step"
+		(offset
+			(xyz 0 -0.1 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

@@ -22249,6 +22249,17 @@
 			(uuid "ecb1d5d5-4891-4af0-b6fc-2e24f3ae4d71")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/from_photos.3dshapes/J2.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -22805,6 +22816,17 @@
 			(uuid "985dfa98-e5c1-4647-a032-c0e030a894c1")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Buzzer_Beeper.3dshapes/Buzzer_12x9.5RM7.6.step"
+			(offset
+				(xyz -0.265 0.259 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 44.4)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -26279,6 +26301,17 @@
 			(uuid "fde02476-eb3e-49b7-9109-5995404f7028")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/from_photos.3dshapes/J3.step"
+			(offset
+				(xyz 0 -0.1 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_1206_3216Metric"
 		(layer "F.Cu")
