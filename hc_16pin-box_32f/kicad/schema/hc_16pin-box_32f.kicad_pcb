@@ -151,7 +151,7 @@
 		)
 		(path "/5a6683ec-91ef-5a6a-86b6-971a8980d459")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -304,7 +304,7 @@
 		)
 		(path "/1bd860a6-589c-5574-b30c-5ca47dd99aea")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1179,7 +1179,7 @@
 		)
 		(path "/5cda1bc5-650e-5735-a565-9b08bbf21f7d")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1332,7 +1332,7 @@
 		)
 		(path "/57bfacb9-e29d-50c7-a2db-7d9b66b348c8")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1477,7 +1477,7 @@
 		)
 		(path "/1d98f915-e9da-5b86-a0a6-5c73286febd2")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1768,7 +1768,7 @@
 		)
 		(path "/f2c3e13a-f017-53d1-a5e2-810fff1a71c6")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1921,7 +1921,7 @@
 		)
 		(path "/636c85fa-1ab0-5813-a4c5-96373ffdaea2")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2074,7 +2074,7 @@
 		)
 		(path "/da3e15ed-03f7-5558-8445-a9be79a8cd39")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2227,7 +2227,7 @@
 		)
 		(path "/d6623018-d6bd-5f90-b6e1-0a33bd38aede")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2380,7 +2380,7 @@
 		)
 		(path "/77368e7c-351f-5965-aae7-cd98940c5d9e")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2533,7 +2533,7 @@
 		)
 		(path "/f728f2bd-89f7-55de-b037-9f64c64aca71")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2686,7 +2686,7 @@
 		)
 		(path "/006872b1-cf18-5ccb-bfd2-66e6df016c60")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2839,7 +2839,7 @@
 		)
 		(path "/be4cd462-6fca-576a-8934-c89b88d096b8")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2976,7 +2976,7 @@
 		)
 		(path "/9f0f2488-527f-53d5-8647-728bcee4a96e")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -3111,7 +3111,7 @@
 		)
 		(path "/183b6d32-e674-5412-873b-1fa32b0692f5")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3264,7 +3264,7 @@
 		)
 		(path "/6cdd2bc6-e0a9-5852-af12-adf170946034")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3417,7 +3417,7 @@
 		)
 		(path "/035dfd70-adbb-54e6-8bbb-a0828c8abc2a")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3792,7 +3792,7 @@
 		)
 		(path "/084a3de3-e9e0-50a8-8152-58d21012ff28")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3945,7 +3945,7 @@
 		)
 		(path "/ae91a762-fb26-5ae1-92e7-25650b8c5689")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4320,7 +4320,7 @@
 		)
 		(path "/a203d44f-ca34-5158-9e08-889ad1611f07")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4473,7 +4473,7 @@
 		)
 		(path "/6ad6613f-c848-5e22-b415-edc2d32b1450")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4626,7 +4626,7 @@
 		)
 		(path "/2bac8546-e8a1-5359-9fd1-b34440192db6")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4779,7 +4779,7 @@
 		)
 		(path "/73eae2b6-6aa5-5d02-b4b2-0b894905fff0")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4932,7 +4932,7 @@
 		)
 		(path "/11004f28-9615-5e45-ad2b-2b19a4c4ae8a")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5085,7 +5085,7 @@
 		)
 		(path "/d12399e0-a3ae-5e8c-bcd9-719752ffd64f")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5238,7 +5238,7 @@
 		)
 		(path "/31526bc8-8346-596f-8b7e-f90a3f878532")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5391,7 +5391,7 @@
 		)
 		(path "/52e35f8f-e297-53fa-b733-561b10efe860")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5544,7 +5544,7 @@
 		)
 		(path "/59386b6c-5a82-58c1-a587-fb813681fc88")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5919,7 +5919,7 @@
 		)
 		(path "/fe813c30-b6ef-52f7-aec5-0ed84abe6715")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6072,7 +6072,7 @@
 		)
 		(path "/6d8206a3-79d6-579d-83ce-8310904e05f2")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6225,7 +6225,7 @@
 		)
 		(path "/1e865f68-0e01-5def-8180-af9ff441e8a9")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6600,7 +6600,7 @@
 		)
 		(path "/5a33a851-adad-5600-969f-35490516821b")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6753,7 +6753,7 @@
 		)
 		(path "/0a99c471-662d-59a9-b443-9d21d4c29c7c")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6906,7 +6906,7 @@
 		)
 		(path "/cb8a1807-aa32-5460-8303-fdf8e4f11894")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7059,7 +7059,7 @@
 		)
 		(path "/ed842696-162b-574a-87bf-b148a32c12ea")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7212,7 +7212,7 @@
 		)
 		(path "/44db05b8-f684-56b9-aa08-17ba59fd3be7")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7587,7 +7587,7 @@
 		)
 		(path "/adade99c-41eb-5395-92e7-20222cf9f390")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7740,7 +7740,7 @@
 		)
 		(path "/81b68ee8-28cf-5283-aef2-c8408c2bc9be")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7893,7 +7893,7 @@
 		)
 		(path "/bc3f2cab-46d7-56a0-8f75-adc16f9c4af8")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8046,7 +8046,7 @@
 		)
 		(path "/66f6adc5-0acb-55e3-a2e9-d261702f44ce")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8199,7 +8199,7 @@
 		)
 		(path "/8251ce10-14da-5d86-bc64-0a8778811786")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8352,7 +8352,7 @@
 		)
 		(path "/fd6f2664-784c-5330-a58b-05b410898d8d")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8505,7 +8505,7 @@
 		)
 		(path "/b0416702-5297-5a5c-b653-460a586be22d")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8658,7 +8658,7 @@
 		)
 		(path "/f17349c0-14fa-5b75-94d1-965bfbca4684")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8811,7 +8811,7 @@
 		)
 		(path "/bb979a08-d24e-5f74-b108-618ba3e5a514")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8964,7 +8964,7 @@
 		)
 		(path "/e95c3327-c3ac-5120-8b26-3a95475affa3")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9117,7 +9117,7 @@
 		)
 		(path "/0b9d755e-60c7-5e9d-b981-321130a8d60e")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9262,7 +9262,7 @@
 		)
 		(path "/041b4370-0ac0-5142-9f35-7d7ac4d7b77d")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9539,7 +9539,7 @@
 		)
 		(path "/289749d9-ff17-5159-9a4b-b57b0690a375")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9914,7 +9914,7 @@
 		)
 		(path "/70429bcc-1e50-51e5-8d6f-c62836cca0aa")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10067,7 +10067,7 @@
 		)
 		(path "/764455d8-dded-5e49-b954-b036b0738ff2")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10442,7 +10442,7 @@
 		)
 		(path "/2defaac2-5b8a-5e7f-8026-0eb1a4ba0bdc")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10595,7 +10595,7 @@
 		)
 		(path "/3f457ca2-c430-511c-bd99-f3aad1faa9b4")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11030,7 +11030,7 @@
 		)
 		(path "/28f35198-088e-5808-a3ac-91285163234c")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11183,7 +11183,7 @@
 		)
 		(path "/bd070cea-1804-5943-a277-4bd4073f75c1")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11336,7 +11336,7 @@
 		)
 		(path "/d0813a7e-fbe7-51bc-b077-be31b3c0e0ae")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11489,7 +11489,7 @@
 		)
 		(path "/db369ca4-ca73-5e7e-aa5a-92f3bdc7934b")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11642,7 +11642,7 @@
 		)
 		(path "/5a44cc4f-921f-55c0-a43d-1f3ccad728d4")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11795,7 +11795,7 @@
 		)
 		(path "/bf0486f1-d9c0-587a-a0a4-fcb2d54e0751")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11948,7 +11948,7 @@
 		)
 		(path "/858681e7-0be2-542a-9820-f7f2bf02862b")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12101,7 +12101,7 @@
 		)
 		(path "/7c4e062d-c501-5bd3-92dd-1bbf99b5efa4")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12254,7 +12254,7 @@
 		)
 		(path "/a6dc9261-c148-52e1-8eb9-738477aac718")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12407,7 +12407,7 @@
 		)
 		(path "/a982a191-4a17-5c27-8c9c-7136e034426e")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12560,7 +12560,7 @@
 		)
 		(path "/0222f065-5807-5225-9d62-a669176528a0")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12713,7 +12713,7 @@
 		)
 		(path "/b1a673af-bcd9-5337-985c-080a5dd7d1f7")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12866,7 +12866,7 @@
 		)
 		(path "/a12314b4-a13b-53cd-b496-af0cb76c65a6")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13019,7 +13019,7 @@
 		)
 		(path "/8903fc3a-0d68-5c3f-b5d5-ff81e5d8360f")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13172,7 +13172,7 @@
 		)
 		(path "/f362d68a-9144-5470-8807-19972fc85628")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13325,7 +13325,7 @@
 		)
 		(path "/b348af94-df53-5438-bbd5-98b162dc8eec")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13470,7 +13470,7 @@
 		)
 		(path "/f4c227fa-f611-56d3-9e5d-8d82b148cf7a")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13747,7 +13747,7 @@
 		)
 		(path "/23e17d85-0875-5d7f-bfa3-4cf628ac52d9")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13900,7 +13900,7 @@
 		)
 		(path "/78c01b95-31f3-5dc4-afd8-7c8b8c4f0835")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14053,7 +14053,7 @@
 		)
 		(path "/45448894-b7cc-5a47-b732-29f1fa014698")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14206,7 +14206,7 @@
 		)
 		(path "/cf77b203-7c90-58bd-b06c-70af76e248e8")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14359,7 +14359,7 @@
 		)
 		(path "/5e11194f-c642-50d9-9baf-a2b8fb0a0b35")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14496,7 +14496,7 @@
 		)
 		(path "/a64a35fe-b4a5-5b9f-883d-8960491ac2d8")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -14763,7 +14763,7 @@
 		)
 		(path "/d06f7d1b-e8fe-531e-8613-ac8694d97d11")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15138,7 +15138,7 @@
 		)
 		(path "/72ad92d1-723d-5bdd-907e-c36f6339198c")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15291,7 +15291,7 @@
 		)
 		(path "/0c851b68-d322-52e7-8752-349469d34a7b")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15444,7 +15444,7 @@
 		)
 		(path "/832c3c80-860a-5520-8eba-5e62e1aadc85")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15819,7 +15819,7 @@
 		)
 		(path "/df924005-6fd3-5247-b9d9-db4209f30392")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15972,7 +15972,7 @@
 		)
 		(path "/e4b2a602-cf71-5668-b564-1ff41bc56d0a")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16125,7 +16125,7 @@
 		)
 		(path "/4beb7189-3dce-51f0-abed-b90d4e91e048")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16500,7 +16500,7 @@
 		)
 		(path "/86a696d2-b4df-5f21-83bf-5499c1a6d443")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16653,7 +16653,7 @@
 		)
 		(path "/58f5e8c0-6417-53e5-a5f0-9dee76ced4a6")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17028,7 +17028,7 @@
 		)
 		(path "/5846c23a-63de-5d2a-ae4c-19fb4ba52d0b")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17181,7 +17181,7 @@
 		)
 		(path "/8b9c320d-5814-58ab-b496-f14806320528")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17556,7 +17556,7 @@
 		)
 		(path "/fab27117-696f-5529-9199-c92498a79081")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17709,7 +17709,7 @@
 		)
 		(path "/61d0c0d6-8e63-5d94-a445-458ab2fed347")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18023,7 +18023,7 @@
 		)
 		(path "/711c3cc0-b76b-5510-a86e-57d6b83c4eaf")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18176,7 +18176,7 @@
 		)
 		(path "/aab279da-73f7-5514-8764-9d6f5b0cd64a")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18329,7 +18329,7 @@
 		)
 		(path "/27cafcab-1c23-5454-9da7-2611d43e4509")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18482,7 +18482,7 @@
 		)
 		(path "/08113208-ab4b-54f2-9157-e2f1567bf52f")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18857,7 +18857,7 @@
 		)
 		(path "/f1a72fa5-21dc-5a02-87d6-db6f66f6c62c")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19232,7 +19232,7 @@
 		)
 		(path "/27885a42-066a-55d8-ae2f-01d918686e75")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19385,7 +19385,7 @@
 		)
 		(path "/86ddf150-d8dd-5581-a65e-d02569a87c80")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19538,7 +19538,7 @@
 		)
 		(path "/2557ade1-4e4a-52e5-9831-c76211bdc70a")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19691,7 +19691,7 @@
 		)
 		(path "/a0a75452-1ac5-518a-bfe7-ba5c3e6568d5")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19844,7 +19844,7 @@
 		)
 		(path "/8513754f-8433-521c-8d52-8a7cecf0660f")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19997,7 +19997,7 @@
 		)
 		(path "/dde00cc3-16ce-5b91-9a9b-f4924160aeb6")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20150,7 +20150,7 @@
 		)
 		(path "/3e1de374-b519-567e-a668-5e95aaf62b10")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20525,7 +20525,7 @@
 		)
 		(path "/7abc2707-9257-57fe-82eb-432e71a4604f")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20678,7 +20678,7 @@
 		)
 		(path "/d602666c-0632-5aac-b48c-84d930317678")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20831,7 +20831,7 @@
 		)
 		(path "/7604844f-e3cc-5562-a751-9b6085ee6691")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20984,7 +20984,7 @@
 		)
 		(path "/5d96c47b-1464-506c-821c-16fe98dc2210")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21137,7 +21137,7 @@
 		)
 		(path "/85c39b8f-a556-5ac9-8569-1e460a7aa970")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21290,7 +21290,7 @@
 		)
 		(path "/e285db75-b749-5399-bfec-5865e491c3a2")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21443,7 +21443,7 @@
 		)
 		(path "/c8ed3432-68dd-542c-aa19-f7b1d3407343")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21580,7 +21580,7 @@
 		)
 		(path "/4d24cefd-74af-5b7a-bcef-f0284a806e25")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -21688,7 +21688,7 @@
 		)
 		(path "/9d9bf65e-db14-5bb6-a82f-d15269096fc5")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -21812,7 +21812,7 @@
 		)
 		(path "/8542545d-1e31-5a31-aa66-fe36996f2f15")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21965,7 +21965,7 @@
 		)
 		(path "/b84b09f2-0376-5341-94e5-9a843bd86f17")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22118,7 +22118,7 @@
 		)
 		(path "/6d1a92f5-abbd-5aef-af1d-7d8f4f9af617")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22271,7 +22271,7 @@
 		)
 		(path "/c6edae85-39d7-5e91-b599-d700c8a61bb9")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22424,7 +22424,7 @@
 		)
 		(path "/230325e2-fb82-5c17-a0dc-baf422cf59ac")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22577,7 +22577,7 @@
 		)
 		(path "/32f53164-1554-5fbd-a1a1-9c5dc569f572")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22952,7 +22952,7 @@
 		)
 		(path "/4f105d94-806c-5bf2-8f07-ca5527cbdddc")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23097,7 +23097,7 @@
 		)
 		(path "/72019282-f46d-56d8-94ad-4f617ec5411a")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23378,7 +23378,7 @@
 		)
 		(path "/d96d8860-baba-5aaf-88cc-0a5c39a5175f")
 		(sheetname "/")
-		(sheetfile "hc.kicad_sch")
+		(sheetfile "hc_16pin-box_32f.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line

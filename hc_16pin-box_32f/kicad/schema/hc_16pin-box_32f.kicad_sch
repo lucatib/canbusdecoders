@@ -5,11 +5,11 @@
 	(uuid "f61b5bed-437f-5707-8632-d7b7eef7f098")
 	(paper "A2")
 	(title_block
-		(title "hc")
-		(comment 1 "Read from hc.json, page 1")
+		(title "hc_16pin-box_32f")
+		(comment 1 "Read from hc_16pin-box_32f.json, page 1")
 	)
 	(lib_symbols
-		(symbol "hc:1AM"
+		(symbol "hc_16pin-box_32f:1AM"
 			(pin_names
 				(offset 0.508)
 			)
@@ -132,7 +132,7 @@
 				)
 			)
 		)
-		(symbol "hc:662K"
+		(symbol "hc_16pin-box_32f:662K"
 			(pin_names
 				(offset 0.508)
 			)
@@ -255,7 +255,7 @@
 				)
 			)
 		)
-		(symbol "hc:C"
+		(symbol "hc_16pin-box_32f:C"
 			(pin_names
 				(offset 0.508)
 				(hide yes)
@@ -361,7 +361,7 @@
 				)
 			)
 		)
-		(symbol "hc:C_2"
+		(symbol "hc_16pin-box_32f:C_2"
 			(pin_names
 				(offset 0.508)
 				(hide yes)
@@ -431,7 +431,7 @@
 				)
 			)
 		)
-		(symbol "hc:HT7550-1"
+		(symbol "hc_16pin-box_32f:HT7550-1"
 			(pin_names
 				(offset 0.508)
 			)
@@ -554,7 +554,7 @@
 				)
 			)
 		)
-		(symbol "hc:SOIC-14"
+		(symbol "hc_16pin-box_32f:SOIC-14"
 			(pin_names
 				(offset 0.508)
 				(hide yes)
@@ -876,7 +876,7 @@
 				)
 			)
 		)
-		(symbol "hc:SOIC-8"
+		(symbol "hc_16pin-box_32f:SOIC-8"
 			(pin_names
 				(offset 0.508)
 				(hide yes)
@@ -1090,7 +1090,7 @@
 				)
 			)
 		)
-		(symbol "hc:SOT-89"
+		(symbol "hc_16pin-box_32f:SOT-89"
 			(pin_names
 				(offset 0.508)
 				(hide yes)
@@ -1214,7 +1214,7 @@
 				)
 			)
 		)
-		(symbol "hc:STM32F072CBT6"
+		(symbol "hc_16pin-box_32f:STM32F072CBT6"
 			(pin_names
 				(offset 0.508)
 			)
@@ -2147,7 +2147,7 @@
 				)
 			)
 		)
-		(symbol "hc:THT"
+		(symbol "hc_16pin-box_32f:THT"
 			(pin_names
 				(offset 0.508)
 			)
@@ -2504,7 +2504,7 @@
 				)
 			)
 		)
-		(symbol "hc:THT_2"
+		(symbol "hc_16pin-box_32f:THT_2"
 			(pin_names
 				(offset 0.508)
 			)
@@ -2645,7 +2645,7 @@
 				)
 			)
 		)
-		(symbol "hc:THT_3"
+		(symbol "hc_16pin-box_32f:THT_3"
 			(pin_names
 				(offset 0.508)
 			)
@@ -2768,7 +2768,7 @@
 				)
 			)
 		)
-		(symbol "hc:TJF1051T_3"
+		(symbol "hc_16pin-box_32f:TJF1051T_3"
 			(pin_names
 				(offset 0.508)
 			)
@@ -2983,7 +2983,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:STM32F072CBT6")
+		(lib_id "hc_16pin-box_32f:STM32F072CBT6")
 		(at 143.51 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3200,7 +3200,7 @@
 			(uuid "291319ca-7333-51e6-ad4e-394f5938de29")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "U4")
 					(unit 1)
@@ -3209,7 +3209,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:TJF1051T_3")
+		(lib_id "hc_16pin-box_32f:TJF1051T_3")
 		(at 226.06 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3306,7 +3306,7 @@
 			(uuid "ae9b5e32-48fc-5158-98f2-be823c0eac03")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "U8")
 					(unit 1)
@@ -3315,7 +3315,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:HT7550-1")
+		(lib_id "hc_16pin-box_32f:HT7550-1")
 		(at 299.72 43.18 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3397,7 +3397,7 @@
 			(uuid "9b2ad597-8ba4-539b-81e0-9b4840c27d80")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "U24")
 					(unit 1)
@@ -3406,7 +3406,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:662K")
+		(lib_id "hc_16pin-box_32f:662K")
 		(at 299.72 63.5 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3488,7 +3488,7 @@
 			(uuid "4189b4ca-4a62-5329-a91e-cd1ff6b7f464")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "Q12")
 					(unit 1)
@@ -3497,7 +3497,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:SOIC-8")
+		(lib_id "hc_16pin-box_32f:SOIC-8")
 		(at 137.16 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3585,7 +3585,7 @@
 			(uuid "60ea4e79-dbe1-5183-80c6-dd9df2fc2265")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "U1")
 					(unit 1)
@@ -3594,7 +3594,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:SOIC-14")
+		(lib_id "hc_16pin-box_32f:SOIC-14")
 		(at 168.91 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3700,7 +3700,7 @@
 			(uuid "26078594-c2ab-5415-8114-caa5649b10b7")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "U6")
 					(unit 1)
@@ -3709,7 +3709,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:SOT-89")
+		(lib_id "hc_16pin-box_32f:SOT-89")
 		(at 201.93 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3782,7 +3782,7 @@
 			(uuid "e1825056-6b38-5956-8870-9bd6bfce6689")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "U5")
 					(unit 1)
@@ -3791,7 +3791,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:SOT-89")
+		(lib_id "hc_16pin-box_32f:SOT-89")
 		(at 233.68 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3864,7 +3864,7 @@
 			(uuid "6dd160ce-1e2c-5306-b2c8-070f10d7ad22")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "U2")
 					(unit 1)
@@ -3873,7 +3873,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:1AM")
+		(lib_id "hc_16pin-box_32f:1AM")
 		(at 265.43 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3955,7 +3955,7 @@
 			(uuid "99a2a816-c1bc-5e03-9728-b2d212f52bb0")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "Q10")
 					(unit 1)
@@ -3964,7 +3964,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:1AM")
+		(lib_id "hc_16pin-box_32f:1AM")
 		(at 297.18 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4046,7 +4046,7 @@
 			(uuid "b7670ba8-1d86-5052-ace6-f42b19f2e12e")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "Q7")
 					(unit 1)
@@ -4055,7 +4055,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:1AM")
+		(lib_id "hc_16pin-box_32f:1AM")
 		(at 328.93 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4137,7 +4137,7 @@
 			(uuid "74568714-c81c-5a3c-a3ad-bebf2484f59a")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "Q4")
 					(unit 1)
@@ -4146,7 +4146,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:1AM")
+		(lib_id "hc_16pin-box_32f:1AM")
 		(at 360.68 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4228,7 +4228,7 @@
 			(uuid "8a8bf26f-25aa-5a12-b649-d7cd4d21e397")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "Q901")
 					(unit 1)
@@ -4237,7 +4237,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:SOT-89")
+		(lib_id "hc_16pin-box_32f:SOT-89")
 		(at 392.43 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4319,7 +4319,7 @@
 			(uuid "0e884b68-3093-57a4-af60-dd00c67fdb27")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "Q5")
 					(unit 1)
@@ -4328,7 +4328,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:SOT-89")
+		(lib_id "hc_16pin-box_32f:SOT-89")
 		(at 425.45 132.08 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4410,7 +4410,7 @@
 			(uuid "34230171-23a7-57f3-b44b-c14334625dd7")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "Q2")
 					(unit 1)
@@ -4419,7 +4419,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:SOT-89")
+		(lib_id "hc_16pin-box_32f:SOT-89")
 		(at 137.16 165.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4501,7 +4501,7 @@
 			(uuid "7a59492b-cf2c-5668-9c38-27f723ab86dd")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "Q3")
 					(unit 1)
@@ -4510,7 +4510,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:SOT-89")
+		(lib_id "hc_16pin-box_32f:SOT-89")
 		(at 170.18 165.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4592,7 +4592,7 @@
 			(uuid "169c3495-fb69-5c5f-ade3-0555e3d2eed8")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "Q6")
 					(unit 1)
@@ -4601,7 +4601,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:SOT-89")
+		(lib_id "hc_16pin-box_32f:SOT-89")
 		(at 203.2 165.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4674,7 +4674,7 @@
 			(uuid "8bdda1d3-73e1-5968-a73e-c51033eaf516")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "Q9")
 					(unit 1)
@@ -4683,7 +4683,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:1AM")
+		(lib_id "hc_16pin-box_32f:1AM")
 		(at 234.95 165.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4765,7 +4765,7 @@
 			(uuid "871f5f81-c6cb-5dc5-970d-c803c896ffda")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "Q13")
 					(unit 1)
@@ -4774,7 +4774,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:SOT-89")
+		(lib_id "hc_16pin-box_32f:SOT-89")
 		(at 266.7 165.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4847,7 +4847,7 @@
 			(uuid "4dadedcb-c49a-5e3e-9b22-5c36ee743b11")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "Q14")
 					(unit 1)
@@ -4856,7 +4856,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:SOT-89")
+		(lib_id "hc_16pin-box_32f:SOT-89")
 		(at 298.45 165.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4929,7 +4929,7 @@
 			(uuid "4807c82f-0b9d-5f01-8293-7dd0ef97aa83")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "Q17")
 					(unit 1)
@@ -4938,7 +4938,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:SOT-89")
+		(lib_id "hc_16pin-box_32f:SOT-89")
 		(at 330.2 165.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5011,7 +5011,7 @@
 			(uuid "16a32246-c504-5057-b2cf-720ffa33d008")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "Q18")
 					(unit 1)
@@ -5020,7 +5020,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 361.95 165.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5090,7 +5090,7 @@
 			(uuid "8d61c297-699c-5af2-af18-89e5f0687157")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C1")
 					(unit 1)
@@ -5099,7 +5099,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 393.7 165.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5178,7 +5178,7 @@
 			(uuid "11d90eaf-8176-567c-8a03-488cd2f74853")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R58")
 					(unit 1)
@@ -5187,7 +5187,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 425.45 165.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5257,7 +5257,7 @@
 			(uuid "ff0feaa6-d7f7-516a-9cbe-195c31f5655b")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C14")
 					(unit 1)
@@ -5266,7 +5266,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 137.16 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5345,7 +5345,7 @@
 			(uuid "543d1837-7415-5c88-87d7-4d78237a8025")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R53")
 					(unit 1)
@@ -5354,7 +5354,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 168.91 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5424,7 +5424,7 @@
 			(uuid "0d52385b-d836-52f6-a440-448d5f8b5cbf")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C142")
 					(unit 1)
@@ -5433,7 +5433,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 200.66 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5512,7 +5512,7 @@
 			(uuid "6ec65709-55c9-526a-b1d2-7f1c8f604f6a")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R166")
 					(unit 1)
@@ -5521,7 +5521,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 232.41 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5591,7 +5591,7 @@
 			(uuid "5f690605-61d7-5540-85fc-b5800faa615a")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C141")
 					(unit 1)
@@ -5600,7 +5600,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 264.16 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5670,7 +5670,7 @@
 			(uuid "b52aa531-5fdc-5f6d-9e37-0c19f4fc9f57")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R60")
 					(unit 1)
@@ -5679,7 +5679,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 295.91 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5749,7 +5749,7 @@
 			(uuid "76130b5c-91fd-53fe-9289-a974d860bb6f")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C19")
 					(unit 1)
@@ -5758,7 +5758,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 327.66 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5837,7 +5837,7 @@
 			(uuid "6fc87223-67d7-56c0-9f10-9b7d78384d02")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R59")
 					(unit 1)
@@ -5846,7 +5846,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 359.41 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5916,7 +5916,7 @@
 			(uuid "111a6d36-77af-5726-bd79-39a6970a4839")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R902")
 					(unit 1)
@@ -5925,7 +5925,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 391.16 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6004,7 +6004,7 @@
 			(uuid "dd9427a7-38a6-5b6b-82a9-2e25a559f66e")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R40")
 					(unit 1)
@@ -6013,7 +6013,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 422.91 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6083,7 +6083,7 @@
 			(uuid "8831a650-c4d6-5510-95ce-59b77a1b3642")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R903")
 					(unit 1)
@@ -6092,7 +6092,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 137.16 203.2 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6162,7 +6162,7 @@
 			(uuid "7cb1499b-849e-5326-9ceb-83e8823c64bf")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R34")
 					(unit 1)
@@ -6171,7 +6171,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 168.91 203.2 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6241,7 +6241,7 @@
 			(uuid "9af16fd6-6daa-553d-a7cd-4b7aa7c83099")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R904")
 					(unit 1)
@@ -6250,7 +6250,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 200.66 203.2 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6320,7 +6320,7 @@
 			(uuid "60e7d25f-a10b-5762-8897-abaf45a3a76e")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C18")
 					(unit 1)
@@ -6329,7 +6329,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 232.41 203.2 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6399,7 +6399,7 @@
 			(uuid "19f63733-36db-56fd-bf2f-ded87270580b")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R31")
 					(unit 1)
@@ -6408,7 +6408,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 264.16 203.2 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6478,7 +6478,7 @@
 			(uuid "d713248f-9e69-563a-bcef-0c35770eb30b")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R71")
 					(unit 1)
@@ -6487,7 +6487,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 295.91 203.2 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6557,7 +6557,7 @@
 			(uuid "f215015e-829e-58e9-b61c-086f6d06bdff")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R70")
 					(unit 1)
@@ -6566,7 +6566,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 327.66 203.2 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6645,7 +6645,7 @@
 			(uuid "437de47b-9aec-5e7e-a97f-2af32a392999")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R2")
 					(unit 1)
@@ -6654,7 +6654,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 359.41 203.2 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6733,7 +6733,7 @@
 			(uuid "f8d845b9-464e-51c2-a3eb-7009594c1fc5")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R1")
 					(unit 1)
@@ -6742,7 +6742,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 391.16 203.2 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6812,7 +6812,7 @@
 			(uuid "c9ce74ec-cda5-5d03-a86f-5a2b44f2a99b")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R68")
 					(unit 1)
@@ -6821,7 +6821,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 422.91 203.2 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6891,7 +6891,7 @@
 			(uuid "0e8de83a-60b2-5691-b2b2-1602f2f8d328")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R43")
 					(unit 1)
@@ -6900,7 +6900,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 137.16 220.98 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6970,7 +6970,7 @@
 			(uuid "80fd4f6f-fff4-5324-87a4-5ef85607920a")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R44")
 					(unit 1)
@@ -6979,7 +6979,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 168.91 220.98 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7049,7 +7049,7 @@
 			(uuid "e7dee639-ee0c-5f19-9a23-a8c3e824b127")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R49")
 					(unit 1)
@@ -7058,7 +7058,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 200.66 220.98 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7128,7 +7128,7 @@
 			(uuid "a7805d22-1792-589d-bacc-009033f04802")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R50")
 					(unit 1)
@@ -7137,7 +7137,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 232.41 220.98 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7216,7 +7216,7 @@
 			(uuid "9fee7a4e-8f07-55c7-955e-12a0c39ffff4")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R24")
 					(unit 1)
@@ -7225,7 +7225,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 264.16 220.98 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7295,7 +7295,7 @@
 			(uuid "784808e5-bcd7-5859-a7f3-25d33b0b6491")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C9")
 					(unit 1)
@@ -7304,7 +7304,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 295.91 220.98 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7374,7 +7374,7 @@
 			(uuid "1c4b96cf-4bea-51cf-9cc0-12187eecba69")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C28")
 					(unit 1)
@@ -7383,7 +7383,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 327.66 220.98 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7462,7 +7462,7 @@
 			(uuid "e8c9f209-9b78-58eb-acc3-31603bf6383f")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R29")
 					(unit 1)
@@ -7471,7 +7471,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 359.41 220.98 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7550,7 +7550,7 @@
 			(uuid "80167df5-cec9-51f0-9759-cf7176233426")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R28")
 					(unit 1)
@@ -7559,7 +7559,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 391.16 220.98 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7638,7 +7638,7 @@
 			(uuid "1434ff10-a4b3-583e-af73-c6cf6f8416c9")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R4")
 					(unit 1)
@@ -7647,7 +7647,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 422.91 220.98 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7717,7 +7717,7 @@
 			(uuid "da68d451-de97-5b40-b221-215f32213729")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R5")
 					(unit 1)
@@ -7726,7 +7726,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 137.16 238.76 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7796,7 +7796,7 @@
 			(uuid "974714a3-d7e2-5eca-bc20-e1ca2ef4af12")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R39")
 					(unit 1)
@@ -7805,7 +7805,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 168.91 238.76 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7875,7 +7875,7 @@
 			(uuid "6dfd0458-23b0-56ed-be3e-bb79c6644972")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R32")
 					(unit 1)
@@ -7884,7 +7884,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 200.66 238.76 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7954,7 +7954,7 @@
 			(uuid "87eaf1b4-a8bb-5c1b-a3aa-e0f5f70e7ced")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C4")
 					(unit 1)
@@ -7963,7 +7963,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 232.41 238.76 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8033,7 +8033,7 @@
 			(uuid "05be1572-a5e6-5ff5-889c-37a5ce6d5fd9")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C5")
 					(unit 1)
@@ -8042,7 +8042,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 264.16 238.76 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8112,7 +8112,7 @@
 			(uuid "a75caaf6-8078-597b-90af-cb40cfc25fd8")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C20")
 					(unit 1)
@@ -8121,7 +8121,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 295.91 238.76 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8191,7 +8191,7 @@
 			(uuid "1e303efe-c450-5033-942d-67d981bb378a")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C2")
 					(unit 1)
@@ -8200,7 +8200,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 327.66 238.76 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8270,7 +8270,7 @@
 			(uuid "bef04bde-4242-517d-90a5-21cd33fc8dca")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C70")
 					(unit 1)
@@ -8279,7 +8279,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 359.41 238.76 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8358,7 +8358,7 @@
 			(uuid "8451b56c-ec0c-5384-a05e-d68f70db125e")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R41")
 					(unit 1)
@@ -8367,7 +8367,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 391.16 238.76 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8446,7 +8446,7 @@
 			(uuid "98e76306-fcab-5125-abf9-205ecd8b8a2c")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R20")
 					(unit 1)
@@ -8455,7 +8455,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 422.91 238.76 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8534,7 +8534,7 @@
 			(uuid "83192275-d9fa-57f2-aa32-f3c0c4876f1b")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R18")
 					(unit 1)
@@ -8543,7 +8543,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 137.16 256.54 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8622,7 +8622,7 @@
 			(uuid "30705b6c-d523-5460-995c-4070f0f86618")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R17")
 					(unit 1)
@@ -8631,7 +8631,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 168.91 256.54 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8710,7 +8710,7 @@
 			(uuid "1dea53b3-6049-59f5-bcf2-02fcdf7e3565")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R905")
 					(unit 1)
@@ -8719,7 +8719,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 200.66 256.54 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8798,7 +8798,7 @@
 			(uuid "55bd02ac-2a22-5afc-93af-45bced73c6be")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R906")
 					(unit 1)
@@ -8807,7 +8807,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 232.41 256.54 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8886,7 +8886,7 @@
 			(uuid "43437933-00f5-5d00-ad3f-73f6c05da8c1")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R8")
 					(unit 1)
@@ -8895,7 +8895,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 264.16 256.54 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8974,7 +8974,7 @@
 			(uuid "5300a0c2-507c-5254-ab4d-15b03a9fca14")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R9")
 					(unit 1)
@@ -8983,7 +8983,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 295.91 256.54 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9062,7 +9062,7 @@
 			(uuid "14153380-8bec-56cd-b883-9ca68689d49e")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R907")
 					(unit 1)
@@ -9071,7 +9071,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 327.66 256.54 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9150,7 +9150,7 @@
 			(uuid "69c9006f-9de3-5011-a9e2-c98572fcd6f5")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R908")
 					(unit 1)
@@ -9159,7 +9159,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 359.41 256.54 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9238,7 +9238,7 @@
 			(uuid "4762e495-69bd-5ee4-942f-6cdb0598d1e7")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R909")
 					(unit 1)
@@ -9247,7 +9247,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 391.16 256.54 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9326,7 +9326,7 @@
 			(uuid "587ccf9f-571f-50c0-a4c2-6e43a9c0321f")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R910")
 					(unit 1)
@@ -9335,7 +9335,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 422.91 256.54 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9414,7 +9414,7 @@
 			(uuid "8480921a-ce89-5790-b7bf-b9f988b373f6")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R13")
 					(unit 1)
@@ -9423,7 +9423,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 137.16 274.32 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9502,7 +9502,7 @@
 			(uuid "aeb2e382-f702-51be-9bc5-2d649040536d")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R11")
 					(unit 1)
@@ -9511,7 +9511,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 168.91 274.32 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9590,7 +9590,7 @@
 			(uuid "033459c5-d665-59d4-bedd-40fc215aff2d")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R16")
 					(unit 1)
@@ -9599,7 +9599,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 200.66 274.32 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9678,7 +9678,7 @@
 			(uuid "fc9f6e31-63c6-5eaf-ae35-2464bef8cd29")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "D1")
 					(unit 1)
@@ -9687,7 +9687,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 232.41 274.32 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9766,7 +9766,7 @@
 			(uuid "5944b2cf-6834-5e5b-9525-e12fba987f01")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R57")
 					(unit 1)
@@ -9775,7 +9775,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 264.16 274.32 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9854,7 +9854,7 @@
 			(uuid "792e726a-0806-5355-82c5-ca1107dc2e2f")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R47")
 					(unit 1)
@@ -9863,7 +9863,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 295.91 274.32 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9942,7 +9942,7 @@
 			(uuid "5ef54d70-7a8c-5d67-9e59-5d527986e0c6")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R7")
 					(unit 1)
@@ -9951,7 +9951,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 327.66 274.32 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10030,7 +10030,7 @@
 			(uuid "5f249d67-e5f3-5c93-bce0-82a806357539")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R33")
 					(unit 1)
@@ -10039,7 +10039,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 359.41 274.32 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10118,7 +10118,7 @@
 			(uuid "e939af2d-1ebc-5f82-ad6c-64dbc7257762")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R84")
 					(unit 1)
@@ -10127,7 +10127,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 391.16 274.32 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10197,7 +10197,7 @@
 			(uuid "11cd96fb-c01f-547e-9d10-c2bba73f73f7")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "D17")
 					(unit 1)
@@ -10206,7 +10206,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 422.91 274.32 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10285,7 +10285,7 @@
 			(uuid "228072e2-ec3d-5da8-a3bf-98317307f3d6")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R3")
 					(unit 1)
@@ -10294,7 +10294,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 137.16 292.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10364,7 +10364,7 @@
 			(uuid "5faae95a-fac0-5d36-aeca-2569ca1a5d20")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R911")
 					(unit 1)
@@ -10373,7 +10373,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 168.91 292.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10443,7 +10443,7 @@
 			(uuid "97c80602-df5a-5822-833e-4b3af21a5d42")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "D912")
 					(unit 1)
@@ -10452,7 +10452,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 200.66 292.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10522,7 +10522,7 @@
 			(uuid "32b0209e-edf4-5177-90aa-f82d96166dd6")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R913")
 					(unit 1)
@@ -10531,7 +10531,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 232.41 292.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10610,7 +10610,7 @@
 			(uuid "5871d4a5-0e49-5df4-aa1c-a4eeeff0156f")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R914")
 					(unit 1)
@@ -10619,7 +10619,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 264.16 292.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10689,7 +10689,7 @@
 			(uuid "ebbf507d-1696-539d-86fb-b72c816fc635")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R915")
 					(unit 1)
@@ -10698,7 +10698,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 295.91 292.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10777,7 +10777,7 @@
 			(uuid "04aef16d-280a-5e9e-af7f-2f9b1c715d87")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R916")
 					(unit 1)
@@ -10786,7 +10786,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 327.66 292.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10865,7 +10865,7 @@
 			(uuid "b9e70b61-9563-5d94-b86e-40add6137216")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R38")
 					(unit 1)
@@ -10874,7 +10874,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 359.41 292.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10953,7 +10953,7 @@
 			(uuid "a4f57f87-45f3-5504-a508-0c7b9fe23ca4")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R917")
 					(unit 1)
@@ -10962,7 +10962,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 391.16 292.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11041,7 +11041,7 @@
 			(uuid "d6777d0c-6406-52f7-aac7-d845250c67dc")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R62")
 					(unit 1)
@@ -11050,7 +11050,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 422.91 292.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11120,7 +11120,7 @@
 			(uuid "f2e47993-49cf-5b36-863e-82723593df98")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R26")
 					(unit 1)
@@ -11129,7 +11129,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 137.16 309.88 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11199,7 +11199,7 @@
 			(uuid "a546822c-4c4a-5fc6-81b5-13b1066c49d8")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R25")
 					(unit 1)
@@ -11208,7 +11208,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 168.91 309.88 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11278,7 +11278,7 @@
 			(uuid "643dcb0f-33ee-5efb-a7aa-9a6c163ffda5")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R36")
 					(unit 1)
@@ -11287,7 +11287,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 200.66 309.88 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11357,7 +11357,7 @@
 			(uuid "49efe301-a6dd-502b-b29a-5d5ab4e4353e")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C8")
 					(unit 1)
@@ -11366,7 +11366,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 232.41 309.88 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11445,7 +11445,7 @@
 			(uuid "5a6ea531-2382-5c83-b824-9e04faabc552")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R27")
 					(unit 1)
@@ -11454,7 +11454,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 264.16 309.88 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11524,7 +11524,7 @@
 			(uuid "0e76367b-d25e-50e9-83cc-8dd220d0e1bf")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R22")
 					(unit 1)
@@ -11533,7 +11533,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 295.91 309.88 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11603,7 +11603,7 @@
 			(uuid "dd388ba3-3572-5706-910e-8b30b407b72f")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R23")
 					(unit 1)
@@ -11612,7 +11612,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 327.66 309.88 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11682,7 +11682,7 @@
 			(uuid "bd1823f5-d332-5da6-b3f9-f03e25cadac8")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R21")
 					(unit 1)
@@ -11691,7 +11691,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 359.41 309.88 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11770,7 +11770,7 @@
 			(uuid "3af4331d-ef5c-53fb-b6ac-5d97043ac99d")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R918")
 					(unit 1)
@@ -11779,7 +11779,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 391.16 309.88 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11858,7 +11858,7 @@
 			(uuid "5da86f29-1f62-56ba-bd3f-884d78bd1e2b")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R919")
 					(unit 1)
@@ -11867,7 +11867,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 422.91 309.88 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11937,7 +11937,7 @@
 			(uuid "cf0b91f1-84ef-533f-921f-7446e6eb78d5")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R56")
 					(unit 1)
@@ -11946,7 +11946,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 137.16 327.66 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12016,7 +12016,7 @@
 			(uuid "08a30606-81d5-511c-9ae3-f806f96c501e")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R55")
 					(unit 1)
@@ -12025,7 +12025,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 168.91 327.66 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12095,7 +12095,7 @@
 			(uuid "f4bfb8b5-cafe-5709-86b9-2f5a52052a8c")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C12")
 					(unit 1)
@@ -12104,7 +12104,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 200.66 327.66 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12183,7 +12183,7 @@
 			(uuid "71b5559c-696b-50a2-8760-8c009cb16b62")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R67")
 					(unit 1)
@@ -12192,7 +12192,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 232.41 327.66 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12262,7 +12262,7 @@
 			(uuid "18b0fc67-be8f-57c1-a100-1280feb99802")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R66")
 					(unit 1)
@@ -12271,7 +12271,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 264.16 327.66 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12341,7 +12341,7 @@
 			(uuid "3f3e9e5b-055e-5540-9c40-0c8aaef56ce6")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "D920")
 					(unit 1)
@@ -12350,7 +12350,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 295.91 327.66 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12420,7 +12420,7 @@
 			(uuid "558873c7-d3b2-5ae8-97d9-64c669b4b89b")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R65")
 					(unit 1)
@@ -12429,7 +12429,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 327.66 327.66 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12499,7 +12499,7 @@
 			(uuid "c6204979-254f-5f7f-8fd5-b55e11a4c2f3")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R63")
 					(unit 1)
@@ -12508,7 +12508,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 359.41 327.66 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12578,7 +12578,7 @@
 			(uuid "417f3a61-3c0b-5920-8d74-88ca83ccba71")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R61")
 					(unit 1)
@@ -12587,7 +12587,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 391.16 327.66 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12657,7 +12657,7 @@
 			(uuid "53f4b8ec-d51a-5acf-a3a0-13a7f7a81898")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "R64")
 					(unit 1)
@@ -12666,7 +12666,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 422.91 327.66 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12745,7 +12745,7 @@
 			(uuid "d00c6cdc-2ad4-5f1a-ac9b-42c41b32c190")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "D2")
 					(unit 1)
@@ -12754,7 +12754,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C")
+		(lib_id "hc_16pin-box_32f:C")
 		(at 137.16 345.44 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12833,7 +12833,7 @@
 			(uuid "aec2224a-ccc2-5d2e-bbbc-1154c2dcc550")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "FS1")
 					(unit 1)
@@ -12842,7 +12842,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C_2")
+		(lib_id "hc_16pin-box_32f:C_2")
 		(at 168.91 342.9 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12915,7 +12915,7 @@
 			)
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C16")
 					(unit 1)
@@ -12924,7 +12924,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C_2")
+		(lib_id "hc_16pin-box_32f:C_2")
 		(at 204.47 342.9 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12997,7 +12997,7 @@
 			)
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C25")
 					(unit 1)
@@ -13006,7 +13006,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C_2")
+		(lib_id "hc_16pin-box_32f:C_2")
 		(at 240.03 342.9 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13079,7 +13079,7 @@
 			)
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "C13")
 					(unit 1)
@@ -13088,7 +13088,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:C_2")
+		(lib_id "hc_16pin-box_32f:C_2")
 		(at 275.59 342.9 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13161,7 +13161,7 @@
 			)
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "X2")
 					(unit 1)
@@ -13170,7 +13170,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:THT")
+		(lib_id "hc_16pin-box_32f:THT")
 		(at 336.55 345.44 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13282,7 +13282,7 @@
 			(uuid "5a4bb1cc-6018-505c-af8b-1b709051583c")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "J1")
 					(unit 1)
@@ -13291,7 +13291,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:THT_2")
+		(lib_id "hc_16pin-box_32f:THT_2")
 		(at 378.46 345.44 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13367,7 +13367,7 @@
 			(uuid "bdc4a0d5-17f0-5bbf-b6dc-e51856597ffc")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "CN1")
 					(unit 1)
@@ -13376,7 +13376,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:THT_3")
+		(lib_id "hc_16pin-box_32f:THT_3")
 		(at 410.21 345.44 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13449,7 +13449,7 @@
 			(uuid "12395c6c-61e3-5353-870a-a2430d5ee43a")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "CON3")
 					(unit 1)
@@ -13458,7 +13458,7 @@
 		)
 	)
 	(symbol
-		(lib_id "hc:SOT-89")
+		(lib_id "hc_16pin-box_32f:SOT-89")
 		(at 137.16 381 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13531,7 +13531,7 @@
 			(uuid "1d8409b5-3920-5d1e-839b-fc82a6488923")
 		)
 		(instances
-			(project "hc"
+			(project "hc_16pin-box_32f"
 				(path "/f61b5bed-437f-5707-8632-d7b7eef7f098"
 					(reference "CON4")
 					(unit 1)

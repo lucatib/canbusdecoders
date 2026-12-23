@@ -19,7 +19,7 @@ The circuit is a reconstruction, and most of it is still a guess. Connections me
 | Folder | Decoder | MCU | Content |
 | --- | --- | --- | --- |
 | [raise](raise/procedure/README.md) | Raise RZ-FD10 (Ford) | Pocket Link, compatible with NUC131 | photos, KiCad schematic and board, 3D |
-| [hc](hc/README.md) | 16PIN-BOX_32F V3.0 | see the folder | photos, KiCad reconstruction in progress |
+| [hc_16pin-box_32f](hc_16pin-box_32f/README.md) | 16PIN-BOX_32F V3.0 | see the folder | photos, KiCad reconstruction in progress |
 | [vw_nc03](vw_nc03/README.md) | Raise VW-RZ-08, board VW-NC03 (Volkswagen) | Pocket Link, drawn as NUC131 | KiCad 5 schematic, images |
 | [volvo_od2](volvo_od2/README.md) | od-volvo-02 (Volvo) | STM32F103C8 | KiCad 5 schematic, images |
 | [od_sbl_01](od_sbl_01/README.md) | OD-SBL-01 (Subaru) | Geehy ARM32FEPSCBT6 | KiCad schematic, photos, pinout |
@@ -30,7 +30,7 @@ The circuit is a reconstruction, and most of it is still a guess. Connections me
 | [smart451](smart451/README.md) | Waveshare ESP32-S3-RS485-CAN | ESP32-S3 | GPIO map |
 | [pajero_mt08](pajero_mt08/README.md) | Hiworld MT08 with amplifier (Pajero) | not known | notes in Ukrainian |
 
-Only `raise` and `hc` are rebuilt here from photos. The others come from the projects linked at the end of this page.
+Only `raise` and `hc_16pin-box_32f` are rebuilt here from photos. The others come from the projects linked at the end of this page.
 
 ## Raise RZ-FD10
 

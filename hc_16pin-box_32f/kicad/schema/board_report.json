@@ -1,12 +1,12 @@
 {
-  "source": "C:\\Workspace\\canbusdecoders\\hc\\kicad\\hc.json",
-  "project": "C:\\Workspace\\canbusdecoders\\hc\\kicad\\schema\\hc.kicad_pro",
-  "schematic": "C:\\Workspace\\canbusdecoders\\hc\\kicad\\schema\\hc.kicad_sch",
-  "symbol_library": "C:\\Workspace\\canbusdecoders\\hc\\kicad\\schema\\hc.kicad_sym",
+  "source": "C:\\Workspace\\canbusdecoders\\hc_16pin-box_32f\\kicad\\hc_16pin-box_32f.json",
+  "project": "C:\\Workspace\\canbusdecoders\\hc_16pin-box_32f\\kicad\\schema\\hc_16pin-box_32f.kicad_pro",
+  "schematic": "C:\\Workspace\\canbusdecoders\\hc_16pin-box_32f\\kicad\\schema\\hc_16pin-box_32f.kicad_sch",
+  "symbol_library": "C:\\Workspace\\canbusdecoders\\hc_16pin-box_32f\\kicad\\schema\\hc_16pin-box_32f.kicad_sym",
   "pages": [
     {
       "page": 1,
-      "file": "hc.kicad_sch",
+      "file": "hc_16pin-box_32f.kicad_sch",
       "grid_mm": 2.54,
       "parts": 123,
       "wires": 0,

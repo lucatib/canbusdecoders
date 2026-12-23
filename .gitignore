@@ -14,7 +14,7 @@ fd10-*.bin
 /serial_app/apk/*.hdr
 /serial_app/jadx_*/
 /raise/cattura/
-/hc/cattura/
+/hc_16pin-box_32f/cattura/
 .history/
 .kicad-snapshots/
 .verifica_raise/
