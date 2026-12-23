@@ -26,6 +26,7 @@ The circuit is a reconstruction, and most of it is still a guess. Connections me
 
 ## More
 
+- [16PIN-BOX_32F V3.0](hc/README.md): a second decoder board, reconstruction in progress
 - [Decoders from other makers](raise/hardware_scatolette/README.md) and [similar schematics](raise/schemi_simili/confronto.md) (Italian)
 - [Protocols towards the radio](serial_app/Protocolli.md) and [analysis of the TEYES APKs](serial_app/teyes_apk_analisi.md) (Italian)
 - [Firmware for the RZ-FD10](Firmware/raise-fd10)

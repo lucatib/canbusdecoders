@@ -1,0 +1,268 @@
+{
+  "saved": true,
+  "folder": "C:\\Workspace\\canbusdecoders\\hc\\foto\\preparate-luce",
+  "faces": {
+    "front": {
+      "source": "C:\\Workspace\\canbusdecoders\\hc\\foto\\front-piste-media.png",
+      "size_mm": [
+        39.5,
+        55.1
+      ],
+      "quality": {
+        "blur_mm": 0.069,
+        "glare": 0.019,
+        "tilt": 1.04,
+        "px_per_mm": 27.4
+      },
+      "corners": {
+        "how": "given",
+        "px": [
+          [
+            611.0,
+            878.0
+          ],
+          [
+            1705.0,
+            918.0
+          ],
+          [
+            1666.0,
+            2421.0
+          ],
+          [
+            613.0,
+            2419.0
+          ]
+        ]
+      },
+      "file": "C:\\Workspace\\canbusdecoders\\hc\\foto\\preparate-luce\\front.png",
+      "mm_per_px": 0.03649,
+      "origin_px": [
+        82.2,
+        82.2
+      ]
+    },
+    "back": {
+      "source": "C:\\Workspace\\canbusdecoders\\hc\\foto\\back-piste-media.png",
+      "size_mm": [
+        39.5,
+        55.1
+      ],
+      "quality": {
+        "blur_mm": 0.078,
+        "glare": 0.001,
+        "tilt": 1.01,
+        "px_per_mm": 32.6
+      },
+      "corners": {
+        "how": "detected",
+        "px": [
+          [
+            484.1,
+            1096.9
+          ],
+          [
+            1775.9,
+            1089.4
+          ],
+          [
+            1795.6,
+            2884.7
+          ],
+          [
+            514.0,
+            2901.8
+          ]
+        ]
+      },
+      "file": "C:\\Workspace\\canbusdecoders\\hc\\foto\\preparate-luce\\back.png",
+      "mm_per_px": 0.03065,
+      "origin_px": [
+        97.9,
+        97.9
+      ]
+    }
+  },
+  "warnings": [],
+  "alignment": {
+    "by": "landmarks",
+    "flip": "left-right",
+    "landmarks": [
+      "foro_CN1",
+      "foro_CON3",
+      "foro_D2",
+      "foro_R64"
+    ],
+    "residual_mm": 0.1,
+    "to_front_mm": [
+      [
+        -1.0,
+        0.0,
+        39.567608
+      ],
+      [
+        0.0,
+        1.0,
+        -0.01805
+      ]
+    ],
+    "back_through_front": "C:\\Workspace\\canbusdecoders\\hc\\foto\\preparate-luce\\back-through-front.png"
+  },
+  "tiles": [
+    {
+      "file": "C:\\Workspace\\canbusdecoders\\hc\\foto\\preparate-luce\\tiles\\front-r1c1.png",
+      "face": "front",
+      "box_mm": [
+        -3.0,
+        -3.0,
+        42.5,
+        48.009
+      ],
+      "mm_per_px": 0.03649,
+      "front_box_mm": [
+        -3.0,
+        -3.0,
+        42.5,
+        48.009
+      ]
+    },
+    {
+      "file": "C:\\Workspace\\canbusdecoders\\hc\\foto\\preparate-luce\\tiles\\front-r2c1.png",
+      "face": "front",
+      "box_mm": [
+        -3.0,
+        7.107,
+        42.5,
+        58.116
+      ],
+      "mm_per_px": 0.03649,
+      "front_box_mm": [
+        -3.0,
+        7.107,
+        42.5,
+        58.116
+      ]
+    },
+    {
+      "file": "C:\\Workspace\\canbusdecoders\\hc\\foto\\preparate-luce\\tiles\\back-r1c1.png",
+      "face": "back",
+      "box_mm": [
+        -3.0,
+        -3.0,
+        39.85,
+        39.85
+      ],
+      "mm_per_px": 0.03065,
+      "front_box_mm": [
+        -0.28,
+        -3.02,
+        42.57,
+        39.83
+      ]
+    },
+    {
+      "file": "C:\\Workspace\\canbusdecoders\\hc\\foto\\preparate-luce\\tiles\\back-r1c2.png",
+      "face": "back",
+      "box_mm": [
+        -0.364,
+        -3.0,
+        42.486,
+        39.85
+      ],
+      "mm_per_px": 0.03065,
+      "front_box_mm": [
+        -2.92,
+        -3.02,
+        39.93,
+        39.83
+      ]
+    },
+    {
+      "file": "C:\\Workspace\\canbusdecoders\\hc\\foto\\preparate-luce\\tiles\\back-r2c1.png",
+      "face": "back",
+      "box_mm": [
+        -3.0,
+        15.237,
+        39.85,
+        58.087
+      ],
+      "mm_per_px": 0.03065,
+      "front_box_mm": [
+        -0.28,
+        15.22,
+        42.57,
+        58.07
+      ]
+    },
+    {
+      "file": "C:\\Workspace\\canbusdecoders\\hc\\foto\\preparate-luce\\tiles\\back-r2c2.png",
+      "face": "back",
+      "box_mm": [
+        -0.364,
+        15.237,
+        42.486,
+        58.087
+      ],
+      "mm_per_px": 0.03065,
+      "front_box_mm": [
+        -2.92,
+        15.22,
+        39.93,
+        58.07
+      ]
+    }
+  ],
+  "needs_reading": {
+    "how": "Read the tiles: every part's designator, package, marking exactly as printed, side and position_mm (front_box_mm says where a tile is; positions are mm from the board's top-left corner seen from the front), saved with update_board_model. Then follow the tracks on view_board_photo and pass their routes to propose_connections_from_photo, which saves those that hold. Never guess under a part.",
+    "shape": {
+      "parts": [
+        {
+          "ref": "designator, no dots, e.g. U1",
+          "package": "e.g. SOIC-8",
+          "position_mm": "[x, y] mm from the board's top-left corner seen from the front, or null",
+          "side": "front or back",
+          "rotation": "degrees",
+          "marking_raw": "the marking exactly as read",
+          "candidates": [
+            {
+              "mpn": "part number",
+              "description": "text",
+              "confidence": "0 to 1"
+            }
+          ],
+          "function": "the circuit it belongs to, e.g. CAN or Power, optional",
+          "confirmed_mpn": "the part number once certain, else null"
+        }
+      ],
+      "connections": [
+        {
+          "a": "U1.7",
+          "b": "J1.1.3 (connector.row.column)",
+          "source": "photo or continuity",
+          "status": "confirmed or hypothesis (default: by source; a photo cannot confirm)",
+          "confidence": "0 to 1",
+          "evidence": {
+            "photo": "file name",
+            "box": "[x0, y0, x1, y1] pixels"
+          }
+        }
+      ]
+    },
+    "board": {
+      "board": {
+        "outline_mm": [
+          39.5,
+          55.1
+        ],
+        "scale_mm_per_px": {
+          "front.png": 0.03649,
+          "back.png": 0.03065
+        }
+      }
+    }
+  },
+  "limits": [
+    "Lens distortion is not removed: near the edges positions can be off by a few tenths of a mm.",
+    "Tall parts lean away from the picture's centre: their tops are not above their pads."
+  ]
+}
