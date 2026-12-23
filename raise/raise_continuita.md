@@ -131,4 +131,4 @@ Il via di comando di Q102 (retromarcia) sta sotto il cicalino e quelli degli alt
 
 Da misurare a scheda scollegata: pin 8 - piedino singolo di Q101; pin 6 - piedino singolo di Q105; base di Q102 (attraverso 10k) verso i pin dell'MCU.
 
-Confronto aggiornato e verifiche di PARK, REV e ILL nel [confronto degli schemi](schemi_simili/confronto.md#ulteriori-confronti-delle-uscite). I pin 27 e 28 della MCU sono ipotesi VW, non misure Ford.
+Confronto aggiornato e verifiche di PARK, REV e ILL nel [confronto degli schemi](similar_schematics.md#ulteriori-confronti-delle-uscite). I pin 27 e 28 della MCU sono ipotesi VW, non misure Ford.

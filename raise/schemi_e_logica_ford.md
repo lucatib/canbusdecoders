@@ -3,7 +3,7 @@
 Ricerca del 2026-12-20. Auto: Ford Kuga Mk1 2010 (stessa base di Focus Mk2 e C-Max), bus a media velocità 125 kbit/s.
 
 ## Schemi
-- Di Raise RZ-FD10 (o altre Raise Ford) non esiste uno schema pubblico: restano il nostro rilievo e le due schede simili in `schemi_simili/` (VW-NC03, Volvo OD2).
+- Di Raise RZ-FD10 (o altre Raise Ford) non esiste uno schema pubblico: restano il nostro rilievo e le due schede simili in `../vw_nc03/` e `../volvo_od2/`.
 - "Simplo": nessun risultato. Se è un nome sentito male, serve il nome esatto o una foto della scheda.
 - Solo manuali di cablaggio dei venditori ([RZ-FD10/FD60](https://manuals.plus/ae/1005008844367882), [Gamnew](https://manuals.plus/ae/1005008859760320)): nessuno schema.
 
@@ -49,7 +49,7 @@ Cavi 16 poli per radio Android con alimentazione, senza scatoletta o con la scat
 
 ## Ricerca allargata (2026-12-20, sera)
 - **"Simplo" = probabilmente "Simple Soft"**: protocollo verso la radio con intestazione `AA 55`, 38400 baud; in [canbox-core](https://github.com/fazerxlo/canbox-core) e' indicato come "planned", senza codice. Altri protocolli nello stesso repo: Raise (0x2E), Hiworld, Bagoo. Non esistono schemi di scatolette Simple Soft.
-- **Schemi**: gli unici pubblici restano smartgauges/canbox (VW-NC03 e Volvo OD2, gia' in `schemi_simili/`) e il thread XDA ["CANBOX, CAN decoder reverse engineering"](https://xdaforums.com/t/canbox-can-decoder-reverse-engineering.4057759/) (pin-out a 20 poli e un KiCad di terzi, da leggere).
+- **Schemi**: gli unici pubblici restano smartgauges/canbox (VW-NC03 e Volvo OD2, in `../vw_nc03/` e `../volvo_od2/`) e il thread XDA ["CANBOX, CAN decoder reverse engineering"](https://xdaforums.com/t/canbox-can-decoder-reverse-engineering.4057759/) (pin-out a 20 poli e un KiCad di terzi, da leggere).
 - **Mappatura CAN Focus Mk2/Mk2.5 (stessa base della Kuga Mk1)**: ["Ford Focus MK2 HS-CAN and MS-CAN Code Mapping"](https://forum.realdash.net/t/ford-focus-mk2-hs-can-and-ms-can-code-mapping/10063) (RealDash, Alvaro_Silva, marzo 2026, Focus 2.5 brasiliana 2012). Mappa luci, porte, bagagliaio, RPM, velocita'. File XML e catalogo PID su una cartella [Google Drive](https://drive.google.com/drive/folders/1vVO3ksMkpHyznsh1anvmr8c0--udSMEL) che richiede accesso (non scaricata) e non nel repository RealDash-extras. Priorita': ottenerli, e' la fonte piu' vicina alla Kuga.
 - Altre fonti Ford: [guida Ford Owners Club](https://www.fordownersclub.com/forums/topic/31287-guide-for-focus-mk2mk25-c-maxkuga-~elm-327-cable-and-ff2-program/) per l'MS-CAN di Focus Mk2/C-Max/Kuga (ELM modificato).
 

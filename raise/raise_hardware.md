@@ -97,4 +97,4 @@ Cosa ne segue (ipotesi, da verificare sulla RZ-FD10):
 Controllo sull'immagine originale della piedinatura RZ-FD69 (2026-12-20): il testo della pagina aveva due pin 20-pin scambiati; correggo qui. Giusto è: 14 NC, 15 NC/AD1 (nell'elenco sopra già corretto). Il disegno mostra entrambi i connettori con pin 1 in basso a sinistra e pin 2 in basso a destra: i pin dispari sono nella colonna sinistra, i pari in quella destra, e i numeri crescono verso l'alto (15/16 e 19/20 in cima). Immagine del rivenditore, vale per la RZ-FD69, non verificata sulla RZ-FD10.
 
 ## Schemi di scatolette simili
-Trovato lo schema di una Raise con lo stesso MCU "Pocket Link" (VW-RZ-08, scheda VW_NC03): confronto pin per pin e misure da fare in `schemi_simili/confronto.md`.
+Trovato lo schema di una Raise con lo stesso MCU "Pocket Link" (VW-RZ-08, scheda VW_NC03): confronto pin per pin e misure da fare in `similar_schematics.md`.

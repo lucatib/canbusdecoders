@@ -20,6 +20,8 @@ The circuit is a reconstruction, and most of it is still a guess. Connections me
 | --- | --- | --- | --- |
 | [raise](raise/procedure/README.md) | Raise RZ-FD10 (Ford) | Pocket Link, compatible with NUC131 | photos, KiCad schematic and board, 3D |
 | [hc](hc/README.md) | 16PIN-BOX_32F V3.0 | see the folder | photos, KiCad reconstruction in progress |
+| [vw_nc03](vw_nc03/README.md) | Raise VW-RZ-08, board VW-NC03 (Volkswagen) | Pocket Link, drawn as NUC131 | KiCad 5 schematic, images |
+| [volvo_od2](volvo_od2/README.md) | od-volvo-02 (Volvo) | STM32F103C8 | KiCad 5 schematic, images |
 | [od_sbl_01](od_sbl_01/README.md) | OD-SBL-01 (Subaru) | Geehy ARM32FEPSCBT6 | KiCad schematic, photos, pinout |
 | [y4019](y4019/README.md) | Y4019 | STM32F(E)BKC6T6 | KiCad schematic, photos, pinout |
 | [hiworld_jpf2](hiworld_jpf2/README.md) | Hiworld JPF2.10 H1N4JPF20A | Nations N32L406 | parts list, SWD, UART and CAN pins |
@@ -44,7 +46,7 @@ Only `raise` and `hc` are rebuilt here from photos. The others come from the pro
 
 ## More
 
-- [Similar schematics](raise/schemi_simili/confronto.md): VW-NC03 and Volvo OD2 from smartgauges (Italian)
+- [VW-NC03 and Volvo OD2 compared with the RZ-FD10](raise/similar_schematics.md) (Italian)
 - Teardowns by others: [KJD-SS-GM-05](https://dan.berladyn.online/gm/canbus-decoder-kjd-ss-gm-05-2018-08-16/), [Kia canbox](http://bluemarmot.ekibox.net/en/node/112), [CanBox versions on XDA](https://xdaforums.com/t/canbox-versions.3763383/)
 - [Protocols towards the radio](serial_app/Protocolli.md) and [analysis of the TEYES APKs](serial_app/teyes_apk_analisi.md) (Italian)
 - [Firmware for the RZ-FD10](Firmware/raise-fd10)

@@ -145,7 +145,7 @@ For every mandatory MCU pin, the datasheet says which part *must* be there. Star
 Four supports, strongest first:
 
 1. **Repeated stages.** The REV, ILL and ACC outputs are three copies of one circuit. Solve one and the others follow.
-2. **Sister board.** A third-party schematic exists for a Volkswagen Raise with the same MCU ([smartgauges/canbox](https://github.com/smartgauges/canbox)). It matches on every pin measured so far, so it guides the serial line and the outputs. See the [comparison](../schemi_simili/confronto.md), in Italian.
+2. **Sister board.** A third-party schematic exists for a Volkswagen Raise with the same MCU ([smartgauges/canbox](https://github.com/smartgauges/canbox)). It matches on every pin measured so far, so it guides the serial line and the outputs. See the [comparison](../similar_schematics.md), in Italian.
 3. **Typical values.** 47k and 10k around a base, 22k and 10k on a gate, two 68 Ω as split CAN termination, 10k and 22k in a differential amplifier.
 4. **Proximity**, only when nothing else is available.
 

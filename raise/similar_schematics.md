@@ -1,11 +1,11 @@
 # Schemi di scatolette simili e confronto con la RZ-FD10
 
-Fonte: [smartgauges/canbox](https://github.com/smartgauges/canbox), commit `ceb88f6`. Schemi ricavati da terzi, non documenti Raise. Sorgenti e binari in `../../Firmware/smartgauges_canbox/`.
+Fonte: [smartgauges/canbox](https://github.com/smartgauges/canbox), commit `ceb88f6`. Schemi ricavati da terzi, non documenti Raise. Sorgenti e binari in `../Firmware/smartgauges_canbox/`.
 
 | Cartella | Scatoletta | MCU | Note |
 | --- | --- | --- | --- |
-| `vw_nc03/` | Raise VW-RZ-08, HW VW-NC03 (2017.12.01) | "Pocket Link", disegnato come NUC131LxxAE | stessa famiglia della nostra |
-| `volvo_od2/` | od-volvo-02, non Raise | STM32F103C8 | stessa filosofia: 7805 + 3,3 V, cicalino, SWC1/SWC2 |
+| `../vw_nc03/` | Raise VW-RZ-08, HW VW-NC03 (2017.12.01) | "Pocket Link", disegnato come NUC131LxxAE | stessa famiglia della nostra |
+| `../volvo_od2/` | od-volvo-02, non Raise | STM32F103C8 | stessa filosofia: 7805 + 3,3 V, cicalino, SWC1/SWC2 |
 
 I PDF sono la copia di `sch.jpg`. L'esportazione da KiCad 10 dei `.sch` (formato KiCad 5) via riga di comando perde i simboli: per modificarli aprirli e salvarli dall'editor.
 
@@ -57,7 +57,7 @@ Il modello FIAT ha un connettore diverso. OP61 e HD51 differiscono anche sulle l
 
 ### Correzione della provenienza e stadio PARK
 
-Il file vw_nc03.net lascia isolati U2.27, U2.28 e J1.7. Per i GPIO di retromarcia e freno fanno fede le etichette reverse e parking nel [sorgente KiCad](vw_nc03/vw_nc03.sch) e la [libreria](vw_nc03/vw_nc03-cache.lib), con la numerazione FD10 riportata secondo J2. Non usare il file .net per ricostruire questi due stadi.
+Il file vw_nc03.net lascia isolati U2.27, U2.28 e J1.7. Per i GPIO di retromarcia e freno fanno fede le etichette reverse e parking nel [sorgente KiCad](../vw_nc03/vw_nc03.sch) e la [libreria](../vw_nc03/vw_nc03-cache.lib), con la numerazione FD10 riportata secondo J2. Non usare il file .net per ricostruire questi due stadi.
 
 Nel foglio Uscite e seriale la ricostruzione PARK segue il disegno VW. U1.28 → R401 10 kΩ → base di Q401 NPN. R402 47 kΩ fra base ed emettitore a massa. Collettore → R403 10 kΩ → J2.7. Nessun pull-up locale nello stadio VW. Riferimenti provvisori esclusi da BOM e PCB, senza identificazione fisica. Il valore 1AM del simbolo è solo un candidato.
 
