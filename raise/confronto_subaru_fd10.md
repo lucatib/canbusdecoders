@@ -1,6 +1,6 @@
 # Confronto: Subaru OD-SBL-01 contro la nostra RZ-FD10
 
-Schema Subaru: `od_sbl_01/OD_SBL_01_shm.png` e `.kicad_sch`. Per la FD10 vedi `../raise_hardware.md`. Confronto fatto dalla distinta e dalla figura, non dal PCB.
+Schema Subaru: `../od_sbl_01/OD_SBL_01_shm.png` e `.kicad_sch`. Per la FD10 vedi `raise_hardware.md`. Confronto fatto dalla distinta e dalla figura, non dal PCB.
 
 ## Parti che ricorrono
 - **Transceiver CAN con standby**: SIT1040 (famiglia del SIT1044T della FD10), STB comandato dall'MCU, 33 Ohm in serie su TXD/RXD verso l'MCU.

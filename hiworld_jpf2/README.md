@@ -1,5 +1,7 @@
 # Hiworld JPF2.10 canbox — hardware teardown
 
+> Source: [latonita/hiworld-custom-canbox](https://github.com/latonita/hiworld-custom-canbox)
+
 Box: Hiworld (LHL) **JPF2.10**, part **H1N4JPF20A**, date code 220524, batch
 `24290709S1_51110 38276 (25.11.10)`. PCB **V07.09**, Hiworld, date code **2534**
 (week 34, 2025). Protocol profile `3009001` / tag JPF2 — see `canbus-architecture.md`.

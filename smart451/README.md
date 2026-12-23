@@ -1,5 +1,7 @@
 # Hardware and pin assignments
 
+> Source: [Futyka/Smart451-Waveshare-CANBOX](https://github.com/Futyka/Smart451-Waveshare-CANBOX)
+
 The imported firmware targets the **Waveshare ESP32-S3-RS485-CAN** module shown in the project owner's reference screenshots. The manufacturer documents the onboard-antenna version as SKU 32154 and the external-antenna version as SKU 34781. The specific SKU and physical board revision installed in the vehicle have not been independently verified. GPIO numbers below are firmware settings, not connector pin numbers.
 
 | Interface | Firmware setting |
