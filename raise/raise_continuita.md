@@ -62,7 +62,7 @@ Orientamento: scheda con il lato saldature verso l'alto, connettore in alto (20 
 | 5 |  |  |
 
 ## Header a 5 fori: SWD confermato, MCU compatibile con Nuvoton NUC131 / NUC130 / NUC140 (2026-12-20)
-Misure di continuità dell'utente (1 = foro quadrato), tutte e cinque coerenti con i datasheet in `datasheet/nuvoton/` (LQFP48):
+Misure di continuità dell'utente (1 = foro quadrato), tutte e cinque coerenti con i datasheet in `../datasheet/nuvoton/` (LQFP48):
 
 | Foro | Pin MCU | Funzione |
 | --- | --- | --- |

@@ -32,7 +32,7 @@ Un transceiver con standby tiene il bus occupato solo se resta in modo normale e
 Da fare: verificare con il tester se i pin 6 e 7 (CANL, CANH) dei due SOP-8 ai lati dell'header arrivano ai pin CAN del connettore; pin dei due connettori; continuità e tensioni sull'header a 5 fori; confronto con il datasheet SIT1044 per i pin 1-8.
 
 ## Piedinatura dai datasheet (SOP-8, vista dall'alto, pin 1 vicino al puntino, numerazione antioraria)
-Datasheet scaricati in `datasheet/sit1044/` ([SIT1044 V1.5](https://mt-system.ru/upload/SIT1044-datasheet.V1.5-en.pdf)) e `datasheet/jrc4558d/` (UMW JRC4558D). Il PDF del JRC4558D su LCSC era una pagina HTML, quindi ho usato la copia su szlcsc.
+Datasheet scaricati in `../datasheet/sit1044/` ([SIT1044 V1.5](https://mt-system.ru/upload/SIT1044-datasheet.V1.5-en.pdf)) e `../datasheet/jrc4558d/` (UMW JRC4558D). Il PDF del JRC4558D su LCSC era una pagina HTML, quindi ho usato la copia su szlcsc.
 
 **SIT1044T** (pin 5 non collegato nella versione T; con VIO solo nelle versioni /3):
 | Pin | Segnale | Funzione |
@@ -60,7 +60,7 @@ Quindi sui pin 6 e 7 di un 4558D ci sono IN2- e OUT2, non CANL e CANH. Se invece
 
 
 
-**TPW4052** (TSSOP-16, vista dall'alto, datasheet in `datasheet/tpw4052/`, marcatura `W4052` confermata): doppio multiplexer analogico 4:1.
+**TPW4052** (TSSOP-16, vista dall'alto, datasheet in `../datasheet/tpw4052/`, marcatura `W4052` confermata): doppio multiplexer analogico 4:1.
 | Pin | Segnale | Pin | Segnale |
 | --- | --- | --- | --- |
 | 1 | B0 | 9 | S1 |

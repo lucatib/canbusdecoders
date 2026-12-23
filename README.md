@@ -46,6 +46,7 @@ Only `raise` and `hc` are rebuilt here from photos. The others come from the pro
 
 ## More
 
+- [Datasheets](datasheet/README.md) of the chips found on the boards
 - [VW-NC03 and Volvo OD2 compared with the RZ-FD10](raise/similar_schematics.md) (Italian)
 - Teardowns by others: [KJD-SS-GM-05](https://dan.berladyn.online/gm/canbus-decoder-kjd-ss-gm-05-2018-08-16/), [Kia canbox](http://bluemarmot.ekibox.net/en/node/112), [CanBox versions on XDA](https://xdaforums.com/t/canbox-versions.3763383/)
 - [Protocols towards the radio](serial_app/Protocolli.md) and [analysis of the TEYES APKs](serial_app/teyes_apk_analisi.md) (Italian)
