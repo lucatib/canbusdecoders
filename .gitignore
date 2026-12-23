@@ -11,8 +11,8 @@ __pycache__/
 *.map
 *.o
 fd10-*.bin
-/AppSeriale/apk/*.hdr
-/AppSeriale/jadx_*/
+/serial_app/apk/*.hdr
+/serial_app/jadx_*/
 /raise/cattura/
 .history/
 .kicad-snapshots/
