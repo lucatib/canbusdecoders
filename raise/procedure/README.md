@@ -184,7 +184,7 @@ Code: [risolvi.py](../kicad/modello/risolvi.py). Result part by part, with the b
 
 ![Generated KiCad schematic](images/07_schematic.png)
 
-Generated from the model with `generate_schematic_from_model`: 174 parts grouped by function and joined by net labels. Everything still to be verified is in orange. Pins without a known connection are marked as unused, but MCU pins 45 and 47 have a visible track: they are not really free.
+Generated from the model with `generate_schematic_from_model`: 174 parts, plus the SWD header `J1` added afterwards, grouped by function and joined by net labels. Everything still to be verified is in orange. Pins without a known connection are marked as unused, but MCU pins 45 and 47 have a visible track: they are not really free.
 
 [Schematic PDF](../kicad/modello/collegata/raise_fd10_schema.pdf) · [KiCad file](../kicad/modello/collegata/raise_fd10_foto.kicad_sch) · [MCU pin map](../mcu_pin_map.md)
 
@@ -195,9 +195,13 @@ Generated from the model with `generate_schematic_from_model`: 174 parts grouped
 1. `generate_board_from_model` puts every footprint where the photo shows the part.
 2. [allinea_rotazioni.py](../kicad/modello/allinea_rotazioni.py) compares the pads with the model. In the first round 42 parts turned out rotated, mostly on the back, with their nets on the wrong end.
 3. [regole.py](../kicad/modello/regole.py) sets 0.15 mm tracks and 0.13 mm clearance.
-4. Freerouting completes the tracks: no connection left open.
+4. Added by hand after generation: the SWD header `J1` (five measured holes, marked as not fitted) and four 4.3 mm mounting holes, measured on the scaled photo.
+5. Freerouting completes the tracks: no connection left open.
+6. Ground plane on both sides, joined by stitching vias. Its shape is not the original one, and which parts go to ground is still largely a guess.
 
-**Comment.** The positions are real, the tracks are not. Routes read from the photos are currently stored as connections, not as paths, so KiCad cannot redraw them. The four mounting holes are missing too.
+Generating the board again from the model loses `J1`, the holes, the ground plane and the 3D models of the connectors and buzzer.
+
+**Comment.** The positions are real, the tracks are not. Routes read from the photos are currently stored as connections, not as paths, so KiCad cannot redraw them. The bare metal rings around the mounting holes are not drawn.
 
 [Layout PDF](../kicad/modello/collegata/raise_fd10_layout.pdf) · [KiCad file](../kicad/modello/collegata/raise_fd10_foto.kicad_pcb)
 
@@ -210,10 +214,10 @@ Generated from the model with `generate_schematic_from_model`: 174 parts grouped
 | Schematic netlist against the model | 129 nets out of 129 |
 | Open connections | 0 |
 | Shorts | 0 |
-| DRC | 2 errors: two track segments 0.09 mm wide |
-| ERC | 0 errors, 2 warnings on SWDIO and SWCLK, because the header is not fitted |
+| DRC | 0 errors |
+| ERC | 0 errors, 0 warnings |
 
-Courtyard and silkscreen overlap checks are turned off: the real board is denser than the standard footprints allow. There are also 174 warnings about descriptive footprint fields, with no electrical effect.
+Courtyard and silkscreen overlap checks are turned off: the real board is denser than the standard footprints allow. There are also 175 warnings about descriptive footprint fields, with no electrical effect.
 
 **Comment.** These checks say that schematic and layout agree with each other, **not** that they match the real board. Only the multimeter can tell that.
 

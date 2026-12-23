@@ -1,15 +1,9 @@
-ERC report (2026-12-23T13:09:07, Encoding UTF8)
-Report includes: Errors, Warnings
+ERC report (2026-12-23T14:48:12, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(389.89 mm, 242.57 mm): Label 'SWDIO'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(389.89 mm, 245.11 mm): Label 'SWCLK'
 
- ** ERC messages: 2  Errors 0  Warnings 2
+ ** ERC messages: 0  Errors 0  Warnings 0
 
  ** Ignored checks:
     - Global label only appears once in the schematic
