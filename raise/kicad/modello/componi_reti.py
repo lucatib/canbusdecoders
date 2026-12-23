@@ -1,18 +1,18 @@
-"""Compone le reti della RZ-FD10. Livelli: T = tester, F = foto/note (piste viste), I = ipotesi per topologia.
-Suffissi sui componenti a due piedini, vista della faccia: < sinistra, > destra, ^ alto, _ basso."""
+"""Builds the nets of the RZ-FD10. Levels: T = multimeter, F = photo/notes (tracks seen), I = guess from topology.
+Suffixes on two-pin parts, as seen on their face: < left, > right, ^ top, _ bottom."""
 import json,re
 F='raise_fd10.json'; d=json.load(open(F,encoding='utf8'))
 side={p['ref']:p['side'] for p in d['parts']}
-if 'R103' not in side:  # terzo stadio uguale agli altri due: il suo 10k starebbe sotto il cicalino
+if 'R103' not in side:  # third stage like the other two: its 10k would sit under the buzzer
     d['parts'].append(dict(ref='R103',package='0603',side='front',position_mm=[8.9,28.0],fitted=True,rotation=0,marking_raw='',function='REV'))
     for n,x in(('1',8.08),('2',9.72)): d['pins'].append(dict(ref='R103',pin=n,name='',net=None,position_mm=[x,28.0],size_mm=[.8,.95]))
     side['R103']='front'
 for p in d['parts']:
-    if p['ref']=='J1': p['fitted']=False       # fori SWD vuoti
-    # C1:      # smusso a destra, settore nero (-) a sinistra
+    if p['ref']=='J1': p['fitted']=False       # empty SWD holes
+    # C1:      # chamfer on the right, black segment (-) on the left
 for q in d['pins']:
     if q['ref']=='C1': q['position_mm'][0]={'1':2.58,'2':-2.58}[q['pin']]+next(p['position_mm'][0] for p in d['parts'] if p['ref']=='C1')
-# impronte corrette dopo il DRC: due SO-8 vuoti ruotati, diodi corti, spostamenti minimi
+# footprints corrected after the DRC: two empty rotated SO-8, short diodes, tiny shifts
 pk={'D3':'Diode_SMD:D_MiniMELF','D1':'Diode_SMD:D_SMA','D5':'Diode_SMD:D_SMA'}
 for p in d['parts']: p['package']=pk.get(p['ref'],p['package'])
 b2f=lambda x,y:[round(39.42-x,2),round(y+.13,2)]
@@ -43,51 +43,51 @@ def add(net,lev,conf,why=''):
         if lev!='T': c['confidence']=conf
         C.append(c)
 T=lambda n:add(n,'T',1); P=lambda n,c=.6:add(n,'F',c); I=lambda n,c=.25:add(n,'I',c)
-# --- misurate
+# --- measured
 for n in ('J1.1 U1.11','J1.2 U1.29','J1.3 U1.31','J1.4 U1.30','J1.5 U1.46','U1.17 U3.4','U1.18 U3.1','J2.3 U3.7','J2.4 U3.6','J1.1 U3.3','U1.21 U3.8'): T(n)
 G='J2.1 '
-# --- masse
+# --- grounds
 P(G+'J1.3 U3.2 U1.12 U6.1 U2.8 U4.4 U5.4 U7.2',.6)
 P(G+'Q102.2 Q104.2 Q106.2 R104> R108> R112> R154< R156< R157<',.45)
 P(G+'C1.2 D5.2 D2.2 C107> C105> C110< C120< C113< C112<',.4)
 I(G+'Q111.2 Q112.2 Q109.2 Q110.2 Q113.2 Q114.2 Q115.2 Q119.2 Q121.2',.35)
 I(G+'BZ1.2 C104^ C111< C114_ C115_ C108> C109< C116< C121< C119_ D117.2 D118.2 D3.2 R160> U2.7 C201> R174^',.25)
 I(G+'R129< R134_ R125< R136< R138< R140< R147< R148< R167_ R188_ R189_ R193_ R194_ R201< R203_ R184_ R185_ J3.11',.2)
-# --- alimentazione
+# --- supply
 P('J2.2 D1.2 D5.1 D2.1',.55); P('D1.1 C1.1 R5<',.55); P('D1.1 Q101.2 Q103.2 Q105.2 R102> R106> R110>',.45)
-P('R5> U6.2 C105<',.55); P('U6.3 J1.1 C201< C110>',.45); P('J1.1 C113>',.8); P('J1.1 C112> U1.39 U1.40 C107<',.45); P('J1.1 R175<',.6); P('U1.10 C109>',.8)  # LDO_CAP, 1 uF voluto dal datasheet
+P('R5> U6.2 C105<',.55); P('U6.3 J1.1 C201< C110>',.45); P('J1.1 C113>',.8); P('J1.1 C112> U1.39 U1.40 C107<',.45); P('J1.1 R175<',.6); P('U1.10 C109>',.8)  # LDO_CAP, 1 uF required by the datasheet
 P('Q116.3 U7.1',.85); P('U7.3 U4.8',.6); P('U7.3 U5.8 U2.16 C116> C121> C119^',.35)
 I('D1.1 Q116.2 R142<',.35); I('Q116.1 R142> R141>',.3); I('Q115.3 R141<',.35); I('Q115.1 R140> U1.8',.2)
 # --- CAN
 P('U3.7 R1>',.6); P('U3.6 R2>',.6); P('R1< R2< C104_',.4); I('U3.5 R161_',.35); I('J1.1 R161^',.25)
-# --- reset e mux
+# --- reset and mux
 P('J1.5 C120> R175>',.6)
 P('U1.2 R3<',.4); P('U1.3 R4<',.4); P('U2.10 R3>',.45); P('U2.9 R4>',.84)
 P('U2.3 R182^',.84); P('U2.13 R183^',.7)
-# --- uscite 12 V: tre stadi uguali
+# --- 12 V outputs: three identical stages
 def stadio(q,c,rgs,rgc,n,rb,rbe,rl,gpio):
     P(f'Q{q}.3 C{c}> R{rl}>',.5); P(f'Q{q}.1 C{c}< R{rgs}< R{rgc}<',.5); P(f'Q{n}.3 R{rgc}>',.6)
     P(f'Q{n}.1 R{rbe}< R{rb}<',.5); I(f'R{rb}> U1.{gpio}',.2)
 stadio(101,101,102,101,102,103,104,154,27); stadio(103,102,106,105,104,107,108,156,6); stadio(105,103,110,109,106,111,112,157,7)
 P('Q101.3 J2.8',.65); P('Q105.3 J2.6',.65); P('Q103.3 R155<',.5); P('R155> J2.5',.4)
-# --- uscite a collettore aperto
+# --- open-collector outputs
 I('Q111.3 R131<',.45); I('R131> J2.7',.25); I('Q111.1 R129> R130<',.4); I('R130> U1.28',.2)
 I('Q112.3 R132>',.35); I('R132< J2.10',.2); I('Q112.1 R134^ R133^',.35); I('R133_ U1.1',.15)
-# --- quarto stadio: Q109 -> Q110 -> Q108
+# --- fourth stage: Q109 -> Q110 -> Q108
 P('Q110.3 R117>',.5); I('Q108.1 R117< R116<',.35); I('D1.1 Q108.2 R116>',.3); I('Q108.3 D3.1 J2.12',.2)
 I('Q109.3 R127> R128<',.35); I('Q110.1 R127<',.35); I('R128> J1.1',.2); I('Q109.1 R125> R126>',.35); I('R126< U1.4',.15)
-# --- seriale
+# --- serial
 P('Q114.3 R115<',.8); I('Q107.1 R115> R114<',.35); I('Q107.2 R114> J1.1 R113>',.25); I('Q107.1 R113<',.2)
 I('Q107.3 R160< R159<',.35); I('R159> R158<',.25); I('R158> J2.16 D118.1',.25); I('Q114.1 R138> R139<',.35); I('R139> U1.14',.25)
 I('J2.13 R145>',.25); I('R145< D117.1 R151<',.25); I('R151> Q119.1 R147> R148>',.25); I('Q119.3 R153< R152<',.3); I('R153> U1.13',.25); I('R152> J1.1',.25); I('R146< J1.1',.2); I('R146> R145<',.2)
-# --- ingressi analogici
+# --- analogue inputs
 I('J2.15 R149>',.2); I('R149< R171^',.2); I('R171_ C114^ U1.34',.2); I('J2.19 R150>',.2); I('R150< R172^',.2); I('R172_ C115^ U1.35',.2)
 I('J2.9 R162>',.2); I('R162< C108< U1.36',.2); I('J2.11 R163>',.2); I('R163< U1.32',.2)
 I('J2.20 R168_',.2); I('R168^ Q121.1 R167^',.3); P('U1.33 R169^',.45); I('R169_ Q121.3 R166> R170<',.2); I('R166< J1.1',.2); I('R170> C111>',.35)
-# --- cicalino
+# --- buzzer
 I('U1.5 R137>',.15); I('R137< Q113.1 R136>',.3); I('Q113.3 R135<',.25); I('R135> Q120.1',.2); I('Q120.2 D1.1',.2); I('Q120.3 R165>',.35); I('R165< BZ1.1',.3)
 I('U1.10 R164<',.15); I('R164> J2.14',.15); I('J2.17 R940^',.15); I('R940_ J2.18',.15)
-# --- audio: polarizzazione a meta' di 8 V, tre stadi differenziali, multiplexer
+# --- audio: bias at half of 8 V, three differential stages, multiplexer
 P('U2.9 R173_',.8); I('J1.1 R173^',.2); I('R174_ U5.3',.15); B='U5.1 '; I(B+'U5.2 R121< R198_ R179> R123^ R124_ R176^ R177^ R143^ R144^',.2)
 def diff(op,out,neg,pos_,rf,rin,rip,rb,cn,cp,jn,jp,r):
     I(f'{op}.{out} {rf[0]}',.3); I(f'{op}.{neg} {rf[1]} {rin[1]}',.4); I(f'{op}.{pos_} {rip[1]} {rb}',.4)
@@ -99,7 +99,7 @@ diff('U5',7,6,5,('R178>','R178<'),('R180_','R180^'),('R181_','R181^'),'R179<',('
 I('U4.1 C130<',.2); I('C130> U2.1 R123_',.2); I('U4.7 C131<',.3); I('C131> U2.12 R124^',.2)
 I('U5.7 C122_ C123_',.25); I('C122^ U2.5 R176_',.25); I('C123^ U2.14 R177_',.25); I('U2.4 R143_',.2); I('U2.11 R144_',.2); I('U2.4 U2.2',.1); I('U2.11 U2.15',.1)
 I('R182_ R184^ J3.10',.25); I('R183_ R185^ J3.12',.25)
-# nomi dei piedini
+# pin names
 N={'U3':'TXD GND VCC RXD NC CANL CANH STB','U4':'OUT1 IN1- IN1+ VEE IN2+ IN2- OUT2 VCC','U5':'OUT1 IN1- IN1+ VEE IN2+ IN2- OUT2 VCC','U2':'B0 B2 B B3 B1 nE VEE GND S1 S0 A3 A0 A A1 A2 VCC','U6':'GND IN OUT','U7':'IN GND OUT'}
 nm={(r,str(i+1)):x for r,s in N.items() for i,x in enumerate(s.split())}
 nm.update({('U1',k):v for k,v in {'10':'LDO_CAP','11':'VDD','12':'VSS','13':'UART0_RXD','14':'UART0_TXD','17':'CAN0_RXD','18':'CAN0_TXD','21':'PC3','29':'SWDIO','30':'SWCLK','31':'AVSS','40':'AVDD','44':'PF0_XT1_OUT','45':'PF1_XT1_IN','46':'nRESET'}.items()})
@@ -113,12 +113,12 @@ old={frozenset((c['a'],c['b'])):c for c in d['connections'] if 'evidence' in c}
 C=[old.pop(frozenset((c['a'],c['b'])),c) for c in C]+list(old.values())
 d['connections']=C; json.dump(d,open(F,'w',encoding='utf8'),indent=1,ensure_ascii=False)
 used={e.split('.')[0] for c in C for e in(c['a'],c['b'])}
-print(len(C),'connessioni; montati senza connessioni:',[p['ref'] for p in d['parts'] if p.get('fitted') and p['ref'] not in used])
-half=[(r,p) for r,v in pos.items() if len(v)==2 and r in used for p in v if f'{r}.{p}' not in {e for c in C for e in(c['a'],c['b'])}]; print('piedini liberi:',half)
-# cortocircuiti fra i due capi dello stesso componente
+print(len(C),'connections; fitted without connections:',[p['ref'] for p in d['parts'] if p.get('fitted') and p['ref'] not in used])
+half=[(r,p) for r,v in pos.items() if len(v)==2 and r in used for p in v if f'{r}.{p}' not in {e for c in C for e in(c['a'],c['b'])}]; print('free pins:',half)
+# shorts between the two ends of one part
 par={}
 def f(x):
     while par.setdefault(x,x)!=x: x=par[x]
     return x
 for c in C: par[f(c['a'])]=f(c['b'])
-print('corti:',[r for r,v in pos.items() if len(v)==2 and r in used and f(r+'.1')==f(r+'.2')], 'SWD/12V/GND/5V/8V distinti:',len({f(x) for x in('J2.1','J2.2','D1.1','J1.1','U7.3','U5.1')}))
+print('shorts:',[r for r,v in pos.items() if len(v)==2 and r in used and f(r+'.1')==f(r+'.2')], 'SWD/12V/GND/5V/8V distinct:',len({f(x) for x in('J2.1','J2.2','D1.1','J1.1','U7.3','U5.1')}))

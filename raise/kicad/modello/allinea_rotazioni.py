@@ -1,5 +1,5 @@
-"""Confronta le piazzole della scheda generata con i piedini del modello e corregge la rotazione nel modello.
-Uso: python allinea_rotazioni.py scheda.kicad_pcb   (poi rigenerare; ripetere finche' dice 0)"""
+"""Compares the pads of the generated board with the pins of the model and corrects the rotation in the model.
+Usage: python allinea_rotazioni.py board.kicad_pcb   (then regenerate; repeat until it says 0)"""
 import json,re,math,sys
 F='raise_fd10.json'; d=json.load(open(F,encoding='utf8')); t=open(sys.argv[1],encoding='utf8').read()
 M={(q['ref'],q['pin']):q['position_mm'] for q in d['pins']}; P={p['ref']:p for p in d['parts']}; n=0; big=[]
@@ -13,4 +13,4 @@ for b in re.split(r'\n\t\(footprint ',t)[1:]:
     if e[0]-e[k]>.3:
         back=P[r]['side']=='back'; P[r]['rotation']=((P[r].get('rotation') or 0)+(-k if back else k))%360; n+=1
     if e[k]>1.3: big.append((r,round(e[k],1)))
-json.dump(d,open(F,'w',encoding='utf8'),indent=1,ensure_ascii=False); print('rotazioni corrette:',n,'| ancora lontani:',big)
+json.dump(d,open(F,'w',encoding='utf8'),indent=1,ensure_ascii=False); print('rotations corrected:',n,'| still far:',big)

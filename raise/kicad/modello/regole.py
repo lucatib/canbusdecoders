@@ -1,4 +1,4 @@
-"""Regole del progetto KiCad: piste sottili come le mette l'autorouter; ingombri e scritte ignorati (la scheda vera e' piu' fitta)."""
+"""KiCad project rules: thin tracks as the autorouter lays them; courtyard and silkscreen checks ignored (the real board is denser)."""
 import json
 f='collegata/raise_fd10_foto.kicad_pro'; p=json.load(open(f,encoding='utf8'))
 p['net_settings']['classes'][0].update(clearance=.13,track_width=.15,via_diameter=.5,via_drill=.25)

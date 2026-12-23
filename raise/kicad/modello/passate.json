@@ -1,22 +1,22 @@
 {
- "diario": [
+ "passes": [
   {
-   "passata": 0,
-   "nome": "partenza, solo pezzi montati",
-   "bloccati": 0,
-   "piedini_mcu": 0,
-   "liberi": 155,
-   "bit": 560,
-   "pezzi": []
+   "pass": 0,
+   "name": "start, fitted parts only",
+   "locked_parts": 0,
+   "locked_mcu_pins": 0,
+   "open_choices": 155,
+   "bits": 560,
+   "parts": []
   },
   {
-   "passata": 1,
-   "nome": "tester e piste seguite",
-   "bloccati": 6,
-   "piedini_mcu": 0,
-   "liberi": 149,
-   "bit": 529,
-   "pezzi": [
+   "pass": 1,
+   "name": "multimeter and followed tracks",
+   "locked_parts": 6,
+   "locked_mcu_pins": 0,
+   "open_choices": 149,
+   "bits": 529,
+   "parts": [
     "C109",
     "C113",
     "R115",
@@ -26,13 +26,13 @@
    ]
   },
   {
-   "passata": 2,
-   "nome": "piedini vitali del micro: LDO, reset, 5 V, massa",
-   "bloccati": 5,
-   "piedini_mcu": 0,
-   "liberi": 144,
-   "bit": 504,
-   "pezzi": [
+   "pass": 2,
+   "name": "vital MCU pins: LDO, reset, 5 V, ground",
+   "locked_parts": 5,
+   "locked_mcu_pins": 0,
+   "open_choices": 144,
+   "bits": 504,
+   "parts": [
     "C107",
     "C110",
     "C112",
@@ -41,13 +41,13 @@
    ]
   },
   {
-   "passata": 3,
-   "nome": "alimentazioni, bus CAN e multiplexer",
-   "bloccati": 13,
-   "piedini_mcu": 2,
-   "liberi": 129,
-   "bit": 445,
-   "pezzi": [
+   "pass": 3,
+   "name": "supplies, CAN bus and multiplexer",
+   "locked_parts": 13,
+   "locked_mcu_pins": 2,
+   "open_choices": 129,
+   "bits": 445,
+   "parts": [
     "C104",
     "C105",
     "C116",
@@ -66,13 +66,13 @@
    ]
   },
   {
-   "passata": 4,
-   "nome": "stadi uguali REV, ILL, ACC e scheda di riferimento",
-   "bloccati": 19,
-   "piedini_mcu": 6,
-   "liberi": 104,
-   "bit": 336,
-   "pezzi": [
+   "pass": 4,
+   "name": "identical REV, ILL, ACC stages and reference board",
+   "locked_parts": 19,
+   "locked_mcu_pins": 6,
+   "open_choices": 104,
+   "bits": 336,
+   "parts": [
     "C101",
     "C102",
     "C103",
@@ -96,18 +96,18 @@
     "ILL",
     "ACC",
     "PARK",
-    "RX radio",
-    "TX radio"
+    "radio RX",
+    "radio TX"
    ]
   },
   {
-   "passata": 5,
-   "nome": "ingressi analogici: solo i piedini ADC",
-   "bloccati": 0,
-   "piedini_mcu": 5,
-   "liberi": 99,
-   "bit": 313,
-   "pezzi": [
+   "pass": 5,
+   "name": "analogue inputs: ADC pins only",
+   "locked_parts": 0,
+   "locked_mcu_pins": 5,
+   "open_choices": 99,
+   "bits": 313,
+   "parts": [
     "ADC J2.9",
     "ADC J2.20",
     "ADC J2.11",
@@ -116,36 +116,36 @@
    ]
   },
   {
-   "passata": 6,
-   "nome": "forza bruta, margine di almeno 6 mm",
-   "bloccati": 0,
-   "piedini_mcu": 1,
-   "liberi": 98,
-   "bit": 308,
-   "pezzi": [
-    "cicalino"
+   "pass": 6,
+   "name": "brute force, margin of at least 6 mm",
+   "locked_parts": 0,
+   "locked_mcu_pins": 1,
+   "open_choices": 98,
+   "bits": 308,
+   "parts": [
+    "buzzer"
    ]
   },
   {
-   "passata": 7,
-   "nome": "forza bruta, margine di almeno 3 mm",
-   "bloccati": 2,
-   "piedini_mcu": 0,
-   "liberi": 96,
-   "bit": 300,
-   "pezzi": [
+   "pass": 7,
+   "name": "brute force, margin of at least 3 mm",
+   "locked_parts": 2,
+   "locked_mcu_pins": 0,
+   "open_choices": 96,
+   "bits": 300,
+   "parts": [
     "C126",
     "R120"
    ]
   },
   {
-   "passata": 8,
-   "nome": "forza bruta, margine di almeno 1 mm",
-   "bloccati": 44,
-   "piedini_mcu": 1,
-   "liberi": 51,
-   "bit": 133,
-   "pezzi": [
+   "pass": 8,
+   "name": "brute force, margin of at least 1 mm",
+   "locked_parts": 44,
+   "locked_mcu_pins": 1,
+   "open_choices": 51,
+   "bits": 133,
+   "parts": [
     "C108",
     "C127",
     "C128",
@@ -190,17 +190,17 @@
     "R201",
     "R202",
     "R203",
-    "abilita 8 V"
+    "8 V enable"
    ]
   },
   {
-   "passata": 9,
-   "nome": "scelta finale (a indovinare)",
-   "bloccati": 49,
-   "piedini_mcu": 2,
-   "liberi": 0,
-   "bit": 0,
-   "pezzi": [
+   "pass": 9,
+   "name": "final choice (guessed)",
+   "locked_parts": 49,
+   "locked_mcu_pins": 2,
+   "open_choices": 0,
+   "bits": 0,
+   "parts": [
     "C111",
     "C114",
     "C115",
@@ -250,124 +250,124 @@
     "R198",
     "R200",
     "R940",
-    "quarto stadio J2.12",
-    "uscita J2.10"
+    "fourth stage J2.12",
+    "output J2.10"
    ]
   }
  ],
  "mcu": {
   "MUX S0": {
-   "piedino": 2,
-   "passata": 3,
-   "margine_mm": null,
-   "alternativa": null
+   "pin": 2,
+   "pass": 3,
+   "margin_mm": null,
+   "alternative": null
   },
   "MUX S1": {
-   "piedino": 3,
-   "passata": 3,
-   "margine_mm": null,
-   "alternativa": null
+   "pin": 3,
+   "pass": 3,
+   "margin_mm": null,
+   "alternative": null
   },
   "REV": {
-   "piedino": 27,
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pin": 27,
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "ILL": {
-   "piedino": 6,
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pin": 6,
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "ACC": {
-   "piedino": 7,
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pin": 7,
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "PARK": {
-   "piedino": 28,
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pin": 28,
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
-  "RX radio": {
-   "piedino": 13,
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+  "radio RX": {
+   "pin": 13,
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
-  "TX radio": {
-   "piedino": 14,
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+  "radio TX": {
+   "pin": 14,
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "ADC J2.9": {
-   "piedino": 32,
-   "passata": 5,
-   "margine_mm": 0.4,
-   "alternativa": 34
+   "pin": 32,
+   "pass": 5,
+   "margin_mm": 0.4,
+   "alternative": 34
   },
   "ADC J2.20": {
-   "piedino": 33,
-   "passata": 5,
-   "margine_mm": 5.5,
-   "alternativa": 35
+   "pin": 33,
+   "pass": 5,
+   "margin_mm": 5.5,
+   "alternative": 35
   },
   "ADC J2.11": {
-   "piedino": 34,
-   "passata": 5,
-   "margine_mm": 0.4,
-   "alternativa": 32
+   "pin": 34,
+   "pass": 5,
+   "margin_mm": 0.4,
+   "alternative": 32
   },
   "ADC J2.15": {
-   "piedino": 35,
-   "passata": 5,
-   "margine_mm": 0.2,
-   "alternativa": 36
+   "pin": 35,
+   "pass": 5,
+   "margin_mm": 0.2,
+   "alternative": 36
   },
   "ADC J2.19": {
-   "piedino": 36,
-   "passata": 5,
-   "margine_mm": 0.2,
-   "alternativa": 35
+   "pin": 36,
+   "pass": 5,
+   "margin_mm": 0.2,
+   "alternative": 35
   },
-  "cicalino": {
-   "piedino": 9,
-   "passata": 6,
-   "margine_mm": 14.8,
-   "alternativa": 8
+  "buzzer": {
+   "pin": 9,
+   "pass": 6,
+   "margin_mm": 14.8,
+   "alternative": 8
   },
-  "abilita 8 V": {
-   "piedino": 44,
-   "passata": 8,
-   "margine_mm": 1.1,
-   "alternativa": 45
+  "8 V enable": {
+   "pin": 44,
+   "pass": 8,
+   "margin_mm": 1.1,
+   "alternative": 45
   },
-  "quarto stadio J2.12": {
-   "piedino": 16,
-   "passata": 9,
-   "margine_mm": 0.0,
-   "alternativa": 15
+  "fourth stage J2.12": {
+   "pin": 16,
+   "pass": 9,
+   "margin_mm": 0.0,
+   "alternative": 15
   },
-  "uscita J2.10": {
-   "piedino": 25,
-   "passata": 9,
-   "margine_mm": 0.3,
-   "alternativa": 24
+  "output J2.10": {
+   "pin": 25,
+   "pass": 9,
+   "margin_mm": 0.3,
+   "alternative": 24
   }
  },
- "scambi": [
+ "swaps": [
   [
    "R150",
    "R940",
    8.8
   ],
   [
-   "R163",
    "R153",
+   "R163",
    8.7
   ],
   [
@@ -386,8 +386,8 @@
    4.0
   ],
   [
-   "R200",
    "R202",
+   "R200",
    4.2
   ],
   [
@@ -397,7 +397,7 @@
   ],
   [
    "R131",
-   "gira",
+   "reverse",
    2.2
   ],
   [
@@ -412,67 +412,67 @@
   ],
   [
    "R137",
-   "gira",
+   "reverse",
    1.7
   ],
   [
    "R158",
-   "gira",
+   "reverse",
    1.7
   ],
   [
    "R123",
-   "gira",
+   "reverse",
    1.5
   ],
   [
    "R129",
-   "gira",
+   "reverse",
    1.4
   ],
   [
    "R190",
-   "gira",
+   "reverse",
    1.3
   ],
   [
    "R203",
-   "gira",
+   "reverse",
    1.2
   ],
   [
    "R166",
-   "gira",
+   "reverse",
    1.1
   ],
   [
    "C114",
-   "gira",
+   "reverse",
    0.9
   ],
   [
    "R168",
-   "gira",
+   "reverse",
    0.9
   ],
   [
    "R167",
-   "gira",
+   "reverse",
    1.6
   ],
   [
    "R146",
-   "gira",
+   "reverse",
    0.8
   ],
   [
-   "R194",
    "R193",
+   "R194",
    0.8
   ],
   [
    "C115",
-   "gira",
+   "reverse",
    0.7
   ],
   [
@@ -482,42 +482,42 @@
   ],
   [
    "R118",
-   "gira",
+   "reverse",
    0.5
   ],
   [
-   "R194",
    "R195",
+   "R194",
    0.5
   ],
   [
    "R193",
-   "gira",
+   "reverse",
    0.9
   ],
   [
-   "R181",
    "R180",
+   "R181",
    0.5
   ],
   [
    "R177",
-   "gira",
+   "reverse",
    0.3
   ],
   [
-   "R163",
    "R153",
+   "R163",
    5.3
   ],
   [
    "C115",
-   "gira",
+   "reverse",
    0.5
   ],
   [
    "C114",
-   "gira",
+   "reverse",
    0.3
   ],
   [
@@ -527,700 +527,700 @@
   ],
   [
    "R140",
-   "gira",
+   "reverse",
    0.6
   ]
  ],
- "pezzi": {
+ "parts": {
   "R145": {
-   "passata": 8,
-   "margine_mm": 1.1,
-   "alternativa": "R150"
+   "pass": 8,
+   "margin_mm": 1.1,
+   "alternative": "R150"
   },
   "R146": {
-   "passata": 9,
-   "margine_mm": 0.8,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.8,
+   "alternative": "reverse"
   },
   "R147": {
-   "passata": 8,
-   "margine_mm": 1.1,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.1,
+   "alternative": "reverse"
   },
   "R148": {
-   "passata": 8,
-   "margine_mm": 1.0,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.0,
+   "alternative": "reverse"
   },
   "R149": {
-   "passata": 9,
-   "margine_mm": 0.1,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.1,
+   "alternative": "reverse"
   },
   "R150": {
-   "passata": 9,
-   "margine_mm": 0.6,
-   "alternativa": "R149"
+   "pass": 9,
+   "margin_mm": 0.6,
+   "alternative": "R149"
   },
   "R151": {
-   "passata": 9,
-   "margine_mm": 0.6,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.6,
+   "alternative": "reverse"
   },
   "R152": {
-   "passata": 9,
-   "margine_mm": 1.0,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 1.0,
+   "alternative": "reverse"
   },
   "R153": {
-   "passata": 8,
-   "margine_mm": 1.5,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.5,
+   "alternative": "reverse"
   },
   "R154": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "C101": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R102": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R101": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R155": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R156": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "C102": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R106": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R105": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R157": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "C103": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R110": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R109": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R158": {
-   "passata": 8,
-   "margine_mm": 1.7,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.7,
+   "alternative": "reverse"
   },
   "R159": {
-   "passata": 9,
-   "margine_mm": 0.9,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.9,
+   "alternative": "reverse"
   },
   "R160": {
-   "passata": 8,
-   "margine_mm": 1.2,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.2,
+   "alternative": "reverse"
   },
   "R113": {
-   "passata": 8,
-   "margine_mm": 1.6,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.6,
+   "alternative": "reverse"
   },
   "R114": {
-   "passata": 9,
-   "margine_mm": 0.1,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.1,
+   "alternative": "reverse"
   },
   "R115": {
-   "passata": 1,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 1,
+   "margin_mm": null,
+   "alternative": null
   },
   "R165": {
-   "passata": 9,
-   "margine_mm": 0.5,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.5,
+   "alternative": "reverse"
   },
   "R1": {
-   "passata": 3,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 3,
+   "margin_mm": null,
+   "alternative": null
   },
   "R2": {
-   "passata": 3,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 3,
+   "margin_mm": null,
+   "alternative": null
   },
   "C104": {
-   "passata": 3,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 3,
+   "margin_mm": null,
+   "alternative": null
   },
   "R161": {
-   "passata": 3,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 3,
+   "margin_mm": null,
+   "alternative": null
   },
   "R116": {
-   "passata": 8,
-   "margine_mm": 1.5,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.5,
+   "alternative": "reverse"
   },
   "R117": {
-   "passata": 9,
-   "margine_mm": 0.4,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.4,
+   "alternative": "reverse"
   },
   "R104": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R108": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R107": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R112": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R111": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R166": {
-   "passata": 8,
-   "margine_mm": 1.1,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.1,
+   "alternative": "reverse"
   },
   "R167": {
-   "passata": 8,
-   "margine_mm": 1.6,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.6,
+   "alternative": "reverse"
   },
   "R168": {
-   "passata": 8,
-   "margine_mm": 2.0,
-   "alternativa": "R171"
+   "pass": 8,
+   "margin_mm": 2.0,
+   "alternative": "R171"
   },
   "R169": {
-   "passata": 3,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 3,
+   "margin_mm": null,
+   "alternative": null
   },
   "C112": {
-   "passata": 2,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 2,
+   "margin_mm": null,
+   "alternative": null
   },
   "C113": {
-   "passata": 1,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 1,
+   "margin_mm": null,
+   "alternative": null
   },
   "C107": {
-   "passata": 2,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 2,
+   "margin_mm": null,
+   "alternative": null
   },
   "R162": {
-   "passata": 9,
-   "margine_mm": 0.2,
-   "alternativa": "R163"
+   "pass": 9,
+   "margin_mm": 0.2,
+   "alternative": "R163"
   },
   "R163": {
-   "passata": 9,
-   "margine_mm": 0.2,
-   "alternativa": "R162"
+   "pass": 9,
+   "margin_mm": 0.2,
+   "alternative": "R162"
   },
   "C108": {
-   "passata": 8,
-   "margine_mm": 1.2,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.2,
+   "alternative": "reverse"
   },
   "C109": {
-   "passata": 1,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 1,
+   "margin_mm": null,
+   "alternative": null
   },
   "R164": {
-   "passata": 9,
-   "margine_mm": 0.2,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.2,
+   "alternative": "reverse"
   },
   "C110": {
-   "passata": 2,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 2,
+   "margin_mm": null,
+   "alternative": null
   },
   "R5": {
-   "passata": 3,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 3,
+   "margin_mm": null,
+   "alternative": null
   },
   "C105": {
-   "passata": 3,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 3,
+   "margin_mm": null,
+   "alternative": null
   },
   "C201": {
-   "passata": 3,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 3,
+   "margin_mm": null,
+   "alternative": null
   },
   "R173": {
-   "passata": 1,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 1,
+   "margin_mm": null,
+   "alternative": null
   },
   "R174": {
-   "passata": 8,
-   "margine_mm": 1.1,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.1,
+   "alternative": "reverse"
   },
   "R3": {
-   "passata": 3,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 3,
+   "margin_mm": null,
+   "alternative": null
   },
   "R4": {
-   "passata": 1,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 1,
+   "margin_mm": null,
+   "alternative": null
   },
   "C119": {
-   "passata": 3,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 3,
+   "margin_mm": null,
+   "alternative": null
   },
   "R175": {
-   "passata": 2,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 2,
+   "margin_mm": null,
+   "alternative": null
   },
   "C120": {
-   "passata": 2,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 2,
+   "margin_mm": null,
+   "alternative": null
   },
   "R170": {
-   "passata": 8,
-   "margine_mm": 1.1,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.1,
+   "alternative": "reverse"
   },
   "C111": {
-   "passata": 9,
-   "margine_mm": 0.6,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.6,
+   "alternative": "reverse"
   },
   "R171": {
-   "passata": 9,
-   "margine_mm": 0.7,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.7,
+   "alternative": "reverse"
   },
   "C114": {
-   "passata": 9,
-   "margine_mm": 0.3,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.3,
+   "alternative": "reverse"
   },
   "R172": {
-   "passata": 9,
-   "margine_mm": 0.9,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.9,
+   "alternative": "reverse"
   },
   "C115": {
-   "passata": 9,
-   "margine_mm": 0.5,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.5,
+   "alternative": "reverse"
   },
   "C116": {
-   "passata": 3,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 3,
+   "margin_mm": null,
+   "alternative": null
   },
   "C124": {
-   "passata": 9,
-   "margine_mm": 0.2,
-   "alternativa": "C125"
+   "pass": 9,
+   "margin_mm": 0.2,
+   "alternative": "C125"
   },
   "C125": {
-   "passata": 9,
-   "margine_mm": 0.2,
-   "alternativa": "C124"
+   "pass": 9,
+   "margin_mm": 0.2,
+   "alternative": "C124"
   },
   "R186": {
-   "passata": 9,
-   "margine_mm": 0.4,
-   "alternativa": "R188"
+   "pass": 9,
+   "margin_mm": 0.4,
+   "alternative": "R188"
   },
   "R118": {
-   "passata": 9,
-   "margine_mm": 0.5,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.5,
+   "alternative": "reverse"
   },
   "R119": {
-   "passata": 8,
-   "margine_mm": 2.3,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 2.3,
+   "alternative": "reverse"
   },
   "R120": {
-   "passata": 7,
-   "margine_mm": 3.3,
-   "alternativa": "gira"
+   "pass": 7,
+   "margin_mm": 3.3,
+   "alternative": "reverse"
   },
   "R121": {
-   "passata": 9,
-   "margine_mm": 0.0,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.0,
+   "alternative": "reverse"
   },
   "C130": {
-   "passata": 8,
-   "margine_mm": 2.8,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 2.8,
+   "alternative": "reverse"
   },
   "C131": {
-   "passata": 8,
-   "margine_mm": 1.7,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.7,
+   "alternative": "reverse"
   },
   "R122": {
-   "passata": 9,
-   "margine_mm": 0.7,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.7,
+   "alternative": "reverse"
   },
   "R187": {
-   "passata": 9,
-   "margine_mm": 0.6,
-   "alternativa": "R188"
+   "pass": 9,
+   "margin_mm": 0.6,
+   "alternative": "R188"
   },
   "R188": {
-   "passata": 9,
-   "margine_mm": 0.4,
-   "alternativa": "R186"
+   "pass": 9,
+   "margin_mm": 0.4,
+   "alternative": "R186"
   },
   "R189": {
-   "passata": 9,
-   "margine_mm": 0.5,
-   "alternativa": "R188"
+   "pass": 9,
+   "margin_mm": 0.5,
+   "alternative": "R188"
   },
   "R190": {
-   "passata": 8,
-   "margine_mm": 1.3,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.3,
+   "alternative": "reverse"
   },
   "R191": {
-   "passata": 9,
-   "margine_mm": 0.5,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.5,
+   "alternative": "reverse"
   },
   "R192": {
-   "passata": 8,
-   "margine_mm": 1.5,
-   "alternativa": "R191"
+   "pass": 8,
+   "margin_mm": 1.5,
+   "alternative": "R191"
   },
   "R193": {
-   "passata": 9,
-   "margine_mm": 0.9,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.9,
+   "alternative": "reverse"
   },
   "R194": {
-   "passata": 8,
-   "margine_mm": 1.4,
-   "alternativa": "R193"
+   "pass": 8,
+   "margin_mm": 1.4,
+   "alternative": "R193"
   },
   "R195": {
-   "passata": 8,
-   "margine_mm": 1.2,
-   "alternativa": "R193"
+   "pass": 8,
+   "margin_mm": 1.2,
+   "alternative": "R193"
   },
   "C126": {
-   "passata": 7,
-   "margine_mm": 4.2,
-   "alternativa": "gira"
+   "pass": 7,
+   "margin_mm": 4.2,
+   "alternative": "reverse"
   },
   "C127": {
-   "passata": 8,
-   "margine_mm": 2.9,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 2.9,
+   "alternative": "reverse"
   },
   "R196": {
-   "passata": 8,
-   "margine_mm": 2.3,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 2.3,
+   "alternative": "reverse"
   },
   "R197": {
-   "passata": 8,
-   "margine_mm": 2.8,
-   "alternativa": "R196"
+   "pass": 8,
+   "margin_mm": 2.8,
+   "alternative": "R196"
   },
   "R198": {
-   "passata": 9,
-   "margine_mm": 0.3,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.3,
+   "alternative": "reverse"
   },
   "R199": {
-   "passata": 8,
-   "margine_mm": 1.7,
-   "alternativa": "R200"
+   "pass": 8,
+   "margin_mm": 1.7,
+   "alternative": "R200"
   },
   "R201": {
-   "passata": 8,
-   "margine_mm": 1.3,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.3,
+   "alternative": "reverse"
   },
   "R123": {
-   "passata": 8,
-   "margine_mm": 1.4,
-   "alternativa": "R124"
+   "pass": 8,
+   "margin_mm": 1.4,
+   "alternative": "R124"
   },
   "R124": {
-   "passata": 8,
-   "margine_mm": 1.3,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.3,
+   "alternative": "reverse"
   },
   "C121": {
-   "passata": 3,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 3,
+   "margin_mm": null,
+   "alternative": null
   },
   "R176": {
-   "passata": 9,
-   "margine_mm": 0.2,
-   "alternativa": "R177"
+   "pass": 9,
+   "margin_mm": 0.2,
+   "alternative": "R177"
   },
   "R177": {
-   "passata": 9,
-   "margine_mm": 0.2,
-   "alternativa": "R176"
+   "pass": 9,
+   "margin_mm": 0.2,
+   "alternative": "R176"
   },
   "C122": {
-   "passata": 9,
-   "margine_mm": 0.9,
-   "alternativa": "C123"
+   "pass": 9,
+   "margin_mm": 0.9,
+   "alternative": "C123"
   },
   "C123": {
-   "passata": 9,
-   "margine_mm": 0.9,
-   "alternativa": "C122"
+   "pass": 9,
+   "margin_mm": 0.9,
+   "alternative": "C122"
   },
   "R178": {
-   "passata": 8,
-   "margine_mm": 1.0,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.0,
+   "alternative": "reverse"
   },
   "R179": {
-   "passata": 8,
-   "margine_mm": 1.7,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.7,
+   "alternative": "reverse"
   },
   "R180": {
-   "passata": 9,
-   "margine_mm": 0.5,
-   "alternativa": "R181"
+   "pass": 9,
+   "margin_mm": 0.5,
+   "alternative": "R181"
   },
   "R181": {
-   "passata": 9,
-   "margine_mm": 0.5,
-   "alternativa": "R180"
+   "pass": 9,
+   "margin_mm": 0.5,
+   "alternative": "R180"
   },
   "R182": {
-   "passata": 1,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 1,
+   "margin_mm": null,
+   "alternative": null
   },
   "R183": {
-   "passata": 3,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 3,
+   "margin_mm": null,
+   "alternative": null
   },
   "R184": {
-   "passata": 9,
-   "margine_mm": 0.4,
-   "alternativa": "R185"
+   "pass": 9,
+   "margin_mm": 0.4,
+   "alternative": "R185"
   },
   "R185": {
-   "passata": 9,
-   "margine_mm": 0.4,
-   "alternativa": "R184"
+   "pass": 9,
+   "margin_mm": 0.4,
+   "alternative": "R184"
   },
   "R200": {
-   "passata": 9,
-   "margine_mm": 0.0,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.0,
+   "alternative": "reverse"
   },
   "R202": {
-   "passata": 8,
-   "margine_mm": 2.9,
-   "alternativa": "R200"
+   "pass": 8,
+   "margin_mm": 2.9,
+   "alternative": "R200"
   },
   "R203": {
-   "passata": 8,
-   "margine_mm": 1.2,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.2,
+   "alternative": "reverse"
   },
   "C128": {
-   "passata": 8,
-   "margine_mm": 1.1,
-   "alternativa": "C129"
+   "pass": 8,
+   "margin_mm": 1.1,
+   "alternative": "C129"
   },
   "C129": {
-   "passata": 8,
-   "margine_mm": 1.1,
-   "alternativa": "C128"
+   "pass": 8,
+   "margin_mm": 1.1,
+   "alternative": "C128"
   },
   "R125": {
-   "passata": 9,
-   "margine_mm": 0.8,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.8,
+   "alternative": "reverse"
   },
   "R126": {
-   "passata": 8,
-   "margine_mm": 1.6,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.6,
+   "alternative": "reverse"
   },
   "R127": {
-   "passata": 9,
-   "margine_mm": 0.8,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.8,
+   "alternative": "reverse"
   },
   "R128": {
-   "passata": 9,
-   "margine_mm": 0.5,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.5,
+   "alternative": "reverse"
   },
   "R129": {
-   "passata": 8,
-   "margine_mm": 1.4,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.4,
+   "alternative": "reverse"
   },
   "R130": {
-   "passata": 9,
-   "margine_mm": 0.4,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.4,
+   "alternative": "reverse"
   },
   "R131": {
-   "passata": 8,
-   "margine_mm": 2.2,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 2.2,
+   "alternative": "reverse"
   },
   "R132": {
-   "passata": 8,
-   "margine_mm": 2.7,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 2.7,
+   "alternative": "reverse"
   },
   "R133": {
-   "passata": 9,
-   "margine_mm": 1.9,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 1.9,
+   "alternative": "reverse"
   },
   "R134": {
-   "passata": 8,
-   "margine_mm": 1.9,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.9,
+   "alternative": "reverse"
   },
   "R940": {
-   "passata": 9,
-   "margine_mm": 0.6,
-   "alternativa": "R150"
+   "pass": 9,
+   "margin_mm": 0.6,
+   "alternative": "R150"
   },
   "R135": {
-   "passata": 8,
-   "margine_mm": 1.5,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.5,
+   "alternative": "reverse"
   },
   "R136": {
-   "passata": 9,
-   "margine_mm": 0.8,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.8,
+   "alternative": "reverse"
   },
   "R137": {
-   "passata": 9,
-   "margine_mm": 0.9,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.9,
+   "alternative": "reverse"
   },
   "R138": {
-   "passata": 8,
-   "margine_mm": 1.3,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.3,
+   "alternative": "reverse"
   },
   "R139": {
-   "passata": 9,
-   "margine_mm": 0.7,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.7,
+   "alternative": "reverse"
   },
   "R143": {
-   "passata": 8,
-   "margine_mm": 1.6,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.6,
+   "alternative": "reverse"
   },
   "R144": {
-   "passata": 9,
-   "margine_mm": 0.9,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.9,
+   "alternative": "reverse"
   },
   "R140": {
-   "passata": 9,
-   "margine_mm": 0.6,
-   "alternativa": "gira"
+   "pass": 9,
+   "margin_mm": 0.6,
+   "alternative": "reverse"
   },
   "R141": {
-   "passata": 8,
-   "margine_mm": 1.5,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.5,
+   "alternative": "reverse"
   },
   "R142": {
-   "passata": 8,
-   "margine_mm": 1.7,
-   "alternativa": "gira"
+   "pass": 8,
+   "margin_mm": 1.7,
+   "alternative": "reverse"
   },
   "R103": {
-   "passata": 4,
-   "margine_mm": null,
-   "alternativa": null
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   }
  }
 }
