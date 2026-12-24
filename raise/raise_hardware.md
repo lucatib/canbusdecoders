@@ -1,6 +1,6 @@
 # Raise RZ-FD10: cosa risulta sull'hardware (ricerca del 2026-12-20)
 
-**Esito:** nessuno smontaggio, foto della scheda, schema o documento FCC trovato per RZ-FD10, RZ-FD09/11 o RZ-FD60. Il microcontrollore e il transceiver CAN restano sconosciuti finché non si legge la scheda.
+**Esito:** nessuno smontaggio, foto della scheda, schema o documento FCC trovato per RZ-FD10, RZ-FD09/11 o RZ-FD60. I chip sono stati poi letti sulla scheda, vedi sotto.
 
 Trovato solo:
 - Schede prodotto e manuali (manuals.plus, Amazon, eBay): RZ-10 / RZ-FD10 / RZ-FD60, marchio Raise (RZC), 16 pin, alimentazione 12 V (9-16 V), per Ford Focus 2011-2019, Fiesta, Edge, Explorer, con Sync. Un annuncio lo dice non adatto al Focus 2014-2019 restyle.
@@ -14,7 +14,7 @@ Serigrafia: `睿志诚 Raise`, `FD_NE(L)05`, `2020.12.24` (data del layout). Lat
 
 Componenti, con le marcature lette dalle foto macro:
 - **Transceiver CAN:** SOP-8 in alto a destra, vicino al connettore a 10 pin. Marcatura `SIT1044T` (parte della sigla è poco contrastata, ma `1044` si legge in più foto). È un transceiver CAN ad alta velocità a 5 V con modalità standby (pin STB), della classe del TJA1044T. Fonte: [datasheet SIT1044](https://mt-system.ru/upload/SIT1044-datasheet.V1.5-en.pdf). Non ho confermato la piedinatura identica al TJA1044T: va controllata sul datasheet.
-- **Secondo transceiver: aperto.** L'utente indica due transceiver nella vista dall'alto, uno a sinistra e uno a destra. I due SOP-8 ai lati dell'header a 5 fori portano entrambi `4558D JRC ZY2150` (quello di destra si legge solo con luce radente), che corrisponde a un doppio operazionale (per esempio UMW JRC4558D, SOP-8, [scheda LCSC](https://www.lcsc.com/product-detail/C443686.html)), non a un transceiver CAN. Resta da stabilire a quali pin e a quali linee del connettore sono collegati.
+- **Un solo transceiver CAN.** I due SOP-8 ai lati dell'header a 5 fori portano entrambi `4558D JRC ZY2150` (quello di destra si legge solo con luce radente), che corrisponde a un doppio operazionale (per esempio UMW JRC4558D, SOP-8, [scheda LCSC](https://www.lcsc.com/product-detail/C443686.html)), non a un transceiver CAN.
 - **MCU:** QFP-48, marcatura `Pocket Link`, `B11 2056AFA` (la lettura precedente `3U50AFA` era sbagliata), lotto `2146B1022`, `CHN`, logo ARM. Marcatura riconfermata su foto 4K nitida: `foto/raise_fd10_fronte_4k.jpg` (fronte intero, silkscreen `Raise FD_NE(L)05 2020.12.24`). Probabile Nuvoton NUC131 o simile rimarcato (vedi sotto). Flash e protezione di lettura sconosciute.
 - **Multiplexer analogico:** TSSOP-16 con logo 3PEAK, `W4052 BDLc`. Confermato come 3PEAK TPW4052 (doppio 4:1, 12 V): il datasheet indica `W4052` come marcatura del TSSOP16.
 - **Due SOP-8 ai lati dell'header, vicino al connettore a 8 pin** (molte resistenze da 4,7 kOhm intorno). Su foto 4K del 2026-12-20: quello a sinistra porta `4558D JRC ZY2150` (letto bene, ruotato di 90 gradi). Quello a destra con luce frontale sembra senza marcatura, ma con luce radente si legge la stessa scritta (`4558D`, `JRC`, `ZY2150`, meno nitida: `foto/raise_fd10_sop8_luce_radente_4k.jpg`). Quindi entrambi sono probabilmente il doppio operazionale JRC4558D. Funzione non nota.
@@ -46,7 +46,7 @@ Datasheet scaricati in `../datasheet/sit1044/` ([SIT1044 V1.5](https://mt-system
 | 7 | CANH | bus CAN, linea alta |
 | 8 | STB | controllo standby |
 
-Il datasheet include un timeout di TXD dominante (circa 3 ms tipico): se TXD resta basso più di quel tempo il transceiver rilascia il bus. Le specifiche del trasmettitore sono date con STB = 0 V, quindi STB basso è la modalità normale; non ho trovato nel testo estratto una tabella delle modalità, per cui "STB alto = standby" è dedotto e va confermato sul datasheet.
+Il datasheet include un timeout di TXD dominante (circa 3 ms tipico): se TXD resta basso più di quel tempo il transceiver rilascia il bus. Le specifiche del trasmettitore sono date con STB = 0 V, quindi STB basso è la modalità normale. STB alto = standby, confermato dal datasheet.
 
 **JRC4558D** (doppio operazionale, marcatura `4558D` confermata nel datasheet UMW):
 | Pin | Segnale | Pin | Segnale |

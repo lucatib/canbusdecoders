@@ -26,6 +26,8 @@ for p in d['parts']:
         dx,dy=(round(n-o,3) for n,o in zip(at[p['ref']],p['position_mm'])); p['position_mm']=list(at[p['ref']])
         for q in d['pins']:
             if q['ref']==p['ref']: q['position_mm']=[round(q['position_mm'][0]+dx,3),round(q['position_mm'][1]+dy,3)]
+for q in d['pins']:                            # D3: anode at the bottom, measured; pin 1 is the cathode
+    if q['ref']=='D3': q['position_mm']=[22.2,{'1':9.96,'2':14.64}[q['pin']]]
 pos={}
 for q in d['pins']: pos.setdefault(q['ref'],{})[q['pin']]=q['position_mm']
 def res(t):
@@ -44,15 +46,17 @@ def add(net,lev,conf,why=''):
         C.append(c)
 T=lambda n:add(n,'T',1); P=lambda n,c=.6:add(n,'F',c); I=lambda n,c=.25:add(n,'I',c)
 # --- measured
-for n in ('J1.1 U1.11','J1.2 U1.29','J1.3 U1.31','J1.4 U1.30','J1.5 U1.46','U1.17 U3.4','U1.18 U3.1','J2.3 U3.7','J2.4 U3.6','J1.1 U3.3','U1.21 U3.8'): T(n)
+for n in ('J1.1 U1.11','J1.2 U1.29','J1.3 U1.31','J1.4 U1.30','J1.5 U1.46','U1.17 U3.4','U1.18 U3.1','J2.3 U3.7','J2.4 U3.6','J1.1 U3.3','U1.21 U3.8',
+          'Q119.3 U1.13','J2.9 R164>','R164< R162> R163>','J1.1 R162<','R163< U1.36','J2.6 Q105.3','J2.8 Q101.3','J2.10 Q103.3',
+          'Q108.3 D3.2','D3.1 R159>','R159< R158<','J2.1 R158>','J2.7 R165>','R165< Q120.3'): T(n)
 G='J2.1 '
 # --- grounds
 P(G+'J1.3 U3.2 U1.12 U6.1 U2.8 U4.4 U5.4 U7.2',.6)
 P(G+'Q102.2 Q104.2 Q106.2 R104> R108> R112> R154< R156< R157<',.45)
 P(G+'C1.2 D5.2 D2.2 C107> C105> C110< C120< C113< C112<',.4)
-I(G+'Q111.2 Q112.2 Q109.2 Q110.2 Q113.2 Q114.2 Q115.2 Q119.2 Q121.2',.35)
-I(G+'BZ1.2 C104^ C111< C114_ C115_ C108> C109< C116< C121< C119_ D117.2 D118.2 D3.2 R160> U2.7 C201> R174^',.25)
-I(G+'R129< R134_ R125< R136< R138< R140< R147< R148< R167_ R188_ R189_ R193_ R194_ R201< R203_ R184_ R185_ J3.11',.2)
+I(G+'Q111.2 Q112.2 Q109.2 Q110.2 Q113.2 Q114.2 Q115.2 Q121.2',.35)
+I(G+'BZ1.2 C104^ C111< C114_ C115_ C108> C109< C116< C121< C119_ D117.2 D118.2 R160> U2.7 C201>',.25); P(G+'R174_',.6)  # R174: its track runs into the ground copper of U2 pins 6-8
+I(G+'R129< R134_ R125< R136< R138< R140< R147< R167_ R188_ R189_ R193_ R194_ R201< R203_ R184_ R185_ J3.11',.2)
 # --- supply
 P('J2.2 D1.2 D5.1 D2.1',.55); P('D1.1 C1.1 R5<',.55); P('D1.1 Q101.2 Q103.2 Q105.2 R102> R106> R110>',.45)
 P('R5> U6.2 C105<',.55); P('U6.3 J1.1 C201< C110>',.45); P('J1.1 C113>',.8); P('J1.1 C112> U1.39 U1.40 C107<',.45); P('J1.1 R175<',.6); P('U1.10 C109>',.8)  # LDO_CAP, 1 uF required by the datasheet
@@ -69,26 +73,28 @@ def stadio(q,c,rgs,rgc,n,rb,rbe,rl,gpio):
     P(f'Q{q}.3 C{c}> R{rl}>',.5); P(f'Q{q}.1 C{c}< R{rgs}< R{rgc}<',.5); P(f'Q{n}.3 R{rgc}>',.6)
     P(f'Q{n}.1 R{rbe}< R{rb}<',.5); I(f'R{rb}> U1.{gpio}',.2)
 stadio(101,101,102,101,102,103,104,154,27); stadio(103,102,106,105,104,107,108,156,6); stadio(105,103,110,109,106,111,112,157,7)
-P('Q101.3 J2.8',.65); P('Q105.3 J2.6',.65); P('Q103.3 R155<',.5); P('R155> J2.5',.4)
-# --- open-collector outputs
-I('Q111.3 R131<',.45); I('R131> J2.7',.25); I('Q111.1 R129> R130<',.4); I('R130> U1.28',.2)
-I('Q112.3 R132>',.35); I('R132< J2.10',.2); I('Q112.1 R134^ R133^',.35); I('R133_ U1.1',.15)
+P('R155> J2.5',.6)  # jumper measured on J2.5, its other side is unknown: not Q103, which drives J2.10
+# --- open-collector stages: neither one reaches J2.7, the far ends of R131 and R132 are unknown
+I('Q111.3 R131<',.45); I('Q111.1 R129> R130<',.4); I('R130> U1.28',.2)
+I('Q112.3 R132>',.35); I('Q112.1 R134^ R133^',.35); I('R133_ U1.1',.15)
 # --- fourth stage: Q109 -> Q110 -> Q108
-P('Q110.3 R117>',.5); I('Q108.1 R117< R116<',.35); I('D1.1 Q108.2 R116>',.3); I('Q108.3 D3.1 J2.12',.2)
+P('Q110.3 R117>',.5); I('Q108.1 R117< R116<',.35); I('D1.1 Q108.2 R116>',.3)  # then D3, R159 and R158 to ground, measured
 I('Q109.3 R127> R128<',.35); I('Q110.1 R127<',.35); I('R128> J1.1',.2); I('Q109.1 R125> R126>',.35); I('R126< U1.4',.15)
 # --- serial
 P('Q114.3 R115<',.8); I('Q107.1 R115> R114<',.35); I('Q107.2 R114> J1.1 R113>',.25); I('Q107.1 R113<',.2)
-I('Q107.3 R160< R159<',.35); I('R159> R158<',.25); I('R158> J2.16 D118.1',.25); I('Q114.1 R138> R139<',.35); I('R139> U1.14',.25)
-I('J2.13 R145>',.25); I('R145< D117.1 R151<',.25); I('R151> Q119.1 R147> R148>',.25); I('Q119.3 R153< R152<',.3); I('R153> U1.13',.25); I('R152> J1.1',.25); I('R146< J1.1',.2); I('R146> R145<',.2)
+I('Q107.3 R160<',.35); I('Q114.1 R138> R139<',.35)  # Q107 and Q114 are not on the serial line, their purpose is unknown
+I('J2.16 R150> D118.1',.3); I('R150< U1.14',.3)   # measured 100 ohm from J2.16 to MCU 14; which resistor is a guess
+# receive: shaped like the VW-NC03, with the emitter on the input, so it does not invert and works from a 3.3 V radio. R152 (22k) has no known place.
+P('R148< R153<',.5)                             # track followed by eye, hidden for a moment by the ring of the hole
+I('J2.13 R145>',.6); I('R145< Q119.2',.6); I('Q119.2 D117.1 R146<',.2); I('R146> R147> R151< R148>',.2); I('R151> Q119.1',.25); I('Q119.3 R153>',.25)
 # --- analogue inputs
-I('J2.15 R149>',.2); I('R149< R171^',.2); I('R171_ C114^ U1.34',.2); I('J2.19 R150>',.2); I('R150< R172^',.2); I('R172_ C115^ U1.35',.2)
-I('J2.9 R162>',.2); I('R162< C108< U1.36',.2); I('J2.11 R163>',.2); I('R163< U1.32',.2)
-I('J2.20 R168_',.2); I('R168^ Q121.1 R167^',.3); P('U1.33 R169^',.45); I('R169_ Q121.3 R166> R170<',.2); I('R166< J1.1',.2); I('R170> C111>',.35)
-# --- buzzer
-I('U1.5 R137>',.15); I('R137< Q113.1 R136>',.3); I('Q113.3 R135<',.25); I('R135> Q120.1',.2); I('Q120.2 D1.1',.2); I('Q120.3 R165>',.35); I('R165< BZ1.1',.3)
-I('U1.10 R164<',.15); I('R164> J2.14',.15); I('J2.17 R940^',.15); I('R940_ J2.18',.15)
+I('J2.15 R149>',.2); I('R149< R171^',.2); I('R171_ C114^ U1.34',.2); I('J2.19 R940^',.2); I('R940_ R172^',.2); I('R172_ C115^ U1.35',.2)
+I('U1.36 C108<',.2)  # J2.9: measured above. J2.11: no connection found
+I('R168^ Q121.1 R167^',.3); P('U1.33 R169^',.45); I('R169_ Q121.3 R166> R170<',.2); I('R166< J1.1',.2); I('R170> C111>',.35)
+# --- J2.7 output: Q113 drives Q120, whose collector reaches the connector through R165. The buzzer driver is unknown
+I('U1.5 R137>',.15); I('R137< Q113.1 R136>',.3); I('Q113.3 R135<',.25); I('R135> Q120.1',.2); I('Q120.2 D1.1',.2)
 # --- audio: bias at half of 8 V, three differential stages, multiplexer
-P('U2.9 R173_',.8); I('J1.1 R173^',.2); I('R174_ U5.3',.15); B='U5.1 '; I(B+'U5.2 R121< R198_ R179> R123^ R124_ R176^ R177^ R143^ R144^',.2)
+P('U2.9 R173_',.8); I('J1.1 R173^',.2); B='U5.1 '; I(B+'U5.2 R121< R198_ R179> R123^ R124_ R176^ R177^ R143^ R144^',.2)
 def diff(op,out,neg,pos_,rf,rin,rip,rb,cn,cp,jn,jp,r):
     I(f'{op}.{out} {rf[0]}',.3); I(f'{op}.{neg} {rf[1]} {rin[1]}',.4); I(f'{op}.{pos_} {rip[1]} {rb}',.4)
     I(f'{rin[0]} {cn[1]}',.4); I(f'{rip[0]} {cp[1]}',.4); I(f'{cn[0]} {r[0][1]} {r[2][0]}',.25); I(f'{cp[0]} {r[1][1]} {r[3][0]}',.25)
@@ -106,7 +112,7 @@ nm.update({('U1',k):v for k,v in {'10':'LDO_CAP','11':'VDD','12':'VSS','13':'UAR
 for q in d['pins']:
     if (q['ref'],q['pin']) in nm: q['name']=nm[q['ref'],q['pin']]
 NET={'J2.1':'GND','J2.2':'12V_IN','D1.1':'12V','J1.1':'5V','U7.3':'8V','U5.1':'VBIAS','J2.3':'CANH','J2.4':'CANL','U3.4':'CAN_RX','U3.1':'CAN_TX','U3.8':'CAN_STB',
- 'J1.2':'SWDIO','J1.4':'SWCLK','J1.5':'nRESET','U1.10':'LDO_CAP','J2.8':'REV_OUT','J2.5':'ILL_OUT','J2.6':'ACC_OUT','U7.1':'12V_SW','U2.9':'MUX_S1','U2.10':'MUX_S0'}
+ 'J1.2':'SWDIO','J1.4':'SWCLK','J1.5':'nRESET','U1.10':'LDO_CAP','J2.8':'REV_OUT','J2.10':'ILL_OUT','J2.6':'ACC_OUT','U7.1':'12V_SW','U2.9':'MUX_S1','U2.10':'MUX_S0'}
 for q in d['pins']: q['net']=NET.get(q['ref']+'.'+q['pin'])
 V={'101':'100','102':'1k','103':'10k','104':'100k','202':'2k','223':'22k','224':'220k','332':'3k3','472':'4k7','473':'47k','680':'68','5R1':'5R1','0':'0'}
 old={frozenset((c['a'],c['b'])):c for c in d['connections'] if 'evidence' in c}

@@ -508,7 +508,7 @@
     12.3
    ],
    "fitted": true,
-   "rotation": 90
+   "rotation": 270
   },
   {
    "ref": "R1",
@@ -3346,7 +3346,7 @@
    "ref": "J2",
    "pin": "5",
    "name": "",
-   "net": "ILL_OUT",
+   "net": null,
    "position_mm": [
     24.7,
     7.4
@@ -3514,7 +3514,7 @@
    "ref": "J2",
    "pin": "10",
    "name": "",
-   "net": null,
+   "net": "ILL_OUT",
    "position_mm": [
     20.7,
     5.4
@@ -3657,7 +3657,7 @@
    "net": null,
    "position_mm": [
     22.2,
-    14.64
+    9.96
    ],
    "size_mm": [
     1.7,
@@ -3671,7 +3671,7 @@
    "net": null,
    "position_mm": [
     22.2,
-    9.96
+    14.64
    ],
    "size_mm": [
     1.7,
@@ -8975,6 +8975,90 @@
    "status": "confirmed"
   },
   {
+   "a": "Q119.3",
+   "b": "U1.13",
+   "source": "continuity",
+   "status": "confirmed"
+  },
+  {
+   "a": "J2.9",
+   "b": "R164.2",
+   "source": "continuity",
+   "status": "confirmed"
+  },
+  {
+   "a": "R164.1",
+   "b": "R162.2",
+   "source": "continuity",
+   "status": "confirmed"
+  },
+  {
+   "a": "R164.1",
+   "b": "R163.2",
+   "source": "continuity",
+   "status": "confirmed"
+  },
+  {
+   "a": "R163.1",
+   "b": "U1.36",
+   "source": "continuity",
+   "status": "confirmed"
+  },
+  {
+   "a": "J2.6",
+   "b": "Q105.3",
+   "source": "continuity",
+   "status": "confirmed"
+  },
+  {
+   "a": "J2.8",
+   "b": "Q101.3",
+   "source": "continuity",
+   "status": "confirmed"
+  },
+  {
+   "a": "J2.10",
+   "b": "Q103.3",
+   "source": "continuity",
+   "status": "confirmed"
+  },
+  {
+   "a": "Q108.3",
+   "b": "D3.2",
+   "source": "continuity",
+   "status": "confirmed"
+  },
+  {
+   "a": "D3.1",
+   "b": "R159.2",
+   "source": "continuity",
+   "status": "confirmed"
+  },
+  {
+   "a": "R159.1",
+   "b": "R158.1",
+   "source": "continuity",
+   "status": "confirmed"
+  },
+  {
+   "a": "J2.1",
+   "b": "R158.2",
+   "source": "continuity",
+   "status": "confirmed"
+  },
+  {
+   "a": "J2.7",
+   "b": "R165.2",
+   "source": "continuity",
+   "status": "confirmed"
+  },
+  {
+   "a": "R165.1",
+   "b": "Q120.3",
+   "source": "continuity",
+   "status": "confirmed"
+  },
+  {
    "a": "U1.10",
    "b": "C109.2",
    "source": "photo",
@@ -9093,11 +9177,10 @@
    "status": "confirmed"
   },
   {
-   "a": "BZ1.1",
-   "b": "R165.1",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.15
+   "a": "U1.11",
+   "b": "R162.1",
+   "source": "continuity",
+   "status": "confirmed"
   },
   {
    "a": "C104.1",
@@ -9126,6 +9209,13 @@
    "source": "photo",
    "status": "hypothesis",
    "confidence": 0.55
+  },
+  {
+   "a": "C108.1",
+   "b": "R163.1",
+   "source": "photo",
+   "status": "hypothesis",
+   "confidence": 0.25
   },
   {
    "a": "C111.2",
@@ -9262,17 +9352,17 @@
   },
   {
    "a": "D118.1",
+   "b": "R150.2",
+   "source": "photo",
+   "status": "hypothesis",
+   "confidence": 0.3
+  },
+  {
+   "a": "R150.2",
    "b": "J2.16",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.25
-  },
-  {
-   "a": "J2.16",
-   "b": "R158.1",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.25
+   "confidence": 0.3
   },
   {
    "a": "D1.2",
@@ -9296,92 +9386,8 @@
    "confidence": 0.55
   },
   {
-   "a": "J2.10",
-   "b": "R132.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.2
-  },
-  {
-   "a": "D3.1",
-   "b": "Q108.3",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.2
-  },
-  {
-   "a": "D3.1",
-   "b": "J2.12",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.2
-  },
-  {
-   "a": "J2.14",
-   "b": "R164.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.15
-  },
-  {
-   "a": "J2.18",
-   "b": "R149.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.15
-  },
-  {
    "a": "J2.5",
    "b": "R155.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.4
-  },
-  {
-   "a": "C103.2",
-   "b": "Q105.3",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.5
-  },
-  {
-   "a": "Q105.3",
-   "b": "R157.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.5
-  },
-  {
-   "a": "R157.2",
-   "b": "J2.6",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.5
-  },
-  {
-   "a": "J2.7",
-   "b": "R131.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.25
-  },
-  {
-   "a": "C101.2",
-   "b": "Q101.3",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.5
-  },
-  {
-   "a": "Q101.3",
-   "b": "R154.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.5
-  },
-  {
-   "a": "R154.2",
-   "b": "J2.8",
    "source": "photo",
    "status": "hypothesis",
    "confidence": 0.5
@@ -9468,7 +9474,7 @@
    "b": "Q121.2",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.25
+   "confidence": 0.15
   },
   {
    "a": "C116.1",
@@ -9521,17 +9527,17 @@
   },
   {
    "a": "Q114.2",
-   "b": "R139.1",
+   "b": "R138.2",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.15
+   "confidence": 0.2
   },
   {
-   "a": "R139.1",
+   "a": "R138.2",
    "b": "Q113.2",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.15
+   "confidence": 0.2
   },
   {
    "a": "Q113.2",
@@ -9682,17 +9688,17 @@
   },
   {
    "a": "R160.2",
-   "b": "D3.2",
+   "b": "R158.2",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.25
+   "confidence": 0.15
   },
   {
    "a": "R160.2",
    "b": "R157.1",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.25
+   "confidence": 0.15
   },
   {
    "a": "R157.1",
@@ -9710,38 +9716,24 @@
   },
   {
    "a": "R154.1",
-   "b": "Q119.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.35
-  },
-  {
-   "a": "Q119.2",
-   "b": "R148.1",
+   "b": "D118.2",
    "source": "photo",
    "status": "hypothesis",
    "confidence": 0.25
   },
   {
-   "a": "R148.1",
-   "b": "R147.1",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.25
-  },
-  {
-   "a": "R147.1",
+   "a": "D118.2",
    "b": "D117.2",
    "source": "photo",
    "status": "hypothesis",
    "confidence": 0.25
   },
   {
-   "a": "Q119.2",
-   "b": "D118.2",
+   "a": "D117.2",
+   "b": "R147.1",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.25
+   "confidence": 0.2
   },
   {
    "a": "C1.2",
@@ -9773,31 +9765,45 @@
   },
   {
    "a": "C201.2",
-   "b": "R174.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.25
-  },
-  {
-   "a": "D3.2",
-   "b": "J2.1",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.25
-  },
-  {
-   "a": "J2.1",
-   "b": "C104.2",
+   "b": "R174.1",
    "source": "photo",
    "status": "hypothesis",
    "confidence": 0.55
   },
   {
-   "a": "Q113.2",
+   "a": "R174.1",
+   "b": "C119.1",
+   "source": "photo",
+   "status": "hypothesis",
+   "confidence": 0.55
+  },
+  {
+   "a": "C119.1",
+   "b": "U2.6",
+   "source": "photo",
+   "status": "hypothesis",
+   "confidence": 0.3
+  },
+  {
+   "a": "U2.6",
+   "b": "U2.7",
+   "source": "photo",
+   "status": "hypothesis",
+   "confidence": 0.25
+  },
+  {
+   "a": "U2.7",
+   "b": "U2.8",
+   "source": "photo",
+   "status": "hypothesis",
+   "confidence": 0.25
+  },
+  {
+   "a": "C119.1",
    "b": "C120.1",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.35
+   "confidence": 0.55
   },
   {
    "a": "C120.1",
@@ -9842,32 +9848,11 @@
    "confidence": 0.6
   },
   {
-   "a": "C120.1",
-   "b": "C119.1",
+   "a": "J2.1",
+   "b": "C104.2",
    "source": "photo",
    "status": "hypothesis",
    "confidence": 0.55
-  },
-  {
-   "a": "C119.1",
-   "b": "U2.6",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.3
-  },
-  {
-   "a": "U2.6",
-   "b": "U2.7",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.25
-  },
-  {
-   "a": "U2.7",
-   "b": "U2.8",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.25
   },
   {
    "a": "J2.1",
@@ -9910,6 +9895,13 @@
    "source": "photo",
    "status": "hypothesis",
    "confidence": 0.15
+  },
+  {
+   "a": "Q119.1",
+   "b": "R151.2",
+   "source": "photo",
+   "status": "hypothesis",
+   "confidence": 0.25
   },
   {
    "a": "Q120.1",
@@ -10347,17 +10339,17 @@
   },
   {
    "a": "Q114.1",
-   "b": "R138.2",
+   "b": "R138.1",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.25
+   "confidence": 0.35
   },
   {
-   "a": "R138.2",
+   "a": "R138.1",
    "b": "R139.2",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.15
+   "confidence": 0.35
   },
   {
    "a": "Q116.1",
@@ -10455,77 +10447,84 @@
    "b": "R145.2",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.25
-  },
-  {
-   "a": "Q119.1",
-   "b": "R148.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.25
-  },
-  {
-   "a": "R148.2",
-   "b": "R147.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.25
-  },
-  {
-   "a": "Q119.1",
-   "b": "R151.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.15
-  },
-  {
-   "a": "J2.15",
-   "b": "R150.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.15
-  },
-  {
-   "a": "J2.19",
-   "b": "R940.1",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.15
+   "confidence": 0.6
   },
   {
    "a": "D117.1",
    "b": "R146.1",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.15
+   "confidence": 0.2
   },
   {
    "a": "R146.1",
    "b": "R145.1",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.15
+   "confidence": 0.2
   },
   {
-   "a": "R146.1",
+   "a": "D117.1",
+   "b": "Q119.2",
+   "source": "photo",
+   "status": "hypothesis",
+   "confidence": 0.2
+  },
+  {
+   "a": "R146.2",
    "b": "R151.1",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.15
+   "confidence": 0.2
   },
   {
-   "a": "Q119.3",
-   "b": "R152.1",
+   "a": "R151.1",
+   "b": "R147.2",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.15
+   "confidence": 0.2
   },
   {
-   "a": "R152.1",
+   "a": "R147.2",
+   "b": "R148.2",
+   "source": "photo",
+   "status": "hypothesis",
+   "confidence": 0.2
+  },
+  {
+   "a": "J2.15",
+   "b": "R149.2",
+   "source": "photo",
+   "status": "hypothesis",
+   "confidence": 0.2
+  },
+  {
+   "a": "R148.1",
    "b": "R153.1",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.15
+   "confidence": 0.5
+  },
+  {
+   "a": "Q119.3",
+   "b": "R153.2",
+   "source": "photo",
+   "status": "hypothesis",
+   "confidence": 0.25
+  },
+  {
+   "a": "C101.2",
+   "b": "Q101.3",
+   "source": "photo",
+   "status": "hypothesis",
+   "confidence": 0.5
+  },
+  {
+   "a": "Q101.3",
+   "b": "R154.2",
+   "source": "photo",
+   "status": "hypothesis",
+   "confidence": 0.5
   },
   {
    "a": "C102.2",
@@ -10542,29 +10541,22 @@
    "confidence": 0.5
   },
   {
-   "a": "R156.2",
-   "b": "R155.1",
+   "a": "C103.2",
+   "b": "Q105.3",
    "source": "photo",
    "status": "hypothesis",
    "confidence": 0.5
   },
   {
-   "a": "R158.2",
-   "b": "R159.2",
+   "a": "Q105.3",
+   "b": "R157.2",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.15
+   "confidence": 0.5
   },
   {
    "a": "Q107.3",
    "b": "R160.1",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.25
-  },
-  {
-   "a": "R160.1",
-   "b": "R159.1",
    "source": "photo",
    "status": "hypothesis",
    "confidence": 0.15
@@ -10577,53 +10569,18 @@
    "confidence": 0.35
   },
   {
-   "a": "J2.9",
-   "b": "R163.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.15
-  },
-  {
-   "a": "J2.11",
-   "b": "R162.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.15
-  },
-  {
-   "a": "C109.2",
-   "b": "R164.1",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.15
-  },
-  {
-   "a": "Q120.3",
-   "b": "R165.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.15
-  },
-  {
    "a": "Q121.1",
    "b": "R167.1",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.25
+   "confidence": 0.15
   },
   {
    "a": "R167.1",
-   "b": "R168.1",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.25
-  },
-  {
-   "a": "J2.20",
    "b": "R168.2",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.2
+   "confidence": 0.15
   },
   {
    "a": "R169.2",
@@ -10654,22 +10611,22 @@
    "confidence": 0.25
   },
   {
-   "a": "R150.1",
+   "a": "R149.1",
    "b": "R171.2",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.15
+   "confidence": 0.2
   },
   {
    "a": "R172.2",
    "b": "R940.2",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.15
+   "confidence": 0.2
   },
   {
    "a": "C107.1",
-   "b": "U3.3",
+   "b": "R162.1",
    "source": "photo",
    "status": "hypothesis",
    "confidence": 0.6
@@ -10705,34 +10662,6 @@
   {
    "a": "U3.3",
    "b": "R161.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.55
-  },
-  {
-   "a": "C107.1",
-   "b": "U6.3",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.45
-  },
-  {
-   "a": "U6.3",
-   "b": "C110.2",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.45
-  },
-  {
-   "a": "C110.2",
-   "b": "C201.1",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.55
-  },
-  {
-   "a": "C201.1",
-   "b": "R173.2",
    "source": "photo",
    "status": "hypothesis",
    "confidence": 0.55
@@ -10780,18 +10709,32 @@
    "confidence": 0.45
   },
   {
-   "a": "Q107.2",
-   "b": "R152.2",
+   "a": "C107.1",
+   "b": "U6.3",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.15
+   "confidence": 0.45
   },
   {
-   "a": "R152.2",
-   "b": "R146.2",
+   "a": "U6.3",
+   "b": "C110.2",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.15
+   "confidence": 0.45
+  },
+  {
+   "a": "C110.2",
+   "b": "C201.1",
+   "source": "photo",
+   "status": "hypothesis",
+   "confidence": 0.55
+  },
+  {
+   "a": "C201.1",
+   "b": "R173.2",
+   "source": "photo",
+   "status": "hypothesis",
+   "confidence": 0.55
   },
   {
    "a": "C120.2",
@@ -11095,11 +11038,11 @@
    "confidence": 0.55
   },
   {
-   "a": "J2.17",
-   "b": "R149.1",
+   "a": "J2.19",
+   "b": "R940.1",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.15
+   "confidence": 0.2
   },
   {
    "a": "R133.2",
@@ -11109,18 +11052,11 @@
    "confidence": 0.15
   },
   {
-   "a": "R153.2",
-   "b": "U1.13",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.25
-  },
-  {
-   "a": "R138.1",
+   "a": "R150.1",
    "b": "U1.14",
    "source": "photo",
    "status": "hypothesis",
-   "confidence": 0.25
+   "confidence": 0.3
   },
   {
    "a": "R103.2",
@@ -11137,13 +11073,6 @@
    "confidence": 0.15
   },
   {
-   "a": "R162.1",
-   "b": "U1.34",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.15
-  },
-  {
    "a": "C114.2",
    "b": "R171.1",
    "source": "photo",
@@ -11152,7 +11081,7 @@
   },
   {
    "a": "C114.2",
-   "b": "U1.35",
+   "b": "U1.34",
    "source": "photo",
    "status": "hypothesis",
    "confidence": 0.15
@@ -11166,24 +11095,10 @@
   },
   {
    "a": "C115.2",
-   "b": "U1.36",
+   "b": "U1.35",
    "source": "photo",
    "status": "hypothesis",
    "confidence": 0.15
-  },
-  {
-   "a": "C108.1",
-   "b": "R163.1",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.15
-  },
-  {
-   "a": "C108.1",
-   "b": "U1.32",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.25
   },
   {
    "a": "R126.2",
@@ -11247,13 +11162,6 @@
    "source": "photo",
    "status": "hypothesis",
    "confidence": 0.1
-  },
-  {
-   "a": "R174.1",
-   "b": "U5.3",
-   "source": "photo",
-   "status": "hypothesis",
-   "confidence": 0.15
   }
  ],
  "notes": []

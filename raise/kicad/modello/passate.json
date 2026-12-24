@@ -5,24 +5,33 @@
    "name": "start, fitted parts only",
    "locked_parts": 0,
    "locked_mcu_pins": 0,
-   "open_choices": 155,
-   "bits": 560,
+   "open_choices": 154,
+   "bits": 556,
    "parts": []
   },
   {
    "pass": 1,
    "name": "multimeter and followed tracks",
-   "locked_parts": 6,
-   "locked_mcu_pins": 0,
-   "open_choices": 149,
-   "bits": 529,
+   "locked_parts": 12,
+   "locked_mcu_pins": 3,
+   "open_choices": 139,
+   "bits": 493,
    "parts": [
     "C109",
     "C113",
     "R115",
+    "R158",
+    "R159",
+    "R162",
+    "R163",
+    "R164",
+    "R165",
     "R173",
     "R182",
-    "R4"
+    "R4",
+    "radio RX",
+    "radio TX",
+    "ADC J2.9"
    ]
   },
   {
@@ -30,8 +39,8 @@
    "name": "vital MCU pins: LDO, reset, 5 V, ground",
    "locked_parts": 5,
    "locked_mcu_pins": 0,
-   "open_choices": 144,
-   "bits": 504,
+   "open_choices": 134,
+   "bits": 467,
    "parts": [
     "C107",
     "C110",
@@ -43,10 +52,10 @@
   {
    "pass": 3,
    "name": "supplies, CAN bus and multiplexer",
-   "locked_parts": 13,
+   "locked_parts": 14,
    "locked_mcu_pins": 2,
-   "open_choices": 129,
-   "bits": 445,
+   "open_choices": 118,
+   "bits": 405,
    "parts": [
     "C104",
     "C105",
@@ -57,6 +66,7 @@
     "R1",
     "R161",
     "R169",
+    "R174",
     "R183",
     "R2",
     "R3",
@@ -68,10 +78,10 @@
   {
    "pass": 4,
    "name": "identical REV, ILL, ACC stages and reference board",
-   "locked_parts": 19,
-   "locked_mcu_pins": 6,
-   "open_choices": 104,
-   "bits": 336,
+   "locked_parts": 34,
+   "locked_mcu_pins": 4,
+   "open_choices": 80,
+   "bits": 249,
    "parts": [
     "C101",
     "C102",
@@ -88,29 +98,40 @@
     "R110",
     "R111",
     "R112",
+    "R138",
+    "R139",
+    "R145",
+    "R146",
+    "R147",
+    "R148",
+    "R149",
+    "R150",
+    "R151",
+    "R152",
+    "R153",
     "R154",
     "R155",
     "R156",
     "R157",
+    "R168",
+    "R171",
+    "R172",
+    "R940",
     "REV",
     "ILL",
     "ACC",
-    "PARK",
-    "radio RX",
-    "radio TX"
+    "Q111 stage"
    ]
   },
   {
    "pass": 5,
    "name": "analogue inputs: ADC pins only",
    "locked_parts": 0,
-   "locked_mcu_pins": 5,
-   "open_choices": 99,
-   "bits": 313,
+   "locked_mcu_pins": 3,
+   "open_choices": 77,
+   "bits": 236,
    "parts": [
-    "ADC J2.9",
-    "ADC J2.20",
-    "ADC J2.11",
+    "ADC Q121",
     "ADC J2.15",
     "ADC J2.19"
    ]
@@ -120,10 +141,10 @@
    "name": "brute force, margin of at least 6 mm",
    "locked_parts": 0,
    "locked_mcu_pins": 1,
-   "open_choices": 98,
-   "bits": 308,
+   "open_choices": 76,
+   "bits": 231,
    "parts": [
-    "buzzer"
+    "output J2.7"
    ]
   },
   {
@@ -131,8 +152,8 @@
    "name": "brute force, margin of at least 3 mm",
    "locked_parts": 2,
    "locked_mcu_pins": 0,
-   "open_choices": 96,
-   "bits": 300,
+   "open_choices": 74,
+   "bits": 223,
    "parts": [
     "C126",
     "R120"
@@ -141,10 +162,10 @@
   {
    "pass": 8,
    "name": "brute force, margin of at least 1 mm",
-   "locked_parts": 44,
+   "locked_parts": 34,
    "locked_mcu_pins": 1,
-   "open_choices": 51,
-   "bits": 133,
+   "open_choices": 39,
+   "bits": 98,
    "parts": [
     "C108",
     "C127",
@@ -163,21 +184,11 @@
     "R132",
     "R134",
     "R135",
-    "R138",
     "R141",
     "R142",
     "R143",
-    "R145",
-    "R147",
-    "R148",
-    "R153",
-    "R158",
-    "R160",
     "R166",
-    "R167",
-    "R168",
     "R170",
-    "R174",
     "R178",
     "R179",
     "R190",
@@ -196,7 +207,7 @@
   {
    "pass": 9,
    "name": "final choice (guessed)",
-   "locked_parts": 49,
+   "locked_parts": 37,
    "locked_mcu_pins": 2,
    "open_choices": 0,
    "bits": 0,
@@ -220,21 +231,10 @@
     "R133",
     "R136",
     "R137",
-    "R139",
     "R140",
     "R144",
-    "R146",
-    "R149",
-    "R150",
-    "R151",
-    "R152",
-    "R159",
-    "R162",
-    "R163",
-    "R164",
-    "R165",
-    "R171",
-    "R172",
+    "R160",
+    "R167",
     "R176",
     "R177",
     "R180",
@@ -249,13 +249,30 @@
     "R193",
     "R198",
     "R200",
-    "R940",
-    "fourth stage J2.12",
-    "output J2.10"
+    "Q108 chain",
+    "Q112 stage"
    ]
   }
  ],
  "mcu": {
+  "radio RX": {
+   "pin": 13,
+   "pass": 1,
+   "margin_mm": null,
+   "alternative": null
+  },
+  "radio TX": {
+   "pin": 14,
+   "pass": 1,
+   "margin_mm": null,
+   "alternative": null
+  },
+  "ADC J2.9": {
+   "pin": 36,
+   "pass": 1,
+   "margin_mm": null,
+   "alternative": null
+  },
   "MUX S0": {
    "pin": 2,
    "pass": 3,
@@ -286,55 +303,31 @@
    "margin_mm": null,
    "alternative": null
   },
-  "PARK": {
+  "Q111 stage": {
    "pin": 28,
    "pass": 4,
    "margin_mm": null,
    "alternative": null
   },
-  "radio RX": {
-   "pin": 13,
-   "pass": 4,
-   "margin_mm": null,
-   "alternative": null
-  },
-  "radio TX": {
-   "pin": 14,
-   "pass": 4,
-   "margin_mm": null,
-   "alternative": null
-  },
-  "ADC J2.9": {
-   "pin": 32,
-   "pass": 5,
-   "margin_mm": 0.4,
-   "alternative": 34
-  },
-  "ADC J2.20": {
+  "ADC Q121": {
    "pin": 33,
    "pass": 5,
-   "margin_mm": 5.5,
+   "margin_mm": 11.5,
    "alternative": 35
-  },
-  "ADC J2.11": {
-   "pin": 34,
-   "pass": 5,
-   "margin_mm": 0.4,
-   "alternative": 32
   },
   "ADC J2.15": {
-   "pin": 35,
+   "pin": 34,
    "pass": 5,
-   "margin_mm": 0.2,
-   "alternative": 36
-  },
-  "ADC J2.19": {
-   "pin": 36,
-   "pass": 5,
-   "margin_mm": 0.2,
+   "margin_mm": 0.0,
    "alternative": 35
   },
-  "buzzer": {
+  "ADC J2.19": {
+   "pin": 35,
+   "pass": 5,
+   "margin_mm": 0.0,
+   "alternative": 34
+  },
+  "output J2.7": {
    "pin": 9,
    "pass": 6,
    "margin_mm": 14.8,
@@ -346,13 +339,13 @@
    "margin_mm": 1.1,
    "alternative": 45
   },
-  "fourth stage J2.12": {
+  "Q108 chain": {
    "pin": 16,
    "pass": 9,
    "margin_mm": 0.0,
    "alternative": 15
   },
-  "output J2.10": {
+  "Q112 stage": {
    "pin": 25,
    "pass": 9,
    "margin_mm": 0.3,
@@ -360,16 +353,6 @@
   }
  },
  "swaps": [
-  [
-   "R150",
-   "R940",
-   8.8
-  ],
-  [
-   "R153",
-   "R163",
-   8.7
-  ],
   [
    "R192",
    "R193",
@@ -386,37 +369,22 @@
    4.0
   ],
   [
-   "R202",
    "R200",
+   "R202",
    4.2
   ],
   [
-   "R138",
-   "R139",
-   3.0
-  ],
-  [
-   "R131",
-   "reverse",
-   2.2
-  ],
-  [
-   "R143",
    "R144",
+   "R143",
    2.2
   ],
   [
-   "R192",
    "R191",
+   "R192",
    2.1
   ],
   [
    "R137",
-   "reverse",
-   1.7
-  ],
-  [
-   "R158",
    "reverse",
    1.7
   ],
@@ -427,6 +395,11 @@
   ],
   [
    "R129",
+   "reverse",
+   1.4
+  ],
+  [
+   "R131",
    "reverse",
    1.4
   ],
@@ -451,23 +424,8 @@
    0.9
   ],
   [
-   "R168",
-   "reverse",
-   0.9
-  ],
-  [
-   "R167",
-   "reverse",
-   1.6
-  ],
-  [
-   "R146",
-   "reverse",
-   0.8
-  ],
-  [
-   "R193",
    "R194",
+   "R193",
    0.8
   ],
   [
@@ -476,18 +434,13 @@
    0.7
   ],
   [
-   "R149",
-   "R150",
-   0.6
-  ],
-  [
    "R118",
    "reverse",
    0.5
   ],
   [
-   "R195",
    "R194",
+   "R195",
    0.5
   ],
   [
@@ -496,8 +449,8 @@
    0.9
   ],
   [
-   "R180",
    "R181",
+   "R180",
    0.5
   ],
   [
@@ -506,9 +459,9 @@
    0.3
   ],
   [
-   "R153",
-   "R163",
-   5.3
+   "R167",
+   "reverse",
+   0.1
   ],
   [
    "C115",
@@ -521,11 +474,6 @@
    0.3
   ],
   [
-   "R162",
-   "R163",
-   0.2
-  ],
-  [
    "R140",
    "reverse",
    0.6
@@ -533,49 +481,49 @@
  ],
  "parts": {
   "R145": {
-   "pass": 8,
-   "margin_mm": 1.1,
-   "alternative": "R150"
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R146": {
-   "pass": 9,
-   "margin_mm": 0.8,
-   "alternative": "reverse"
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R147": {
-   "pass": 8,
-   "margin_mm": 1.1,
-   "alternative": "reverse"
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R148": {
-   "pass": 8,
-   "margin_mm": 1.0,
-   "alternative": "reverse"
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R149": {
-   "pass": 9,
-   "margin_mm": 0.1,
-   "alternative": "reverse"
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R150": {
-   "pass": 9,
-   "margin_mm": 0.6,
-   "alternative": "R149"
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R151": {
-   "pass": 9,
-   "margin_mm": 0.6,
-   "alternative": "reverse"
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R152": {
-   "pass": 9,
-   "margin_mm": 1.0,
-   "alternative": "reverse"
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R153": {
-   "pass": 8,
-   "margin_mm": 1.5,
-   "alternative": "reverse"
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R154": {
    "pass": 4,
@@ -643,23 +591,23 @@
    "alternative": null
   },
   "R158": {
-   "pass": 8,
-   "margin_mm": 1.7,
-   "alternative": "reverse"
+   "pass": 1,
+   "margin_mm": null,
+   "alternative": null
   },
   "R159": {
-   "pass": 9,
-   "margin_mm": 0.9,
-   "alternative": "reverse"
+   "pass": 1,
+   "margin_mm": null,
+   "alternative": null
   },
   "R160": {
-   "pass": 8,
-   "margin_mm": 1.2,
+   "pass": 9,
+   "margin_mm": 0.2,
    "alternative": "reverse"
   },
   "R113": {
    "pass": 8,
-   "margin_mm": 1.6,
+   "margin_mm": 1.8,
    "alternative": "reverse"
   },
   "R114": {
@@ -673,9 +621,9 @@
    "alternative": null
   },
   "R165": {
-   "pass": 9,
-   "margin_mm": 0.5,
-   "alternative": "reverse"
+   "pass": 1,
+   "margin_mm": null,
+   "alternative": null
   },
   "R1": {
    "pass": 3,
@@ -738,14 +686,14 @@
    "alternative": "reverse"
   },
   "R167": {
-   "pass": 8,
-   "margin_mm": 1.6,
+   "pass": 9,
+   "margin_mm": 0.1,
    "alternative": "reverse"
   },
   "R168": {
-   "pass": 8,
-   "margin_mm": 2.0,
-   "alternative": "R171"
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R169": {
    "pass": 3,
@@ -768,18 +716,18 @@
    "alternative": null
   },
   "R162": {
-   "pass": 9,
-   "margin_mm": 0.2,
-   "alternative": "R163"
+   "pass": 1,
+   "margin_mm": null,
+   "alternative": null
   },
   "R163": {
-   "pass": 9,
-   "margin_mm": 0.2,
-   "alternative": "R162"
+   "pass": 1,
+   "margin_mm": null,
+   "alternative": null
   },
   "C108": {
    "pass": 8,
-   "margin_mm": 1.2,
+   "margin_mm": 1.1,
    "alternative": "reverse"
   },
   "C109": {
@@ -788,9 +736,9 @@
    "alternative": null
   },
   "R164": {
-   "pass": 9,
-   "margin_mm": 0.2,
-   "alternative": "reverse"
+   "pass": 1,
+   "margin_mm": null,
+   "alternative": null
   },
   "C110": {
    "pass": 2,
@@ -818,9 +766,9 @@
    "alternative": null
   },
   "R174": {
-   "pass": 8,
-   "margin_mm": 1.1,
-   "alternative": "reverse"
+   "pass": 3,
+   "margin_mm": null,
+   "alternative": null
   },
   "R3": {
    "pass": 3,
@@ -858,9 +806,9 @@
    "alternative": "reverse"
   },
   "R171": {
-   "pass": 9,
-   "margin_mm": 0.7,
-   "alternative": "reverse"
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "C114": {
    "pass": 9,
@@ -868,9 +816,9 @@
    "alternative": "reverse"
   },
   "R172": {
-   "pass": 9,
-   "margin_mm": 0.9,
-   "alternative": "reverse"
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "C115": {
    "pass": 9,
@@ -1144,12 +1092,12 @@
   },
   "R131": {
    "pass": 8,
-   "margin_mm": 2.2,
+   "margin_mm": 1.4,
    "alternative": "reverse"
   },
   "R132": {
    "pass": 8,
-   "margin_mm": 2.7,
+   "margin_mm": 1.5,
    "alternative": "reverse"
   },
   "R133": {
@@ -1163,9 +1111,9 @@
    "alternative": "reverse"
   },
   "R940": {
-   "pass": 9,
-   "margin_mm": 0.6,
-   "alternative": "R150"
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R135": {
    "pass": 8,
@@ -1183,14 +1131,14 @@
    "alternative": "reverse"
   },
   "R138": {
-   "pass": 8,
-   "margin_mm": 1.3,
-   "alternative": "reverse"
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R139": {
-   "pass": 9,
-   "margin_mm": 0.7,
-   "alternative": "reverse"
+   "pass": 4,
+   "margin_mm": null,
+   "alternative": null
   },
   "R143": {
    "pass": 8,

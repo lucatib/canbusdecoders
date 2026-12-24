@@ -20,16 +20,16 @@ Per i contatti presenti nella vecchia netlist, numerazione del connettore presa 
 | CAN standby | MCU 21 (PC3) | misurato, uguale |
 | SWDIO, SWCLK | MCU 29, 30; fori 2, 4 nel `.sch` (invertiti in `.net`, `sch.jpg` e PDF) | misurati, uguali al `.sch` |
 | nRESET | MCU 46, foro 5 | misurato, uguale |
-| RXD dalla radio | MCU 13 (PB0), connettore 13 | da misurare |
-| TXD verso la radio | MCU 14 (PB1), connettore 16, con 100 Ohm in serie | da misurare |
-| ACC | MCU 7 (PA8), connettore 6 | da misurare |
-| ILL | MCU 6 (PA9), connettore 5 | da misurare (sulla RZ-FD69 ILL e' il 10) |
-| Parking | MCU 28 (PA12), connettore 7 | da misurare |
-| Retromarcia | MCU 27 (PA13), connettore 8 | da misurare |
+| RXD dalla radio | MCU 13 (PB0), connettore 13 | misurato, uguale |
+| TXD verso la radio | MCU 14 (PB1), connettore 16, con 100 Ohm in serie | misurato, uguale |
+| ACC | MCU 7 (PA8), connettore 6 | connettore 6 misurato fino a Q105, MCU da misurare |
+| ILL | MCU 6 (PA9), connettore 5 | connettore 10 su Q103 (come ILL della RZ-FD69), connettore 5 sul ponticello R155, separato dal 10 (misurato): da trovare chi lo pilota; MCU da misurare |
+| Parking | MCU 28 (PA12), connettore 7 | connettore 7 misurato fino a Q120 attraverso R165, MCU da misurare |
+| Retromarcia | MCU 27 (PA13), connettore 8 | connettore 8 misurato fino a Q101, MCU da misurare |
 
-Uscite 12 V della VW-NC03: GPIO -> 10k -> NPN -> 10k -> gate di un P-MOSFET (1 = G, 2 = S a 12 V, 3 = D uscita). 22k tra gate e 12 V, 100 nF tra gate e uscita, 47k tra uscita e massa. Copiati, con RX e TX, nel foglio `uscite_seriale.kicad_sch` del nostro progetto come ipotesi.
+Uscite 12 V della VW-NC03: GPIO -> 10k -> NPN -> 10k -> gate di un P-MOSFET (1 = G, 2 = S a 12 V, 3 = D uscita). 22k tra gate e 12 V, 100 nF tra gate e uscita, 47k tra uscita e massa. Nello schema della RZ-FD10 gli stadi REV, ILL e ACC seguono questo disegno come ipotesi.
 
-Seriale: TXD ha 100 Ohm in serie e RXD passa da uno stadio a transistor. Un tester in continuita' puo' quindi non suonare. Misurare in Ohm tra pin 16 e MCU 14: attesi circa 100 Ohm se il circuito e' lo stesso.
+Seriale: TXD ha 100 Ohm in serie e RXD passa da uno stadio a transistor con l'emettitore sull'ingresso, che non inverte: il simbolo e' un NPN, ma con quei collegamenti funziona solo un PNP. Lo stadio Q119 della RZ-FD10 e' ricostruito allo stesso modo.
 
 La VW-NC03 non ha operazionali, multiplexer ne' 78M08: per quella parte audio non c'e' ancora uno schema di riferimento.
 
@@ -53,12 +53,10 @@ Tabelle di cablaggio consultate sul web. Sono trascrizioni commerciali, senza ve
 | [MZD58](https://manuals.plus/ae/1005010069534774) | 20 | ILL | NC | PARK | REV | alimentazione camera | 13 / 14 |
 | [FIAT54](https://manuals.plus/ae/1005011770849670) | 16 | ILL | ACC | PARK | REV | NC | 13 / 16 |
 
-Il modello FIAT ha un connettore diverso. OP61 e HD51 differiscono anche sulle linee CAN. Il confronto sostiene J2.5 per ILL ma resta l'alternativa J2.10 della [FD69](https://manuals.plus/ae/1005010415809657). Le due reti devono restare separate. La ricorrenza di PARK e REV non conferma la polarità sulla FD10.
+Il modello FIAT ha un connettore diverso. OP61 e HD51 differiscono anche sulle linee CAN. Queste tabelle mettono ILL su J2.5, ma sulla FD10 lo stadio di Q103 esce su J2.10 (misurato), come sulla [FD69](https://manuals.plus/ae/1005010415809657). Le due reti devono restare separate. La ricorrenza di PARK e REV non conferma la polarità sulla FD10.
 
 ### Correzione della provenienza e stadio PARK
 
 Il file vw_nc03.net lascia isolati U2.27, U2.28 e J1.7. Per i GPIO di retromarcia e freno fanno fede le etichette reverse e parking nel [sorgente KiCad](../vw_nc03/vw_nc03.sch) e la [libreria](../vw_nc03/vw_nc03-cache.lib), con la numerazione FD10 riportata secondo J2. Non usare il file .net per ricostruire questi due stadi.
 
-Nel foglio Uscite e seriale la ricostruzione PARK segue il disegno VW. U1.28 → R401 10 kΩ → base di Q401 NPN. R402 47 kΩ fra base ed emettitore a massa. Collettore → R403 10 kΩ → J2.7. Nessun pull-up locale nello stadio VW. Riferimenti provvisori esclusi da BOM e PCB, senza identificazione fisica. Il valore 1AM del simbolo è solo un candidato.
-
-Verifiche sulla FD10 scollegata, in ohm. Cercare da J2.7 una resistenza 103 con un capo in continuità e l'altro verso il collettore. Per REV provare J2.8 verso Q101.3 e U1.27 verso R103.2. Per ILL confrontare separatamente J2.5 e J2.10 con Q103.3, controllando anche il ponticello R155. Questi riferimenti sono dello schema ricostruito.
+Sulla FD10 J2.7 esce invece da Q120 attraverso R165 (misurato): lo stadio Q111, simile al PARK della VW-NC03, non arriva al pin 7 e la sua funzione e' ignota.

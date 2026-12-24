@@ -63,7 +63,7 @@ Few readings, taken where one answer settles many questions.
 | Connector 3 and 4 to SIT1044T 7 and 6 | CANH and CANL |
 | Hole 1 to SIT1044T 3 | 5 V shared by MCU and CAN |
 
-A "no continuity" helps too: connector contact 16 reaches no MCU pin. So the serial line to the radio goes through transistors, and continuity alone cannot find it.
+A "no continuity" can mislead: connector contact 16 did not beep on any MCU pin, so the serial line was first drawn through transistors. In ohms it reads 100 Ω to MCU 14, a plain series resistor. When the beeper is silent, repeat the reading in ohms.
 
 ![Areas marked for the readings](images/04_measuring_notes.jpg)
 
@@ -145,7 +145,7 @@ For every mandatory MCU pin, the datasheet says which part *must* be there. Star
 Four supports, strongest first:
 
 1. **Repeated stages.** The REV, ILL and ACC outputs are three copies of one circuit. Solve one and the others follow.
-2. **Sister board.** A third-party schematic exists for a Volkswagen Raise with the same MCU ([smartgauges/canbox](https://github.com/smartgauges/canbox)). It matches on every pin measured so far, so it guides the serial line and the outputs. See the [comparison](../similar_schematics.md), in Italian.
+2. **Sister board.** A third-party schematic exists for a Volkswagen Raise with the same MCU ([smartgauges/canbox](https://github.com/smartgauges/canbox)). It matches on every MCU pin measured so far, but not on the connector: here ILL leaves on contact 10, not 5. See the [comparison](../similar_schematics.md), in Italian.
 3. **Typical values.** 47k and 10k around a base, 22k and 10k on a gate, two 68 Ω as split CAN termination, 10k and 22k in a differential amplifier.
 4. **Proximity**, only when nothing else is available.
 
@@ -159,24 +159,24 @@ There are three kinds of freedom: which of several identical parts does a given 
 
 | Pass | What gets locked | Open choices | Bits |
 | --- | --- | --- | --- |
-| 0 | start, fitted parts only | 155 | 560 |
-| 1 | multimeter and followed tracks | 149 | 529 |
-| 2 | vital pins: LDO, reset, 5 V, ground | 144 | 504 |
-| 3 | supplies, CAN, multiplexer | 129 | 445 |
-| 4 | REV, ILL, ACC stages and sister board | 104 | 336 |
-| 5 | analogue inputs, ADC pins only | 99 | 313 |
-| 6 | swaps with a margin of at least 6 mm | 98 | 308 |
-| 7 | swaps with a margin of at least 3 mm | 96 | 300 |
-| 8 | swaps with a margin of at least 1 mm | 51 | 133 |
+| 0 | start, fitted parts only | 154 | 556 |
+| 1 | multimeter and followed tracks | 139 | 493 |
+| 2 | vital pins: LDO, reset, 5 V, ground | 134 | 467 |
+| 3 | supplies, CAN, multiplexer | 118 | 405 |
+| 4 | REV, ILL, ACC stages and sister board | 80 | 249 |
+| 5 | analogue inputs, ADC pins only | 77 | 236 |
+| 6 | swaps with a margin of at least 6 mm | 76 | 231 |
+| 7 | swaps with a margin of at least 3 mm | 74 | 223 |
+| 8 | swaps with a margin of at least 1 mm | 39 | 98 |
 | 9 | final choice, guessed | 0 | 0 |
 
 Passes 6-8 try every swap and reversal among identical parts and keep the solution with the least copper. The margin is how much worse the best alternative is: when it is large, the part gets locked.
 
 **Comments**
-- **No open choice does not mean verified.** It means that one choice was made for each part. The last 51 are guesses.
+- **No open choice does not mean verified.** It means that one choice was made for each part. The last 39 are guesses.
 - **A clue that was seen beats the automatic criterion.** In a first run, shortest copper had moved R169, which the notes place next to the track of pin 33. It is now locked before the swaps.
-- **Limit.** The method swaps parts within the assumed circuit. If a stage is wrong from the start, it will not notice.
-- **Weak check.** For 21 of 24 parts already considered safe, the current position is also the shortest. Some of them, however, had been identified by proximity in the first place.
+- **Limit.** The method swaps parts within the assumed circuit. If a stage is wrong from the start, it will not notice: that is how the receive stage and the places of R164 and R174 stayed wrong until the tracks were followed again, and how the driver of contact 7 was taken for the buzzer until it was measured.
+- **Weak check.** For 27 of 30 parts already considered safe, the current position is also the shortest. Some of them, however, had been identified by proximity in the first place.
 
 Code: [risolvi.py](../kicad/modello/risolvi.py). Result part by part, with the best alternative: [passate.json](../kicad/modello/passate.json).
 
@@ -211,7 +211,7 @@ Generating the board again from the model loses `J1`, the holes, the ground plan
 
 | Check | Result |
 | --- | --- |
-| Schematic netlist against the model | 129 nets out of 129 |
+| Schematic netlist against the model | 123 nets out of 123 |
 | Open connections | 0 |
 | Shorts | 0 |
 | DRC | 0 errors |

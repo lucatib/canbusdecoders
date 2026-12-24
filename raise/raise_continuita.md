@@ -85,7 +85,7 @@ SIT1044T pin 3 (VCC) -> 5 V (rete `VDD_5V`, la stessa dell'MCU), confermato col 
 
 SIT1044T pin 8 (STB) -> MCU 21 (PC.3, GPIO), continuità misurata dall'utente: lo standby è quindi comandabile dal firmware (STB alto = standby). Non ancora misurato il livello ad auto chiusa.
 
-Seriale: il pin 16 del connettore a 20 non suona con nessun pin dell'MCU (tester). Ipotesi dalle foto: MCU 9 (UART1_TXD) passa per il via (645,853) e pilota il transistor sul retro segnato A in `foto/raise_fd10_seriale_transistor.png`, ma A non suona con il pin 16 (tester). Percorso del pin 16 ancora da trovare.
+Seriale: il pin 16 del connettore a 20 va all'MCU 14 con 100 Ohm in serie, per questo non suonava in continuita'. Il transistor sul retro segnato A in `foto/raise_fd10_seriale_transistor.png` non suona con il pin 16 (tester) e la sua funzione resta da trovare.
 
 ## Ingressi ADC dell'MCU, seguiti sulle foto (non misurati)
 Coordinate sulle foto raddrizzate `foto/raise_fd10_fronte_raddrizzato.png` e `..._retro_raddrizzato.png` (quest'ultima non specchiata), dimezzate, vista fronte.
@@ -114,8 +114,72 @@ Header a 5 fori: foro quadrato a sinistra, poi 4 fori tondi, sotto l'MCU (lato b
 - MCU 2 e 3 -> due resistenze da 1k -> TPW4052 pin 10 e 9 (S0, S1). Quale delle due vada a S0 non è certo.
 - 12 V dopo diodo e 100 uF -> `5R1` (5,1 Ohm) -> LDO pin 2; LDO pin 3 -> `VDD_5V` (dedotto: il pin 1 è massa e il 2 è la linguetta).
 - 78M08 -> 8 V per operazionali e multiplexer: solo supposto, pista non seguita.
-- MCU 13 e 14 (UART0) passano sotto il cicalino: candidati per la seriale verso la radio.
-- MCU 9 (UART1_TXD) -> base del transistor sul retro (punto A), funzione ignota.
+- MCU 9 (UART1_TXD) -> base del transistor sul retro (punto A, Q113). Nello schema Q113 comanda Q120, quindi l'uscita del pin 7.
+
+## Conclusioni sul connettore a 20 pin (2026-12-24)
+Giro di misure chiuso. Modello, schema e PCB sono aggiornati. I nomi delle funzioni 6-10 vengono dalle schede simili: il tester conferma il collegamento, non la funzione.
+
+| Pin | Arriva a | Funzione | Certezza |
+| --- | --- | --- | --- |
+| 1, 2 | massa, 12 V | alimentazione | misurato |
+| 3, 4 | SIT1044T 7 e 6 | CANH, CANL | misurato |
+| 5 | ponticello R155 (0 Ohm) | ignota: non e' 12 V, 5 V, il pin 10 o il piedino 3 di Q101, Q103, Q105, Q107, Q108 | solo il ponticello |
+| 6 | Q105 | uscita ACC | misurato fino al transistor |
+| 7 | R165 (100 Ohm), Q120 | uscita freno (RZ-FD69) o parcheggio (VW-NC03) | misurato fino al transistor |
+| 8 | Q101 | uscita retromarcia | misurato fino al transistor |
+| 9 | 100 Ohm, 1k verso 5 V, 1k verso MCU 36 | ingresso tasti al volante | misurato fino all'MCU |
+| 10 | Q103 | uscita luci | misurato fino al transistor |
+| 13 | 100 Ohm, Q119, MCU 13 | seriale dalla radio | misurato fino all'MCU |
+| 16 | 100 Ohm, MCU 14 | seriale verso la radio | misurato fino all'MCU |
+| 20 | piazzole vuote | probabilmente non usato | misurato, non cercato altrove |
+| 11 | nessun collegamento nei punti provati | forse non usato | non provato |
+| 12, 14, 17, 18 | non cercati a fondo | NC sulla RZ-FD69 | ignoto |
+| 15, 19 | nello schema 100 Ohm e 10k verso MCU 34 e 35 | AD1 e AD2 sulla RZ-FD69 | ipotesi |
+
+Restano aperti: chi pilota il cicalino, a cosa servono Q107, Q108, Q111, Q112 e Q114, i piedini dell'MCU che comandano le uscite, l'origine di VBIAS (U5.3), R152 e tutto il connettore a 16 pin.
+
+## Correzioni dello schema dalle foto (2026-12-24, non misurate)
+Seguite a occhio: la verifica automatica del percorso non le ha confermate fino in fondo.
+
+| Pezzo | Cosa si vede | Cosa resta aperto |
+| --- | --- | --- |
+| R164 (100 Ohm) | le due piste partono dallo stesso capo destro: una va a un via sotto J2, l'altra a un posto vuoto | niente, misurati tutti e due i capi (sotto). Tolta da LDO_CAP, che vuole solo il suo condensatore |
+| R174 (22k) | la pista scende lungo U2 ed entra nel rame di massa dei pin 6-8 | l'altro capo. Tolto da U5.3: da dove nasce VBIAS non e' noto |
+| R148 (22k) e R153 (1k) | uniti da una pista che passa accanto al foro di fissaggio | nello schema sono in serie fra Q119 piedino 3 e il nodo della base, come sulla VW-NC03 |
+| R152 (22k) | niente di certo | tutti e due i capi |
+
+Misure col tester (2026-12-24, scheda scollegata):
+
+| Da | A | Letto | Conferma |
+| --- | --- | --- | --- |
+| J2.13 | Q119 piedino 2 | 100 Ohm | ingresso seriale dalla radio su Q119 attraverso 100 Ohm (quale resistenza e' un'ipotesi: R145) |
+| Q119 piedino 3 | MCU 13 | suona | uscita di Q119 diretta sull'MCU: R153 (1k) non e' in serie |
+| J2.16 | MCU 14 | 100 Ohm | trasmissione verso la radio con soli 100 Ohm in serie: Q107 e Q114 non sono su questa linea |
+| R164 capo destro | J2.16 | non suona | R164 non e' la resistenza da 100 Ohm della trasmissione |
+| R164 capo destro | J2.9 | suona | R164 (100 Ohm) e' in serie al pin 9, SWC1 sulla RZ-FD69 |
+| R164 capo sinistro | J2.1 (massa) | non suona | non e' a massa, anche se in foto sembra immerso nel rame intorno |
+| R164 capo sinistro | R162 e R163, capi destri | suona | dopo i 100 Ohm il pin 9 si divide sulle due resistenze da 1k |
+| 5 V (foro 1 dell'header) | R162 capo sinistro | suona | R162 (1k) tira il pin 9 a 5 V; R163 capo sinistro non suona, quindi e' il ramo del segnale |
+| R163 capo sinistro | MCU 36 | suona | ingresso completo: J2.9, 100 Ohm, 1k verso 5 V, 1k verso MCU 36 |
+| J2.11 | MCU 32, 33, 34, 35 | nessuna lettura (in Ohm) | il pin 11 non e' un ingresso come il 9 su questi piedini |
+| J2.11 | R149, R150, R158, tutti i capi | non suona | nessun collegamento trovato per il pin 11, forse non usato: non provato |
+| R155 (ponticello 0 Ohm) | J2.5 | suona | il ponticello arriva al pin 5 (ILL sulla VW-NC03) |
+| J2.6 | Q105 piedino 3 | suona | uscita sul pin 6 (ACC sulla VW-NC03 e sulla RZ-FD69), come nello schema |
+| J2.8 | Q101 piedino 3 | suona | uscita sul pin 8 (retromarcia sulla VW-NC03 e sulla RZ-FD69), come nello schema |
+| J2.10 | Q103 piedino 3 | suona | il pin 10 (ILL sulla RZ-FD69) e' l'uscita di Q103 |
+| J2.5 | J2.10 | non suona | due reti separate: R155 non e' unita a Q103 piedino 3; da trovare chi pilota il pin 5 |
+| J2.5 | piedino 3 di Q101, Q103, Q105, Q107, Q108 | non suona | il pin 5 non e' l'uscita di uno di questi transistor |
+| R155 (pin 5) | R5 (12 V), tutti e due i capi; foro 1 dell'header (5 V) | non suona | il pin 5 non e' ne' 12 V ne' 5 V; la sua origine resta aperta |
+| Q108 piedino 3 | D3 anodo (diodo rosso in vetro) | suona | l'uscita di Q108 passa dal diodo |
+| D3 catodo | J2.5, 7, 11, 12, 14, 15, 17, 18, 19, 20 | non suona | l'uscita di Q108 non va a uno di questi pin |
+| D3 catodo | R159 capo destro | suona | Q108, diodo e 1k in serie; massa, 12 V, R158 e R160 non suonano |
+| R159 capo sinistro | R158 capo sinistro | suona | la linea prosegue su R158 (100 Ohm); R160 e Q107 piedino 3 non suonano, quindi Q107 non e' direttamente su questo nodo |
+| R158 capo destro | massa | suona | R158 porta il nodo a massa con 100 Ohm: non e' una linea LIN o K-Line; funzione della catena Q108 aperta |
+| J2.7 | R131 e R132, tutti i capi; Q111 e Q112 piedino 3 | non suona | il pin 7 non va a questi stadi |
+| R131 capo sinistro (visto dal retro) | J2.5, 11, 12, 14, 15, 17, 18, 19, 20 | non suona | R131 non va a uno di questi pin; destinazione aperta |
+| J2.7 | R165 capo destro (fronte, 1206) | suona | il pin 7 passa da R165 |
+| R165 capo sinistro | Q120 piedino 3 | suona | Q120 pilota il pin 7 attraverso R165 (freno sulla RZ-FD69, parking sulla VW-NC03) |
+| J2.20 | piazzole vuote sul retro, circa x 32-36, y 0-4 mm | suona | il pin 20 va a un componente non montato (NC/ACC-IN sulla RZ-FD69); non cercato altrove |
 
 ## Uscita retromarcia e pin 6, seguiti sulle foto (2026-12-20, non misurati)
 Percorsi disegnati in `foto/raise_fd10_pin6_pin8_percorso.png`. I nomi REV e ACC vengono dalla RZ-FD69.

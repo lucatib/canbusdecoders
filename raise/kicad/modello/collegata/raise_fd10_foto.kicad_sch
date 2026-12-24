@@ -3561,7 +3561,7 @@
 		)
 		(uuid "010a9acb-feec-546a-803d-632f28e12ae0")
 	)
-	(label "NET_Q120_3?"
+	(label "J2_7_OUT"
 		(at 458.47 542.29 0)
 		(effects
 			(font
@@ -3616,7 +3616,7 @@
 		)
 		(uuid "0639d19b-cb43-538a-b097-92ca73e3201e")
 	)
-	(label "NET_D3_1?"
+	(label "NET_Q108_3"
 		(at 609.6 542.29 0)
 		(effects
 			(font
@@ -3627,7 +3627,7 @@
 		)
 		(uuid "06d9ab2b-b63e-5680-bf8b-9f06ac0437f5")
 	)
-	(label "GND?"
+	(label "NET_Q108_3"
 		(at 561.34 542.29 0)
 		(effects
 			(font
@@ -3693,16 +3693,9 @@
 		)
 		(uuid "0b7befcc-0767-5a8f-9ce9-aa36951b5b13")
 	)
-	(label "NET_J2_20?"
-		(at 515.62 565.15 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify left)
-		)
-		(uuid "0cb55a35-337d-523c-8252-cf427b1b1ac0")
+	(no_connect
+		(at 515.62 565.15)
+		(uuid "4a74e8d0-a59b-494b-84d7-d21321f42215")
 	)
 	(label "NET_C128_2?"
 		(at 567.69 417.83 180)
@@ -3737,7 +3730,7 @@
 		)
 		(uuid "0eba8fc5-84f2-5da1-b429-a7b89f561cd1")
 	)
-	(label "NET_J2_20?"
+	(label "NET_Q121_1?"
 		(at 411.48 603.25 0)
 		(effects
 			(font
@@ -3957,16 +3950,9 @@
 		)
 		(uuid "1b084a9f-bfa3-53e2-99ad-c380ccdb9bd1")
 	)
-	(label "GND?"
-		(at 527.05 232.41 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify left)
-		)
-		(uuid "1bcb046e-41bb-54cc-8c7d-95d66d2b2e55")
+	(no_connect
+		(at 527.05 232.41)
+		(uuid "c18a8adf-29e3-4aac-a5a0-c23494766b03")
 	)
 	(label "NET_C130_1?"
 		(at 659.13 285.75 180)
@@ -4001,7 +3987,7 @@
 		)
 		(uuid "1fa128dc-640b-505c-a845-770d571db8ec")
 	)
-	(label "NET_R174_1?"
+	(label "GND?"
 		(at 514.35 232.41 180)
 		(effects
 			(font
@@ -4023,7 +4009,7 @@
 		)
 		(uuid "2476628d-4def-5b7d-85e3-683ebd3c969d")
 	)
-	(label "NET_C102_2?"
+	(label "ILL_OUT?"
 		(at 504.19 125.73 0)
 		(effects
 			(font
@@ -4034,16 +4020,9 @@
 		)
 		(uuid "247962db-93aa-5dae-aefb-f1b91a98e971")
 	)
-	(label "NET_C108_1?"
-		(at 389.89 250.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify left)
-		)
-		(uuid "24f3fc33-696f-5f57-a103-8f6c7e001308")
+	(no_connect
+		(at 389.89 250.19)
+		(uuid "c9f98738-a5f9-43b8-ae21-3fae56559a71")
 	)
 	(label "NET_Q111_1?"
 		(at 452.12 659.13 0)
@@ -4067,7 +4046,7 @@
 		)
 		(uuid "26ef81ae-ecb9-52c1-8ca0-4f92e99cdf99")
 	)
-	(label "NET_D118_1?"
+	(label "J2_16_TX?"
 		(at 447.04 501.65 180)
 		(effects
 			(font
@@ -4122,7 +4101,7 @@
 		)
 		(uuid "28a528ee-9f4c-5bc0-8fe5-ae6502d27ce8")
 	)
-	(label "NET_J2_18?"
+	(label "NET_J2_15?"
 		(at 582.93 483.87 0)
 		(effects
 			(font
@@ -4133,16 +4112,9 @@
 		)
 		(uuid "2969438d-3cec-599d-99a3-f4c41c9f694f")
 	)
-	(label "NET_J2_18?"
-		(at 515.62 560.07 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify left)
-		)
-		(uuid "298b3b0a-6c10-5f68-b83e-c9eb407394ea")
+	(no_connect
+		(at 515.62 560.07)
+		(uuid "cd6a793a-1e70-4359-bcd9-30b91b59140f")
 	)
 	(label "NET_Q114_3?"
 		(at 398.78 542.29 180)
@@ -4188,7 +4160,7 @@
 		)
 		(uuid "2bef8c46-a1c0-54a2-a707-9c7201ac7437")
 	)
-	(label "NET_Q114_1?"
+	(label "GND?"
 		(at 509.27 699.77 0)
 		(effects
 			(font
@@ -4232,7 +4204,7 @@
 		)
 		(uuid "2c919c30-5682-5c93-8287-cccc1eb09bd8")
 	)
-	(label "NET_BZ1_1?"
+	(label "NET_Q120_3"
 		(at 445.77 542.29 180)
 		(effects
 			(font
@@ -4287,16 +4259,9 @@
 		)
 		(uuid "2db92626-29e8-57e5-8056-1f23925108f6")
 	)
-	(label "NET_J2_10?"
-		(at 595.63 659.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify left)
-		)
-		(uuid "2dbedba2-02f2-549f-8519-cfccbfe34844")
+	(no_connect
+		(at 595.63 659.13)
+		(uuid "3624334c-85b7-442b-817e-f37dda82c010")
 	)
 	(label "12V?"
 		(at 654.05 143.51 180)
@@ -4430,7 +4395,7 @@
 		)
 		(uuid "3271ab4c-ace1-5a97-8a07-7a7915b19fa2")
 	)
-	(label "NET_R158_2?"
+	(label "NET_D3_K"
 		(at 450.85 521.97 0)
 		(effects
 			(font
@@ -4474,7 +4439,7 @@
 		)
 		(uuid "3869f248-6131-51b6-92cd-56bd04776609")
 	)
-	(label "ILL_OUT?"
+	(label "NET_J2_5?"
 		(at 492.76 552.45 180)
 		(effects
 			(font
@@ -4661,7 +4626,7 @@
 		)
 		(uuid "4240bbd0-808a-57c1-ad33-1a0407ba442a")
 	)
-	(label "NET_R153_2?"
+	(label "RADIO_RX?"
 		(at 601.98 501.65 0)
 		(effects
 			(font
@@ -4727,7 +4692,7 @@
 		)
 		(uuid "4758db09-8060-5011-a948-7b42ecf855fd")
 	)
-	(label "NET_C102_2?"
+	(label "ILL_OUT?"
 		(at 467.36 143.51 0)
 		(effects
 			(font
@@ -4793,7 +4758,7 @@
 		)
 		(uuid "4a620729-a208-54e9-b523-b8910c441ec5")
 	)
-	(label "NET_D118_1?"
+	(label "NET_R158_1"
 		(at 389.89 521.97 180)
 		(effects
 			(font
@@ -4826,7 +4791,7 @@
 		)
 		(uuid "4cc363ac-9930-53f5-a51e-9e72998ca62c")
 	)
-	(label "ILL_OUT?"
+	(label "NET_J2_5?"
 		(at 467.36 125.73 0)
 		(effects
 			(font
@@ -4837,16 +4802,9 @@
 		)
 		(uuid "4f19171f-8cc0-54d8-97f3-6a926edd049c")
 	)
-	(label "GND?"
-		(at 535.94 699.77 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify right)
-		)
-		(uuid "4fdbf433-6f77-5bec-8992-8964020d49cf")
+	(no_connect
+		(at 535.94 699.77)
+		(uuid "576b9a85-01a0-47b8-8001-cdfcd4274ffa")
 	)
 	(label "NET_Q109_3?"
 		(at 534.67 638.81 180)
@@ -5013,7 +4971,7 @@
 		)
 		(uuid "5680a3c1-6b83-545c-b60e-37c274266ef0")
 	)
-	(label "NET_Q119_3?"
+	(label "NET_R148_1?"
 		(at 589.28 501.65 180)
 		(effects
 			(font
@@ -5046,7 +5004,7 @@
 		)
 		(uuid "580f49c5-edf4-534b-b683-a0ff8a5678e2")
 	)
-	(label "NET_C114_2?"
+	(label "NET_C115_2?"
 		(at 389.89 257.81 0)
 		(effects
 			(font
@@ -5244,7 +5202,7 @@
 		)
 		(uuid "63d15799-e6a2-55dc-ba04-6d26edd5e01e")
 	)
-	(label "NET_Q119_1?"
+	(label "NET_R146_2?"
 		(at 496.57 483.87 0)
 		(effects
 			(font
@@ -5376,16 +5334,9 @@
 		)
 		(uuid "6a5cd4be-1b2d-5839-8e05-14047fb04305")
 	)
-	(label "NET_BZ1_1?"
-		(at 494.03 582.93 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify right)
-		)
-		(uuid "6abb08d9-e76e-5e2d-afe1-66c2a165faab")
+	(no_connect
+		(at 494.03 582.93)
+		(uuid "c76bfd2d-80cc-48a7-a400-54ed0db5a5cb")
 	)
 	(label "GND?"
 		(at 515.62 181.61 0)
@@ -5409,16 +5360,9 @@
 		)
 		(uuid "6b43c7d0-543c-5327-aae2-34a474849ce8")
 	)
-	(label "NET_C102_2?"
-		(at 454.66 125.73 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify right)
-		)
-		(uuid "6b5a6db8-5757-5933-90f8-fc109ae270de")
+	(no_connect
+		(at 454.66 125.73)
+		(uuid "300b7152-109b-42c6-a442-e048bb9e459b")
 	)
 	(label "NET_C104_1?"
 		(at 777.24 125.73 180)
@@ -5529,16 +5473,9 @@
 		)
 		(uuid "6e91992f-49d9-5e3a-8550-169fac537d69")
 	)
-	(label "NET_R174_1?"
-		(at 647.7 369.57 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify right)
-		)
-		(uuid "6f778040-aee0-5913-b4e1-fea4e78d6b4e")
+	(no_connect
+		(at 647.7 369.57)
+		(uuid "cf21c09d-1d75-47d9-88a3-50b11b4c82ae")
 	)
 	(label "GND?"
 		(at 412.75 163.83 0)
@@ -5634,9 +5571,9 @@
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "7232d4a9-dc5d-56e1-ad22-7bb61c7e9a85")
+		(uuid "74e8c602-5717-4ef0-9d7b-294db849a3df")
 	)
 	(label "NET_Q113_3?"
 		(at 412.75 699.77 0)
@@ -5704,7 +5641,7 @@
 		)
 		(uuid "741ca718-4638-561c-b5a6-39c89312a216")
 	)
-	(label "NET_D3_1?"
+	(label "NET_D3_K"
 		(at 548.64 542.29 180)
 		(effects
 			(font
@@ -5747,7 +5684,7 @@
 		)
 		(uuid "76ba1d73-9b77-57ee-9922-b846bb30eef8")
 	)
-	(label "NET_J2_9?"
+	(label "SWC1_NODE"
 		(at 553.72 603.25 0)
 		(effects
 			(font
@@ -5845,7 +5782,7 @@
 		)
 		(uuid "7c4b497f-aea2-51d2-ba6d-17c864bff306")
 	)
-	(label "NET_J2_14?"
+	(label "J2_9_SWC1"
 		(at 398.78 621.03 0)
 		(effects
 			(font
@@ -5867,16 +5804,9 @@
 		)
 		(uuid "7db87154-74f4-5056-82ad-8e2d4ef2b9f2")
 	)
-	(label "NET_Q119_3?"
-		(at 542.29 501.65 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify right)
-		)
-		(uuid "7e9a6b05-5729-5926-adfe-24acdc38782b")
+	(no_connect
+		(at 542.29 501.65)
+		(uuid "700ae02c-f2b4-4553-be38-53c668b6ba82")
 	)
 	(label "NET_C128_1?"
 		(at 650.24 435.61 180)
@@ -6010,7 +5940,7 @@
 		)
 		(uuid "85404214-9bb2-5ee2-bd42-fea98fd6fb91")
 	)
-	(label "NET_Q120_3?"
+	(label "NET_Q120_3"
 		(at 459.74 582.93 0)
 		(effects
 			(font
@@ -6021,7 +5951,7 @@
 		)
 		(uuid "8658e1c0-c881-5d28-902c-89be2a813ea1")
 	)
-	(label "NET_J2_17?"
+	(label "NET_R149_1?"
 		(at 570.23 483.87 180)
 		(effects
 			(font
@@ -6043,7 +5973,7 @@
 		)
 		(uuid "885882cc-d1ca-59c9-ba06-fd11dbbe6e4f")
 	)
-	(label "NET_R150_1?"
+	(label "NET_R149_1?"
 		(at 533.4 621.03 0)
 		(effects
 			(font
@@ -6054,16 +5984,9 @@
 		)
 		(uuid "89865b2d-c4c2-59ff-ba44-acd8fff53068")
 	)
-	(label "NET_J2_11?"
-		(at 515.62 542.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify left)
-		)
-		(uuid "89b64fc9-ed03-50b8-b25a-2d94115bd185")
+	(no_connect
+		(at 515.62 542.29)
+		(uuid "ce516254-3554-4917-93df-cfe1b0223c1d")
 	)
 	(label "VBIAS?"
 		(at 659.13 346.71 180)
@@ -6120,7 +6043,7 @@
 		)
 		(uuid "8f11aeab-6bcb-5df2-bf29-01e2d9ec6385")
 	)
-	(label "NET_R158_2?"
+	(label "GND?"
 		(at 402.59 521.97 0)
 		(effects
 			(font
@@ -6252,16 +6175,9 @@
 		)
 		(uuid "93ff66e3-507d-5a00-ae12-66b03b91fd8e")
 	)
-	(label "NET_Q121_1?"
-		(at 398.78 603.25 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify right)
-		)
-		(uuid "944bc690-2c20-5d1e-98e7-b8db24eab669")
+	(no_connect
+		(at 398.78 603.25)
+		(uuid "00ef89eb-9265-44cd-907d-3057832dddba")
 	)
 	(label "NET_Q102_1?"
 		(at 400.05 163.83 180)
@@ -6285,7 +6201,7 @@
 		)
 		(uuid "950d02c9-afac-5294-ae38-043950b0ccec")
 	)
-	(label "GND?"
+	(label "NET_D117_1?"
 		(at 494.03 504.19 180)
 		(effects
 			(font
@@ -6296,7 +6212,7 @@
 		)
 		(uuid "95589e81-d34e-5cf8-ac46-0b65b6a17454")
 	)
-	(label "NET_J2_13?"
+	(label "J2_13_RX?"
 		(at 515.62 547.37 0)
 		(effects
 			(font
@@ -6318,7 +6234,7 @@
 		)
 		(uuid "95ab8538-2fc6-546f-9d7d-0e9579138449")
 	)
-	(label "NET_D117_1?"
+	(label "NET_R146_2?"
 		(at 398.78 501.65 180)
 		(effects
 			(font
@@ -6350,7 +6266,7 @@
 		)
 		(uuid "98c28f98-02cc-5555-8bd4-5f5085759c2c")
 	)
-	(label "NET_Q107_3?"
+	(label "NET_R158_1"
 		(at 438.15 521.97 180)
 		(effects
 			(font
@@ -6405,7 +6321,7 @@
 		)
 		(uuid "9a532fb7-27e3-5230-8d2a-a7c077b02003")
 	)
-	(label "NET_C108_1?"
+	(label "SWC1_ADC?"
 		(at 588.01 603.25 180)
 		(effects
 			(font
@@ -6438,7 +6354,7 @@
 		)
 		(uuid "9b291499-54c4-542a-bb3c-bb4b2fce451a")
 	)
-	(label "NET_J2_15?"
+	(label "J2_16_TX?"
 		(at 364.49 501.65 0)
 		(effects
 			(font
@@ -6449,16 +6365,9 @@
 		)
 		(uuid "9b848279-337f-518b-a57f-35ef54ad0fd3")
 	)
-	(label "NET_D3_1?"
-		(at 515.62 544.83 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify left)
-		)
-		(uuid "9d5a727d-a80e-5fe5-849e-ca42ac81312f")
+	(no_connect
+		(at 515.62 544.83)
+		(uuid "09f48fac-f531-491b-a6c1-3dc9756a7587")
 	)
 	(label "8V?"
 		(at 654.05 232.41 0)
@@ -6580,7 +6489,7 @@
 		)
 		(uuid "a3518907-e723-5ca8-97d1-6dc332707a2e")
 	)
-	(label "NET_R162_1?"
+	(label "NET_C114_2?"
 		(at 389.89 255.27 0)
 		(effects
 			(font
@@ -6602,7 +6511,7 @@
 		)
 		(uuid "a4916593-531f-59c4-9caf-83140466596d")
 	)
-	(label "NET_Q119_1?"
+	(label "NET_R146_2?"
 		(at 535.94 483.87 0)
 		(effects
 			(font
@@ -6766,16 +6675,9 @@
 		)
 		(uuid "ab73bf6c-3596-55fd-a7b6-048eb92ed3db")
 	)
-	(label "NET_J2_14?"
-		(at 515.62 549.91 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify left)
-		)
-		(uuid "ac4736ec-dd94-5ad3-b83f-cb284ccf7fb7")
+	(no_connect
+		(at 515.62 549.91)
+		(uuid "ac4ac259-ac39-4c50-b98d-b351995be879")
 	)
 	(label "NET_C104_1?"
 		(at 777.24 143.51 180)
@@ -6788,7 +6690,7 @@
 		)
 		(uuid "ae44ee1e-45bc-5045-9fa1-255c2655e5b9")
 	)
-	(label "NET_J2_10?"
+	(label "ILL_OUT?"
 		(at 492.76 565.15 180)
 		(effects
 			(font
@@ -6974,7 +6876,7 @@
 		)
 		(uuid "b6bc0afe-77d8-54e7-87fa-4a39b1f091a7")
 	)
-	(label "NET_D118_1?"
+	(label "J2_16_TX?"
 		(at 515.62 554.99 0)
 		(effects
 			(font
@@ -6985,16 +6887,15 @@
 		)
 		(uuid "b6e347ae-cd07-59f3-a1b9-9b0d547bb5c6")
 	)
-	(label "LDO_CAP?"
-		(at 386.08 621.03 180)
+	(label "SWC1_NODE"
+		(at 386.08 621.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
-				(color 204 102 0 1)
 			)
-			(justify right)
+			(justify left bottom)
 		)
-		(uuid "b776ef02-7c8c-5206-bc68-af83398ccbf5")
+		(uuid "210e285e-542b-4a16-b11e-4b514ed64525")
 	)
 	(label "NET_R120_2?"
 		(at 623.57 285.75 0)
@@ -7051,7 +6952,7 @@
 		)
 		(uuid "b901622f-8837-5f8c-b75f-0855b860d649")
 	)
-	(label "NET_R153_2?"
+	(label "RADIO_RX?"
 		(at 351.79 262.89 180)
 		(effects
 			(font
@@ -7111,9 +7012,9 @@
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "bc91b263-7048-57ea-b656-427f3cb73abd")
+		(uuid "bd824bc2-b0f7-4ecc-9b02-73acb8662b6f")
 	)
 	(label "NET_Q115_3?"
 		(at 596.9 699.77 0)
@@ -7279,7 +7180,7 @@
 		)
 		(uuid "c33674ce-b6fa-5dce-9e10-fa7c545f266b")
 	)
-	(label "5V?"
+	(label "NET_R146_2?"
 		(at 411.48 483.87 0)
 		(effects
 			(font
@@ -7410,7 +7311,7 @@
 		)
 		(uuid "c7c1b8fb-389d-5b95-866a-4504da3044fa")
 	)
-	(label "GND?"
+	(label "NET_R148_1?"
 		(at 523.24 483.87 180)
 		(effects
 			(font
@@ -7487,7 +7388,7 @@
 		)
 		(uuid "ca9a8e52-74d6-5d7f-8ca4-1a2d28f84374")
 	)
-	(label "NET_R150_1?"
+	(label "RADIO_TX?"
 		(at 351.79 501.65 180)
 		(effects
 			(font
@@ -7520,7 +7421,7 @@
 		)
 		(uuid "cba856f3-b1ea-5103-9344-b769d25e0eec")
 	)
-	(label "NET_C115_2?"
+	(label "SWC1_ADC?"
 		(at 389.89 260.35 0)
 		(effects
 			(font
@@ -7553,7 +7454,7 @@
 		)
 		(uuid "ce98f8dd-50b6-5826-abd9-1e8b6c2f9963")
 	)
-	(label "NET_R138_1?"
+	(label "NET_Q114_1?"
 		(at 496.57 699.77 180)
 		(effects
 			(font
@@ -7695,7 +7596,7 @@
 		)
 		(uuid "da1776f7-2688-5d15-9d91-73e8d033455d")
 	)
-	(label "NET_C108_1?"
+	(label "SWC1_ADC?"
 		(at 541.02 603.25 180)
 		(effects
 			(font
@@ -7750,7 +7651,7 @@
 		)
 		(uuid "dc9e10a3-2abe-5efb-ae3f-b92b28077158")
 	)
-	(label "NET_R138_1?"
+	(label "RADIO_TX?"
 		(at 351.79 265.43 180)
 		(effects
 			(font
@@ -7805,18 +7706,11 @@
 		)
 		(uuid "df7af8ed-5353-5574-8516-bbd941641fb4")
 	)
-	(label "5V?"
-		(at 554.99 501.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify left)
-		)
-		(uuid "dff8e5f4-b68f-5f3d-9f39-96a26bbf8c9b")
+	(no_connect
+		(at 554.99 501.65)
+		(uuid "7e4a3795-41b1-49d3-93c7-084958e4cbd7")
 	)
-	(label "NET_R162_1?"
+	(label "5V?"
 		(at 494.03 603.25 180)
 		(effects
 			(font
@@ -7860,7 +7754,7 @@
 		)
 		(uuid "e0debe4a-d8fb-5abd-9c3a-f39a803f150d")
 	)
-	(label "NET_Q119_3?"
+	(label "RADIO_RX?"
 		(at 506.73 501.65 0)
 		(effects
 			(font
@@ -7882,16 +7776,9 @@
 		)
 		(uuid "e2eb19e1-a097-5ce1-aa6b-0303c74580da")
 	)
-	(label "NET_J2_17?"
-		(at 515.62 557.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify left)
-		)
-		(uuid "e316718d-3a0a-5c75-9075-f3a65b70f9e0")
+	(no_connect
+		(at 515.62 557.53)
+		(uuid "18f8a64d-6e09-43ef-9a26-54b7294f974b")
 	)
 	(label "NET_C105_1?"
 		(at 662.94 181.61 180)
@@ -7947,7 +7834,7 @@
 		)
 		(uuid "e4255e05-4ef8-5fe2-a26d-9c12a9d12ecb")
 	)
-	(label "NET_J2_7?"
+	(label "J2_7_OUT"
 		(at 492.76 557.53 180)
 		(effects
 			(font
@@ -8089,7 +7976,7 @@
 		)
 		(uuid "ea20c4f2-b5cc-5513-8216-a0d1a84d5e19")
 	)
-	(label "NET_C102_2?"
+	(label "ILL_OUT?"
 		(at 515.62 143.51 0)
 		(effects
 			(font
@@ -8243,7 +8130,7 @@
 		)
 		(uuid "f01c0eac-7b82-5ee6-af1e-227083f373f9")
 	)
-	(label "NET_J2_9?"
+	(label "J2_9_SWC1"
 		(at 492.76 562.61 180)
 		(effects
 			(font
@@ -8319,7 +8206,7 @@
 		)
 		(uuid "f2af6dbf-ccd5-520c-942c-17de02397db8")
 	)
-	(label "NET_J2_11?"
+	(label "SWC1_NODE"
 		(at 506.73 603.25 0)
 		(effects
 			(font
@@ -8385,7 +8272,7 @@
 		)
 		(uuid "f78833a9-5b3c-5202-9397-ea411ea80a56")
 	)
-	(label "NET_J2_13?"
+	(label "J2_13_RX?"
 		(at 364.49 483.87 0)
 		(effects
 			(font
@@ -8418,16 +8305,9 @@
 		)
 		(uuid "fa125d10-8f7c-5e9e-be65-87cd52961ce4")
 	)
-	(label "NET_J2_7?"
-		(at 548.64 659.13 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 204 102 0 1)
-			)
-			(justify left)
-		)
-		(uuid "fa318627-38da-5377-b963-0ff9246ee913")
+	(no_connect
+		(at 548.64 659.13)
+		(uuid "bdd2caf9-300b-42a7-9676-309cbbaf699d")
 	)
 	(label "NET_Q121_3?"
 		(at 445.77 603.25 180)
