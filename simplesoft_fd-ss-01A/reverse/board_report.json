@@ -1,0 +1,1717 @@
+{
+  "source": "C:\\Workspace\\canbusdecoders\\simplesoft_fd-ss-01A\\kicad\\simplesoft_fd-ss-01a.json",
+  "project": "C:\\Workspace\\canbusdecoders\\simplesoft_fd-ss-01A\\kicad\\schema\\simplesoft_fd-ss-01a.kicad_pro",
+  "schematic": "C:\\Workspace\\canbusdecoders\\simplesoft_fd-ss-01A\\kicad\\schema\\simplesoft_fd-ss-01a.kicad_sch",
+  "symbol_library": "C:\\Workspace\\canbusdecoders\\simplesoft_fd-ss-01A\\kicad\\schema\\simplesoft_fd-ss-01a.kicad_sym",
+  "pages": [
+    {
+      "page": 1,
+      "file": "simplesoft_fd-ss-01a.kicad_sch",
+      "grid_mm": 2.54,
+      "parts": 142,
+      "wires": 0,
+      "net_names": 304,
+      "power_symbols": 59,
+      "no_connects": 0,
+      "texts_left_as_notes": 7,
+      "wire_colour": "none (wires told apart by the grid)"
+    }
+  ],
+  "pages_skipped": [],
+  "components": 142,
+  "symbols": 8,
+  "nets_shared_across_pages": [],
+  "net_scope": "global",
+  "aligned": true,
+  "netlist_check": {
+    "drawn_nets": 88,
+    "matched": 88,
+    "mismatches": 0,
+    "issues": [],
+    "note": "KiCad's netlist of the written files against the model's nets, guesses included."
+  },
+  "erc": {
+    "by_type": [
+      {
+        "severity": "error",
+        "type": "pin_not_connected",
+        "count": 95
+      }
+    ]
+  },
+  "assumed_power_sources": [
+    "GND?"
+  ],
+  "to_review": {
+    "designators_given": [],
+    "doubts": [],
+    "doubts_by_kind": {},
+    "parts_without_value": []
+  },
+  "limits": [
+    "Only the parts, pins and connections in the model are drawn: a pin nobody recorded is missing.",
+    "A net name ending in \"?\" holds at least one guess; its guessed pins have a coloured label.",
+    "Supplies and grounds are power symbols; a PWR_FLAG on each only tells KiCad that the board feeds it.",
+    "Symbols are plain boxes and no footprints are assigned."
+  ],
+  "unconfirmed_connections": [
+    {
+      "a": "C2.2",
+      "b": "U1.9",
+      "source": "photo",
+      "confidence": 0.3,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C8.1",
+      "b": "U1.7",
+      "source": "photo",
+      "confidence": 0.3,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U6.5",
+      "b": "U2.1",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U6.5",
+      "b": "U5.2",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "D12.2",
+      "b": "EC2.1",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "BZ901.1",
+      "b": "U2.3",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C2.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C8.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R31.1",
+      "b": "U1.9",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "D11.1",
+      "b": "C20.2",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "D11.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C17.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R27.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R39.1",
+      "b": "R38.1",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q7.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R43.2",
+      "b": "Q7.1",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R43.1",
+      "b": "J4.17",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q5.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "J4.16",
+      "b": "Q3.3",
+      "source": "photo",
+      "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U4.3",
+      "b": "U2.3",
+      "source": "photo",
+      "confidence": 0.4,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R90.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.4,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R89.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.4,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.5",
+      "b": "X1.1",
+      "source": "photo",
+      "confidence": 0.4,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.6",
+      "b": "X1.2",
+      "source": "photo",
+      "confidence": 0.4,
+      "status": "hypothesis"
+    },
+    {
+      "a": "EC1.1",
+      "b": "U3.3",
+      "source": "photo",
+      "confidence": 0.4,
+      "status": "hypothesis"
+    },
+    {
+      "a": "EC2.1",
+      "b": "U4.10",
+      "source": "photo",
+      "confidence": 0.4,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C7.2",
+      "b": "X1.2",
+      "source": "photo",
+      "confidence": 0.4,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C7.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.4,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C6.1",
+      "b": "X1.1",
+      "source": "photo",
+      "confidence": 0.4,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C6.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.4,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q7.3",
+      "b": "R42.1",
+      "source": "photo",
+      "confidence": 0.4,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C1.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.4,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q15.3",
+      "b": "R79.2",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U3.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q3.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q4.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q8.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "L1.2",
+      "b": "C4.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R66.2",
+      "b": "L1.2",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R67.2",
+      "b": "L1.2",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R68.1",
+      "b": "C4.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q8.3",
+      "b": "BZ901.2",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R5.1",
+      "b": "Q2.3",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "EC5.1",
+      "b": "U3.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "D1.1",
+      "b": "U3.3",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C13.1",
+      "b": "EC1.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C13.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C14.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "L1.1",
+      "b": "U3.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C15.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "D4.1",
+      "b": "U6.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "EC4.1",
+      "b": "U2.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R32.1",
+      "b": "C20.2",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R33.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q1.1",
+      "b": "R33.2",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q1.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R15.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C17.1",
+      "b": "R25.2",
+      "source": "photo",
+      "confidence": 0.45,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.33",
+      "b": "U4.1",
+      "confidence": 0.5,
+      "source": "photo",
+      "status": "hypothesis"
+    },
+    {
+      "a": "U4.10",
+      "b": "R21.2",
+      "confidence": 0.5,
+      "source": "photo",
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.48",
+      "b": "C5.2",
+      "confidence": 0.5,
+      "source": "photo",
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.13",
+      "b": "R30.1",
+      "confidence": 0.5,
+      "source": "photo",
+      "status": "hypothesis"
+    },
+    {
+      "confidence": 0.5,
+      "source": "photo",
+      "a": "U4.5",
+      "b": "EC3.1",
+      "status": "hypothesis"
+    },
+    {
+      "a": "R18.1",
+      "b": "R21.2",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R44.1",
+      "b": "U1.11",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R17.1",
+      "b": "U4.12",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q14.1",
+      "b": "R76.2",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R76.2",
+      "b": "R77.2",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q14.3",
+      "b": "R75.2",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.40",
+      "b": "U4.14",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R13.1",
+      "b": "U6.3",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C20.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C16.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C11.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.7",
+      "b": "R88.2",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C25.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C26.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C24.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "D1.2",
+      "b": "F1.2",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C14.1",
+      "b": "EC5.1",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "D4.1",
+      "b": "C15.2",
+      "source": "photo",
+      "confidence": 0.5,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q4.1",
+      "b": "R16.1",
+      "source": "photo",
+      "confidence": 0.53,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R22.2",
+      "b": "R23.2",
+      "source": "photo",
+      "confidence": 0.55,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R22.2",
+      "b": "R26.1",
+      "source": "photo",
+      "confidence": 0.55,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R22.2",
+      "b": "R27.1",
+      "source": "photo",
+      "confidence": 0.55,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.32",
+      "b": "U4.4",
+      "confidence": 0.55,
+      "source": "photo",
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.35",
+      "b": "C4.2",
+      "confidence": 0.55,
+      "source": "photo",
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.36",
+      "b": "C4.1",
+      "confidence": 0.55,
+      "source": "photo",
+      "status": "hypothesis"
+    },
+    {
+      "a": "R11.1",
+      "b": "U4.13",
+      "source": "photo",
+      "confidence": 0.55,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q8.1",
+      "b": "R46.2",
+      "source": "photo",
+      "confidence": 0.55,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C1.2",
+      "b": "R4.2",
+      "source": "photo",
+      "confidence": 0.57,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R34.2",
+      "b": "R8.2",
+      "source": "photo",
+      "confidence": 0.59,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C5.2",
+      "b": "R1.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C5.2",
+      "b": "R88.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C3.2",
+      "b": "R21.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C3.2",
+      "b": "R40.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R22.1",
+      "b": "R23.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R22.1",
+      "b": "R25.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U6.1",
+      "b": "U6.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U6.1",
+      "b": "U6.3",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q15.2",
+      "b": "R81.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C11.1",
+      "b": "C16.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C11.1",
+      "b": "R66.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C5.1",
+      "b": "U1.47",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q1.3",
+      "b": "R31.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U6.7",
+      "b": "U6.8",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C20.2",
+      "b": "R56.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C9.1",
+      "b": "U2.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R10.2",
+      "b": "R9.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C27.1",
+      "b": "R74.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R13.2",
+      "b": "R5.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R20.2",
+      "b": "R24.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C4.2",
+      "b": "R68.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R32.2",
+      "b": "R33.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C27.2",
+      "b": "R74.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C3.1",
+      "b": "R40.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q16.2",
+      "b": "R85.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C10.1",
+      "b": "U2.3",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R2.2",
+      "b": "R3.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R36.2",
+      "b": "R37.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R18.2",
+      "b": "R19.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "D2.1",
+      "b": "D3.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R36.1",
+      "b": "R37.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.38",
+      "b": "U4.6",
+      "confidence": 0.6,
+      "source": "photo",
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.38",
+      "b": "R90.2",
+      "confidence": 0.6,
+      "source": "photo",
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.40",
+      "b": "R89.2",
+      "confidence": 0.6,
+      "source": "photo",
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.22",
+      "b": "U4.8",
+      "confidence": 0.6,
+      "source": "photo",
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.45",
+      "b": "R76.1",
+      "confidence": 0.6,
+      "source": "photo",
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.15",
+      "b": "R29.1",
+      "confidence": 0.6,
+      "source": "photo",
+      "status": "hypothesis"
+    },
+    {
+      "a": "U4.7",
+      "b": "R20.1",
+      "confidence": 0.6,
+      "source": "photo",
+      "status": "hypothesis"
+    },
+    {
+      "source": "photo",
+      "confidence": 0.6,
+      "a": "D4.2",
+      "b": "F1.2",
+      "status": "hypothesis"
+    },
+    {
+      "source": "photo",
+      "confidence": 0.6,
+      "a": "D17.1",
+      "b": "R7.2",
+      "status": "hypothesis"
+    },
+    {
+      "a": "EC1.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "EC2.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "EC3.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "EC4.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "EC5.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C9.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C10.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q2.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R12.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q13.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R73.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q16.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R85.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q15.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R81.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q14.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R77.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R74.1",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q2.1",
+      "b": "R41.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q13.1",
+      "b": "R72.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q16.1",
+      "b": "R84.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R84.1",
+      "b": "R85.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q15.1",
+      "b": "R80.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R80.1",
+      "b": "R81.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U5.1",
+      "b": "R71.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R71.1",
+      "b": "R69.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U5.2",
+      "b": "R69.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U8.1",
+      "b": "R83.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R83.1",
+      "b": "R82.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U8.2",
+      "b": "R82.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U7.1",
+      "b": "R79.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R79.1",
+      "b": "R78.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U7.2",
+      "b": "R78.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U5.2",
+      "b": "U8.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U8.2",
+      "b": "U7.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R11.2",
+      "b": "R17.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q8.1",
+      "b": "R45.1",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R45.2",
+      "b": "Q8.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U6.4",
+      "b": "R13.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U8.3",
+      "b": "C26.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U7.3",
+      "b": "C24.2",
+      "source": "photo",
+      "confidence": 0.6,
+      "status": "hypothesis"
+    },
+    {
+      "a": "J1.6",
+      "b": "U1.20",
+      "source": "photo",
+      "confidence": 0.65,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q13.3",
+      "b": "R71.2",
+      "source": "photo",
+      "confidence": 0.65,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q16.3",
+      "b": "R83.2",
+      "source": "photo",
+      "confidence": 0.65,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R12.2",
+      "b": "R41.1",
+      "source": "photo",
+      "confidence": 0.65,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R72.1",
+      "b": "R73.2",
+      "source": "photo",
+      "confidence": 0.65,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R1.2",
+      "b": "U1.1",
+      "source": "photo",
+      "confidence": 0.65,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R19.1",
+      "b": "U4.9",
+      "source": "photo",
+      "confidence": 0.65,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R17.2",
+      "b": "U4.11",
+      "source": "photo",
+      "confidence": 0.65,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.44",
+      "b": "R6.2",
+      "source": "photo",
+      "confidence": 0.65,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.34",
+      "b": "J2.2",
+      "confidence": 0.7,
+      "source": "photo",
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.37",
+      "b": "J2.3",
+      "confidence": 0.7,
+      "source": "photo",
+      "status": "hypothesis"
+    },
+    {
+      "a": "U6.5",
+      "b": "U6.6",
+      "source": "photo",
+      "confidence": 0.7,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U6.6",
+      "b": "U6.7",
+      "source": "photo",
+      "confidence": 0.7,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R14.2",
+      "b": "Q4.3",
+      "source": "photo",
+      "confidence": 0.7,
+      "status": "hypothesis"
+    },
+    {
+      "a": "Q3.1",
+      "b": "Q4.3",
+      "source": "photo",
+      "confidence": 0.7,
+      "status": "hypothesis"
+    },
+    {
+      "a": "R15.2",
+      "b": "R16.1",
+      "source": "photo",
+      "confidence": 0.7,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.8",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.8,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.23",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.8,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.35",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.8,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.47",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.8,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U4.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.8,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U2.2",
+      "b": "J4.1",
+      "source": "photo",
+      "confidence": 0.8,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.9",
+      "b": "U1.36",
+      "source": "photo",
+      "confidence": 0.8,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.24",
+      "b": "U1.36",
+      "source": "photo",
+      "confidence": 0.8,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.48",
+      "b": "U1.36",
+      "source": "photo",
+      "confidence": 0.8,
+      "status": "hypothesis"
+    },
+    {
+      "a": "F1.1",
+      "b": "J4.2",
+      "source": "photo",
+      "confidence": 0.85,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U8.3",
+      "b": "D17.2",
+      "source": "photo",
+      "confidence": 0.9,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U7.3",
+      "b": "D15.2",
+      "source": "photo",
+      "confidence": 0.9,
+      "status": "hypothesis"
+    },
+    {
+      "a": "C25.2",
+      "b": "D16.2",
+      "source": "photo",
+      "confidence": 0.9,
+      "status": "hypothesis"
+    }
+  ],
+  "unconfirmed_parts": [
+    "J2",
+    "C12",
+    "R11",
+    "R17",
+    "R18",
+    "R19",
+    "D19",
+    "D18",
+    "U4",
+    "D12",
+    "J1",
+    "R25",
+    "R22",
+    "R23",
+    "C17",
+    "R26",
+    "R27",
+    "R20",
+    "R24",
+    "D7",
+    "D6",
+    "R46",
+    "Q8",
+    "BZ901",
+    "EC2",
+    "EC3",
+    "EC1",
+    "EC5",
+    "EC4",
+    "U2",
+    "U3",
+    "C16",
+    "C11",
+    "R66",
+    "R67",
+    "R68",
+    "C4",
+    "C10",
+    "L1",
+    "C9",
+    "C13",
+    "C14",
+    "R40",
+    "U1",
+    "C3",
+    "R21",
+    "R29",
+    "R30",
+    "R28",
+    "R45",
+    "X1",
+    "C7",
+    "C2",
+    "C8",
+    "C6",
+    "C5",
+    "R1",
+    "R88",
+    "R90",
+    "R89",
+    "D1",
+    "D4",
+    "D16",
+    "D17",
+    "D15",
+    "C15",
+    "R5",
+    "R13",
+    "L2",
+    "F1",
+    "R7",
+    "U6",
+    "J4",
+    "D5",
+    "D11",
+    "R14",
+    "R15",
+    "R6",
+    "R16",
+    "R2",
+    "R3",
+    "Q3",
+    "Q4",
+    "Q1",
+    "R31",
+    "R56",
+    "C20",
+    "R33",
+    "R32",
+    "R9",
+    "R10",
+    "U9",
+    "D2",
+    "D3",
+    "D8",
+    "R39",
+    "Q6",
+    "R38",
+    "U11",
+    "U12",
+    "R44",
+    "Q7",
+    "R43",
+    "R42",
+    "R41",
+    "R12",
+    "R72",
+    "R73",
+    "R84",
+    "R85",
+    "R80",
+    "R81",
+    "Q2",
+    "Q13",
+    "Q16",
+    "Q15",
+    "R71",
+    "R69",
+    "R83",
+    "R82",
+    "R79",
+    "R78",
+    "U5",
+    "U8",
+    "U7",
+    "C25",
+    "C26",
+    "C24",
+    "Q14",
+    "R76",
+    "R77",
+    "R75",
+    "C27",
+    "R74",
+    "R4",
+    "C1",
+    "R35",
+    "Q5",
+    "R8",
+    "R34",
+    "R37",
+    "R36"
+  ],
+  "not_drawn": [],
+  "joined_by_name_only": [],
+  "unmeasured_pins": [
+    "C12.1",
+    "C12.2",
+    "D19.1",
+    "D19.2",
+    "D18.1",
+    "D18.2",
+    "D12.1",
+    "J2.1",
+    "J2.4",
+    "J2.5",
+    "R26.2",
+    "R24.1",
+    "D7.1",
+    "D7.2",
+    "D6.1",
+    "D6.2",
+    "R46.1",
+    "J1.1",
+    "J1.2",
+    "J1.3",
+    "J1.4",
+    "J1.5",
+    "R67.1",
+    "U1.3",
+    "U1.4",
+    "U1.10",
+    "U1.12",
+    "U1.14",
+    "U1.16",
+    "U1.17",
+    "U1.18",
+    "U1.19",
+    "U1.21",
+    "U1.25",
+    "U1.26",
+    "U1.27",
+    "U1.28",
+    "U1.29",
+    "U1.30",
+    "U1.31",
+    "U1.39",
+    "U1.42",
+    "U1.43",
+    "R29.2",
+    "R30.2",
+    "R28.1",
+    "R28.2",
+    "L2.1",
+    "L2.2",
+    "R7.1",
+    "J4.9",
+    "J4.11",
+    "J4.10",
+    "J4.12",
+    "J4.14",
+    "J4.20",
+    "D5.1",
+    "D5.2",
+    "R14.1",
+    "R16.2",
+    "R9.2",
+    "R10.1",
+    "U9.1",
+    "U9.2",
+    "U9.3",
+    "U9.4",
+    "U9.5",
+    "U9.6",
+    "U9.7",
+    "U9.8",
+    "D2.2",
+    "D3.2",
+    "D8.1",
+    "D8.2",
+    "R39.2",
+    "Q6.1",
+    "Q6.2",
+    "Q6.3",
+    "R38.2",
+    "U11.2",
+    "U11.1",
+    "U11.3",
+    "U12.2",
+    "U12.1",
+    "U12.3",
+    "R44.2",
+    "R42.2",
+    "R41.2",
+    "R4.1",
+    "R35.1",
+    "R35.2",
+    "Q5.1",
+    "Q5.3",
+    "R8.1",
+    "R34.1"
+  ],
+  "model_warnings": []
+}

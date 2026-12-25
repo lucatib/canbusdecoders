@@ -1,0 +1,3 @@
+# The photos stay on disk, not in git
+*
+!.gitignore

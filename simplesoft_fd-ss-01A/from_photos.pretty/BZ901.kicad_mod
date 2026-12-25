@@ -1,0 +1,89 @@
+(footprint "BZ901"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2.75 0)
+		(layer "F.SilkS")
+		(uuid "299fbd09-ac13-430f-8ce4-a78102af7385")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "BZ901"
+		(at 0 7.14 0)
+		(layer "F.Fab")
+		(uuid "dc9be750-7a74-42f8-90d1-cb5ef1185e42")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fb94a05b-31bc-41eb-b5c0-4cf9d9c85613")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "41cfeb1e-ef8d-42b1-bf2e-26c097c90477")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.25 -1.25)
+		(end 1.25 5.64)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "2f6b6491-ccba-4fef-a378-df5d934d5b64")
+	)
+	(fp_rect
+		(start -1.5 -1.5)
+		(end 1.5 5.89)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "9a7bf5d1-b8bf-4a2c-a2bc-b09b2053e524")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.5 1.5)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b125f113-3b8d-4d48-9d0a-1d6cf5bbc7c7")
+	)
+	(pad "2" thru_hole circle
+		(at 0 4.39)
+		(size 1.5 1.5)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bddcef40-233f-4893-8d9b-7d3dac17d19f")
+	)
+	(embedded_fonts no)
+)
