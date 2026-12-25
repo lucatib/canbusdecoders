@@ -2386,7 +2386,7 @@
 		(path "/58b85fe6-f015-5466-919a-ae73684c35b6")
 		(sheetname "/")
 		(sheetfile "simplesoft_fd-ss-01a.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.36 -1)
@@ -5740,7 +5740,7 @@
 		(path "/de0367f6-f855-5695-954f-9b5e42d4ade9")
 		(sheetname "/")
 		(sheetfile "simplesoft_fd-ss-01a.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.61 -0.85)
@@ -15837,7 +15837,7 @@
 		(path "/dc15d749-f860-5935-86cd-6e5513b9b661")
 		(sheetname "/")
 		(sheetfile "simplesoft_fd-ss-01a.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -17013,7 +17013,7 @@
 		(path "/8e476758-267c-573f-9928-f63c71b7f35e")
 		(sheetname "/")
 		(sheetfile "simplesoft_fd-ss-01a.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.36 -1)
@@ -18753,7 +18753,7 @@
 		(path "/906818b4-9783-54a3-8645-ac124ea607a4")
 		(sheetname "/")
 		(sheetfile "simplesoft_fd-ss-01a.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.61 -0.85)
@@ -21981,7 +21981,7 @@
 		(path "/c1c9e993-4638-5ad3-a410-f9edd185674f")
 		(sheetname "/")
 		(sheetfile "simplesoft_fd-ss-01a.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.06 -2.56)
@@ -23966,7 +23966,7 @@
 		(path "/a95cf0c8-3997-54f4-a9d7-802c963d2700")
 		(sheetname "/")
 		(sheetfile "simplesoft_fd-ss-01a.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.22 2.36)
@@ -25902,7 +25902,7 @@
 		(path "/298a60a7-5ded-539c-a738-1135a0f60a9a")
 		(sheetname "/")
 		(sheetfile "simplesoft_fd-ss-01a.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -27681,7 +27681,7 @@
 		(path "/aa1581a6-c66c-5ef3-9e2d-6988a6eea0f9")
 		(sheetname "/")
 		(sheetfile "simplesoft_fd-ss-01a.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 0.76 -1.56)
@@ -28062,7 +28062,7 @@
 		(path "/2859061a-5c60-5c55-a0a5-753c5b9d8431")
 		(sheetname "/")
 		(sheetfile "simplesoft_fd-ss-01a.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -28371,7 +28371,7 @@
 		(path "/b510c69d-cee9-540d-860d-e772de5f01c8")
 		(sheetname "/")
 		(sheetfile "simplesoft_fd-ss-01a.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.61 -0.85)
@@ -29729,7 +29729,7 @@
 		(path "/e0b3e244-7f69-5e7e-a86d-253da27d9d1a")
 		(sheetname "/")
 		(sheetfile "simplesoft_fd-ss-01a.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.36 1.38)
