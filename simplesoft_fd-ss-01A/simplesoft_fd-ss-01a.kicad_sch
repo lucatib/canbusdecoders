@@ -6970,17 +6970,6 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 246.38)
-			(xy 116.84 246.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "024c5455-0d8f-453d-92bd-212ccb8044f5")
-	)
-	(wire
-		(pts
 			(xy 107.95 256.54)
 			(xy 116.84 256.54)
 		)
@@ -7077,17 +7066,6 @@
 			(type default)
 		)
 		(uuid "e828cd17-5ac2-48a2-bb4a-e2c323566587")
-	)
-	(wire
-		(pts
-			(xy 116.84 246.38)
-			(xy 116.84 256.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8e980fa-fd7e-4697-ae1e-21eeb3bb228e")
 	)
 	(wire
 		(pts
@@ -9158,6 +9136,12 @@
 		(uuid "534e0f54-f28a-40c3-8fe2-f3199da9e78c")
 	)
 	(junction
+		(at 91.44 256.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b31610a-b82f-44b3-b8a6-e1177425d46d")
+	)
+	(junction
 		(at 429.26 241.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10639,6 +10623,131 @@
 			(justify left bottom)
 		)
 		(uuid "319272a7-1eec-47af-a8e8-a0d42e231cfd")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 116.84 256.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3118567a-4ff9-4fe5-8557-ae300b8c52a9")
+		(property "Reference" "#PWR80"
+			(at 116.84 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 116.84 253.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 116.84 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "simplesoft_fd-ss-01a"
+				(path "/cfcc25f9-ac72-5d20-8565-81c7db07d687"
+					(reference "#PWR80")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 91.44 256.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "17c97f37-c2f3-4ed3-be89-6f71319082d9")
+		(property "Reference" "#PWR81"
+			(at 91.44 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 91.44 259.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 91.44 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "simplesoft_fd-ss-01a"
+				(path "/cfcc25f9-ac72-5d20-8565-81c7db07d687"
+					(reference "#PWR81")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Interface_CAN_LIN:TJA1043T")

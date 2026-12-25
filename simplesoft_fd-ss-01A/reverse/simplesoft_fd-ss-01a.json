@@ -7573,13 +7573,6 @@
       "status": "hypothesis"
     },
     {
-      "a": "C3.1",
-      "b": "R40.1",
-      "source": "photo",
-      "confidence": 0.6,
-      "status": "hypothesis"
-    },
-    {
       "a": "Q16.2",
       "b": "R85.1",
       "source": "photo",
@@ -7657,17 +7650,17 @@
       "status": "hypothesis"
     },
     {
-      "a": "U1.34",
-      "b": "J2.2",
-      "confidence": 0.7,
+      "a": "J2.2",
+      "b": "U1.34",
       "source": "photo",
+      "confidence": 0.85,
       "status": "hypothesis"
     },
     {
-      "a": "U1.37",
-      "b": "J2.3",
-      "confidence": 0.7,
+      "a": "J2.3",
+      "b": "U1.37",
       "source": "photo",
+      "confidence": 0.85,
       "status": "hypothesis"
     },
     {
@@ -7692,10 +7685,10 @@
       "status": "hypothesis"
     },
     {
-      "a": "U1.22",
-      "b": "U4.8",
-      "confidence": 0.6,
+      "a": "U4.8",
+      "b": "U1.22",
       "source": "photo",
+      "confidence": 0.85,
       "status": "hypothesis"
     },
     {
@@ -7714,8 +7707,8 @@
     {
       "a": "U1.45",
       "b": "R76.1",
-      "confidence": 0.6,
       "source": "photo",
+      "confidence": 0.8,
       "status": "hypothesis"
     },
     {
@@ -7785,7 +7778,7 @@
       "a": "J1.6",
       "b": "U1.20",
       "source": "photo",
-      "confidence": 0.65,
+      "confidence": 0.85,
       "status": "hypothesis"
     },
     {
@@ -7817,10 +7810,10 @@
       "status": "hypothesis"
     },
     {
-      "a": "R44.1",
-      "b": "U1.11",
+      "a": "U1.11",
+      "b": "R44.1",
       "source": "photo",
-      "confidence": 0.5,
+      "confidence": 0.75,
       "status": "hypothesis"
     },
     {
@@ -8877,7 +8870,7 @@
       "a": "U1.44",
       "b": "R6.2",
       "source": "photo",
-      "confidence": 0.65,
+      "confidence": 0.8,
       "status": "hypothesis"
     },
     {
@@ -8885,6 +8878,20 @@
       "b": "Q3.3",
       "source": "photo",
       "confidence": 0.35,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.24",
+      "b": "C3.1",
+      "source": "photo",
+      "confidence": 0.8,
+      "status": "hypothesis"
+    },
+    {
+      "a": "U1.23",
+      "b": "R21.1",
+      "source": "photo",
+      "confidence": 0.8,
       "status": "hypothesis"
     }
   ],
